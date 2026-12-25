@@ -1,0 +1,7 @@
+genome	reference_clusters_genome	candidate_contigs_examined	core_ranks_covered_across_contigs	uncovered_reference_ranks
+G20100413_Bin_64	18	3	18	
+G20100420_Bin_25	18	3	16	-1;3
+G20100423_Bin_30	18	4	15	-1;0;16
+G20110506_Bin_86_1	18	2	18	
+G20110512_Bin_48	17	2	14	-1;0;1;10
+G20120607_Bin_88_1	17	2	14	4;14;15;16

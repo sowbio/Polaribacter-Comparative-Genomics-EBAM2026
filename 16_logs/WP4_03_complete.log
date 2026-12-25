@@ -1,0 +1,180 @@
+
+======================================================================
+WP4.03A - SPECIFIC CLUSTER FUNCTIONS
+======================================================================
+EXPORT: CLFUNC_all_cluster_feature_associations.tsv | 14999 rows
+EXPORT: CLFUNC_specific_cluster_details.tsv | 3514 rows
+EXPORT: CLFUNC_specific_cluster_functions.tsv | 4276 rows
+PASS : WP4.03A
+
+======================================================================
+WP4.03B - ROBUST CHARACTERISTIC CLUSTERS
+======================================================================
+EXPORT: CLFUNC_robust_cluster_details.tsv | 931 rows
+EXPORT: CLFUNC_robust_cluster_functions.tsv | 1491 rows
+EXPORT: CLFUNC_robust_original_annotations.tsv | 15756 rows
+EXPORT: CLFUNC_candidate_annotation_summary.tsv | 12 rows
+candidate_set clade  clusters  COG_annotated  KO_annotated  COG_or_KO  neither  annotation_pct
+     Specific   1-a       873            424           203        459      414          52.577
+     Specific   1-b       482            229           102        244      238          50.622
+     Specific   2-a       491            107            39        109      382          22.200
+     Specific   2-b       115             27            11         30       85          26.087
+     Specific   3-a       882            464           228        480      402          54.422
+     Specific   3-b       671            285           127        300      371          44.709
+       Robust   1-a        49             23            11         24       25          48.980
+       Robust   1-b       127             69            28         73       54          57.480
+       Robust   2-a        73             26             9         26       47          35.616
+       Robust   2-b        48             20             9         22       26          45.833
+       Robust   3-a       504            303           159        316      188          62.698
+       Robust   3-b       130             79            45         83       47          63.846
+PASS : WP4.03B
+
+======================================================================
+WP4.03C - PANGENOME FUNCTIONAL COMPOSITION
+======================================================================
+EXPORT: CLFUNC_pangenome_annotation_coverage.tsv | 5 rows
+EXPORT: CLFUNC_pangenome_COG_composition.tsv | 115 rows
+       pan_category  clusters  COG_annotated  KO_annotated  annotated  neither  annotation_pct
+    Cloud_exclusive      2158           1176           599       1239      919          57.414
+        Core_strict       270            236           204        240       30          88.889
+    Genome_specific      4110           1767           797       1859     2251          45.231
+              Shell      2176           1508           969       1559      617          71.645
+Soft_core_exclusive       598            530           446        537       61          89.799
+PASS : WP4.03C
+
+======================================================================
+WP4.03D - NUTRITIONAL CANDIDATES
+======================================================================
+EXPORT: CLFUNC_nutritional_cluster_associations.tsv | 1291 rows
+EXPORT: CLFUNC_nutritional_candidates.tsv | 451 rows
+EXPORT: CLFUNC_nutritional_within_clade_MAG_support.tsv | 429 rows
+EXPORT: CLFUNC_nutritional_clade_summary.tsv | 60 rows
+candidate_set clade                 target_group  nutritional_clusters  clusters  pct_candidates
+       Robust   1-a                        COG_G                   0.0        49           0.000
+       Robust   1-a   EC3_4_peptidase_candidates                   0.0        49           0.000
+       Robust   1-a KEGG_carbohydrate_metabolism                   0.0        49           0.000
+       Robust   1-a    KEGG_peptidase_candidates                   0.0        49           0.000
+       Robust   1-a            KEGG_transporters                   0.0        49           0.000
+       Robust   1-b                        COG_G                   1.0       127           0.787
+       Robust   1-b   EC3_4_peptidase_candidates                   0.0       127           0.000
+       Robust   1-b KEGG_carbohydrate_metabolism                   2.0       127           1.575
+       Robust   1-b    KEGG_peptidase_candidates                   3.0       127           2.362
+       Robust   1-b            KEGG_transporters                   4.0       127           3.150
+       Robust   2-a                        COG_G                   0.0        73           0.000
+       Robust   2-a   EC3_4_peptidase_candidates                   0.0        73           0.000
+       Robust   2-a KEGG_carbohydrate_metabolism                   0.0        73           0.000
+       Robust   2-a    KEGG_peptidase_candidates                   0.0        73           0.000
+       Robust   2-a            KEGG_transporters                   0.0        73           0.000
+       Robust   2-b                        COG_G                   4.0        48           8.333
+       Robust   2-b   EC3_4_peptidase_candidates                   0.0        48           0.000
+       Robust   2-b KEGG_carbohydrate_metabolism                   0.0        48           0.000
+       Robust   2-b    KEGG_peptidase_candidates                   0.0        48           0.000
+       Robust   2-b            KEGG_transporters                   3.0        48           6.250
+       Robust   3-a                        COG_G                  17.0       504           3.373
+       Robust   3-a   EC3_4_peptidase_candidates                   3.0       504           0.595
+       Robust   3-a KEGG_carbohydrate_metabolism                  15.0       504           2.976
+       Robust   3-a    KEGG_peptidase_candidates                   8.0       504           1.587
+       Robust   3-a            KEGG_transporters                  26.0       504           5.159
+       Robust   3-b                        COG_G                   8.0       130           6.154
+       Robust   3-b   EC3_4_peptidase_candidates                   0.0       130           0.000
+       Robust   3-b KEGG_carbohydrate_metabolism                   0.0       130           0.000
+       Robust   3-b    KEGG_peptidase_candidates                   2.0       130           1.538
+       Robust   3-b            KEGG_transporters                  12.0       130           9.231
+PASS : WP4.03D
+
+======================================================================
+WP4.03E - FUNCTIONAL ENRICHMENT INTEGRATION
+======================================================================
+EXPORT: CLFUNC_enrichment_integrated_candidates.tsv | 2102 rows
+EXPORT: CLFUNC_enrichment_integration_summary.tsv | 34 rows
+EXPORT: CLFUNC_targeted_statistical_results.tsv | 120 rows
+Integrated associations: 2102
+PASS : WP4.03E
+
+======================================================================
+WP4.03F - QUALITY SENSITIVITY
+======================================================================
+EXPORT: CLFUNC_robust_quality_sensitivity.tsv | 3724 rows
+EXPORT: CLFUNC_robust_quality_summary.tsv | 24 rows
+EXPORT: CLFUNC_original_candidate_retention.tsv | 991 rows
+EXPORT: CLFUNC_enrichment_quality_sensitivity.tsv | 7190 rows
+        dataset clade  clusters  mean_inside_prevalence  mean_outside_prevalence  mean_prevalence_difference
+    Assigned_44   1-a        49                  94.558                    0.058                      94.500
+    Assigned_44   1-b       127                  95.591                    0.141                      95.449
+    Assigned_44   2-a        73                  93.400                    0.083                      93.317
+    Assigned_44   2-b        48                 100.000                    0.677                      99.323
+    Assigned_44   3-a       504                  99.206                    0.079                      99.127
+    Assigned_44   3-b       130                  96.538                    0.263                      96.275
+MAG_filtered_36   1-a        49                  94.643                    0.000                      94.643
+MAG_filtered_36   1-b       127                 100.000                    0.025                      99.975
+MAG_filtered_36   2-a        73                  96.062                    0.049                      96.013
+MAG_filtered_36   2-b        48                 100.000                    0.521                      99.479
+MAG_filtered_36   3-a       504                  99.868                    0.033                      99.835
+MAG_filtered_36   3-b       130                  96.538                    0.231                      96.308
+    MAG_only_41   1-a        49                  94.558                    0.000                      94.558
+    MAG_only_41   1-b       127                  95.591                    0.109                      95.481
+    MAG_only_41   2-a        73                  93.400                    0.046                      93.354
+    MAG_only_41   2-b        48                 100.000                    0.732                      99.268
+    MAG_only_41   3-a       504                  99.868                    0.079                      99.788
+    MAG_only_41   3-b       130                  96.538                    0.242                      96.297
+  MAG_strict_20   1-a        49                 100.000                    0.000                     100.000
+  MAG_strict_20   1-b       127                 100.000                    0.000                     100.000
+  MAG_strict_20   2-a        73                  99.772                    0.000                      99.772
+  MAG_strict_20   2-b        48                 100.000                    0.123                      99.877
+  MAG_strict_20   3-a       504                 100.000                    0.012                      99.988
+  MAG_strict_20   3-b       130                 100.000                    0.181                      99.819
+PASS : WP4.03F
+
+======================================================================
+WP4.03G - SCIENTIFIC FIGURES
+======================================================================
+PASS: CLFUNC01_candidate_annotation_coverage
+PASS: CLFUNC02_pangenome_annotation_coverage
+PASS: CLFUNC03_pangenome_COG_heatmap
+PASS: CLFUNC04_nutritional_candidates
+PASS: CLFUNC05_robust_quality_sensitivity
+PASS: CLFUNC06_peptidase_effect_sensitivity
+PASS : WP4.03G
+
+======================================================================
+WP4.03H - FINAL AUDIT
+======================================================================
+Original input files unchanged: PASS
+WP5 protein FASTA: 106541 unique sequences
+WP5 protein identifiers: PASS
+PDF: 6/6 | PASS
+SVG: 6/6 | PASS
+PNG: 6/6 | PASS
+EXPORT: CLFUNC_final_summary.tsv | 15 rows
+
+========== FINAL SUMMARY ==========
+                          metric         value
+                         Genomes            48
+                    Primary_MAGs            41
+              Pangenome_clusters          9312
+               Specific_clusters          3514
+         Characteristic_clusters           991
+                 Robust_clusters           931
+                Proteins_for_WP5        106541
+Functional_enrichment_candidates          2431
+         Integrated_associations          2102
+              Scientific_figures             6
+                   Graphic_files            18
+         Phylogenetic_correction NOT_PERFORMED
+               MEROPS_annotation NOT_PERFORMED
+        KEGG_module_completeness NOT_ESTIMATED
+               Visual_inspection       PENDING
+TSV files: 21
+Execution time: 31.6 seconds
+WP4.03A: PASS
+WP4.03B: PASS
+WP4.03C: PASS
+WP4.03D: PASS
+WP4.03E: PASS
+WP4.03F: PASS
+WP4.03G: PASS
+WP4.03H: PASS
+
+PASS : WP4.03 COMPLETE
+PASS : WP4 COMPUTATIONAL ANALYSES COMPLETE
+WP5 INPUTS READY

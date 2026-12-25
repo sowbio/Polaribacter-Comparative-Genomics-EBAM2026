@@ -1,0 +1,85 @@
+pair_id	genome_name	contig	flank	gene_count	edge_truncated	CAZyme_families	sulfatases	FGE_candidates	peptidase_annotation_candidates	CBM4_present	clade	genome_type	is_MAG	primary_pair	has_GH3	has_GH5	has_GH16	has_GH17	has_GH30	has_CBM4	has_GH149	has_GH158	glucan_marker_count	any_glucan_marker	two_glucan_markers	GH17_GH30_combined	CBM4_with_glucan_marker
+PAIR_00001	G20100330_Bin_63	G20100330_Bin_63_000000000008	5	12	False	CBM103;CBM4	0	0	2	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00001	G20100330_Bin_63	G20100330_Bin_63_000000000008	10	22	False	CBM103;CBM4;GH158	0	0	3	True	2-a	MAG	True	True	False	False	False	False	False	True	False	True	0	False	False	False	False
+PAIR_00001	G20100330_Bin_63	G20100330_Bin_63_000000000008	15	32	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00001	G20100330_Bin_63	G20100330_Bin_63_000000000008	20	42	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00003	G20100330_Bin_63	G20100330_Bin_63_000000000010	5	12	False		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00003	G20100330_Bin_63	G20100330_Bin_63_000000000010	10	22	False		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00003	G20100330_Bin_63	G20100330_Bin_63_000000000010	15	32	False		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00003	G20100330_Bin_63	G20100330_Bin_63_000000000010	20	42	False		0	0	2	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00007	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000007	5	12	False	CBM103;CBM4	0	0	2	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00007	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000007	10	22	False	CBM103;CBM4;GH158	0	0	3	True	2-a	MAG	True	True	False	False	False	False	False	True	False	True	0	False	False	False	False
+PAIR_00007	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000007	15	32	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00007	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000007	20	42	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00008	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000011	5	12	False	CBM98;GH13;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00008	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000011	10	22	False	CBM48;CBM98;CE1;GH13;GH31;GH53;GH65;GT5	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00008	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000011	15	27	True	CBM48;CBM98;CE1;GH13;GH31;GH53;GH65;GT5	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00008	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000011	20	32	True	CBM48;CBM98;CE1;GH13;GH31;GH53;GH65;GT5	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00010	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000013	5	12	False		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00010	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000013	10	22	False		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00010	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000013	15	32	False		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00010	G20100408_Bin_85_1	G20100408_Bin_85_1_000000000013	20	42	False		0	0	2	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00015	G20100413_Bin_64	G20100413_Bin_64_000000000074	5	8	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00015	G20100413_Bin_64	G20100413_Bin_64_000000000074	10	13	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00015	G20100413_Bin_64	G20100413_Bin_64_000000000074	15	18	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00015	G20100413_Bin_64	G20100413_Bin_64_000000000074	20	23	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00016	G20100413_Bin_64	G20100413_Bin_64_000000000105	5	11	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00016	G20100413_Bin_64	G20100413_Bin_64_000000000105	10	16	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00016	G20100413_Bin_64	G20100413_Bin_64_000000000105	15	21	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00016	G20100413_Bin_64	G20100413_Bin_64_000000000105	20	26	True		0	0	2	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00018	G20100420_Bin_25	G20100420_Bin_25_000000000061	5	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00018	G20100420_Bin_25	G20100420_Bin_25_000000000061	10	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00018	G20100420_Bin_25	G20100420_Bin_25_000000000061	15	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00018	G20100420_Bin_25	G20100420_Bin_25_000000000061	20	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00019	G20100420_Bin_25	G20100420_Bin_25_000000000169	5	3	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00019	G20100420_Bin_25	G20100420_Bin_25_000000000169	10	3	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00019	G20100420_Bin_25	G20100420_Bin_25_000000000169	15	3	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00019	G20100420_Bin_25	G20100420_Bin_25_000000000169	20	3	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00025	G20100423_Bin_30	G20100423_Bin_30_000000000112	5	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00025	G20100423_Bin_30	G20100423_Bin_30_000000000112	10	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00025	G20100423_Bin_30	G20100423_Bin_30_000000000112	15	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00025	G20100423_Bin_30	G20100423_Bin_30_000000000112	20	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00099	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000008	5	12	False	CBM103;CBM4	0	0	2	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00099	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000008	10	22	False	CBM103;CBM4;GH158	0	0	3	True	2-a	MAG	True	True	False	False	False	False	False	True	False	True	0	False	False	False	False
+PAIR_00099	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000008	15	32	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00099	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000008	20	38	True	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00100	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000012	5	8	True	GH13;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00100	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000012	10	13	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00100	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000012	15	18	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00100	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000012	20	18	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00102	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000029	5	7	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00102	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000029	10	12	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00102	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000029	15	17	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00102	G20110428_Bin_126_1	G20110428_Bin_126_1_000000000029	20	22	True		0	0	2	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00103	G20110506_Bin_86_1	G20110506_Bin_86_1_000000000063	5	9	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00103	G20110506_Bin_86_1	G20110506_Bin_86_1_000000000063	10	14	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00103	G20110506_Bin_86_1	G20110506_Bin_86_1_000000000063	15	19	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00103	G20110506_Bin_86_1	G20110506_Bin_86_1_000000000063	20	24	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00112	G20110509_Bin_92	G20110509_Bin_92_000000000014	5	7	True	GH13;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00112	G20110509_Bin_92	G20110509_Bin_92_000000000014	10	11	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00112	G20110509_Bin_92	G20110509_Bin_92_000000000014	15	11	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00112	G20110509_Bin_92	G20110509_Bin_92_000000000014	20	11	True	CE1;GH13;GH31;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00114	G20110509_Bin_92	G20110509_Bin_92_000000000023	5	7	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00114	G20110509_Bin_92	G20110509_Bin_92_000000000023	10	12	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00114	G20110509_Bin_92	G20110509_Bin_92_000000000023	15	17	True		0	0	1	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00114	G20110509_Bin_92	G20110509_Bin_92_000000000023	20	22	True		0	0	2	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00115	G20110509_Bin_92	G20110509_Bin_92_000000000052	5	12	False	CBM103;CBM4	0	0	2	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00115	G20110509_Bin_92	G20110509_Bin_92_000000000052	10	22	False	CBM103;CBM4;GH158	0	0	3	True	2-a	MAG	True	True	False	False	False	False	False	True	False	True	0	False	False	False	False
+PAIR_00115	G20110509_Bin_92	G20110509_Bin_92_000000000052	15	32	False	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00115	G20110509_Bin_92	G20110509_Bin_92_000000000052	20	38	True	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00116	G20110512_Bin_48	G20110512_Bin_48_000000000233	5	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00116	G20110512_Bin_48	G20110512_Bin_48_000000000233	10	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00116	G20110512_Bin_48	G20110512_Bin_48_000000000233	15	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00116	G20110512_Bin_48	G20110512_Bin_48_000000000233	20	2	True		0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00198	G20120524_Bin_96_2	G20120524_Bin_96_2_000000000109	5	8	True	CBM103;CBM4	0	0	2	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00198	G20120524_Bin_96_2	G20120524_Bin_96_2_000000000109	10	13	True	CBM103;CBM4;GH158	0	0	3	True	2-a	MAG	True	True	False	False	False	False	False	True	False	True	0	False	False	False	False
+PAIR_00198	G20120524_Bin_96_2	G20120524_Bin_96_2_000000000109	15	18	True	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00198	G20120524_Bin_96_2	G20120524_Bin_96_2_000000000109	20	18	True	CBM103;CBM4;GH149;GH158;GH17;GH30	0	0	3	True	2-a	MAG	True	True	False	False	False	True	True	True	True	True	2	True	True	True	True
+PAIR_00199	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000074	5	9	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00199	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000074	10	14	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00199	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000074	15	17	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00199	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000074	20	17	True	CBM103;CBM4	0	0	0	True	2-a	MAG	True	True	False	False	False	False	False	True	False	False	0	False	False	False	False
+PAIR_00200	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000098	5	10	True	CBM98;GH13;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00200	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000098	10	15	True	CBM98;CE1;GH13;GH31;GH53;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00200	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000098	15	15	True	CBM98;CE1;GH13;GH31;GH53;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False
+PAIR_00200	G20120607_Bin_88_1	G20120607_Bin_88_1_000000000098	20	15	True	CBM98;CE1;GH13;GH31;GH53;GH65	0	0	0	False	2-a	MAG	True	True	False	False	False	False	False	False	False	False	0	False	False	False	False

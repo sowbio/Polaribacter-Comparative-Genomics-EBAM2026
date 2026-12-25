@@ -1,0 +1,4 @@
+source	total_proteins	annotated_proteins	unannotated_proteins	protein_coverage_pct	total_clusters	annotated_clusters	cluster_coverage_pct
+COG24_FUNCTION	3648	2975	673	81.551535	76	62	81.578947
+COG24_CATEGORY	3648	2975	673	81.551535	76	62	81.578947
+KOfam	3648	2393	1255	65.597588	76	52	68.421053

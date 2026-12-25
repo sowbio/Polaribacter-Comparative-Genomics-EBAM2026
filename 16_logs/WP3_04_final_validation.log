@@ -1,0 +1,19 @@
+========== FINAL PANGENOME VALIDATION ==========
+
+Database: Polaribacter_48-PAN.db
+Backup identical: True
+SQLite integrity: PASS
+SHA256: 2a243be4eb9602d0bad555bd691cc90dab9e047c88a61a6f9f794507e12982dd
+PASS: Polaribacter_48-PAN.db
+
+Database: Polaribacter_48-GENOMES.db
+Backup identical: True
+SQLite integrity: PASS
+SHA256: 8995fa2fe21e7704dc7bd18c6703b22a0d68ec45525b4a5e3bb021169b7cf660
+PASS: Polaribacter_48-GENOMES.db
+
+========== BACKUP SUMMARY ==========
+Databases validated: 2/2
+Backup identity: PASS
+SQLite integrity: PASS
+PASS : WP3.04 FINAL BACKUP VALIDATION

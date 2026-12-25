@@ -1,0 +1,157 @@
+PASS: PYTHON SYNTAX
+======================================================================
+WP6.06 - INPUT VALIDATION
+======================================================================
+dbCANsub columns: ['protein_id', 'subfamily_annotation', 'substrate_prediction']
+PASS: INPUT VALIDATION
+EXPORT: PUL_dbCANsub_raw_evidence.tsv | 574 rows
+======================================================================
+WP6.06 - SUBSTRATE SIGNATURES
+======================================================================
+EXPORT: PUL_signature_rules.tsv | 7 rows
+EXPORT: PUL_all_substrate_signatures.tsv | 147 rows
+EXPORT: PUL_sulfated_glycan_candidates.tsv | 20 rows
+EXPORT: PUL_combined_substrate_signatures.tsv | 112 rows
+EXPORT: PUL_stronger_substrate_hypotheses.tsv | 112 rows
+EXPORT: PUL_substrate_assignment_status.tsv | 144 rows
+One_combined_signature          63
+Unassigned                      58
+Multiple_combined_signatures    23
+Name: substrate_status, dtype: int64
+PASS: WP6.06
+======================================================================
+WP6.07 - CLADE COMPARISONS
+======================================================================
+EXPORT: PUL_substrate_genome_profiles.tsv | 4512 rows
+EXPORT: PUL_substrate_clade_summary.tsv | 768 rows
+EXPORT: PUL_substrate_exploratory_tests.tsv | 648 rows
+EXPORT: PUL_primary_MAG_clade_summary.tsv | 48 rows
+dataset evidence clade                 signature  genomes  genomes_present  prevalence_pct  total_PULs  mean_PUL_per_Mbp
+ MAG_41 Combined   1-a            Laminarin_like        9                5       55.555556           7          0.310366
+ MAG_41 Combined   1-b            Laminarin_like        5                4       80.000000           4          0.372278
+ MAG_41 Combined   2-a            Laminarin_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b            Laminarin_like        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a            Laminarin_like        6                6      100.000000          11          0.635609
+ MAG_41 Combined   3-b            Laminarin_like        6                3       50.000000           4          0.302075
+ MAG_41 Combined   1-a         Alpha_glucan_like        9                1       11.111111           1          0.039411
+ MAG_41 Combined   1-b         Alpha_glucan_like        5                0        0.000000           0          0.000000
+ MAG_41 Combined   2-a         Alpha_glucan_like       11                4       36.363636           4          0.174498
+ MAG_41 Combined   2-b         Alpha_glucan_like        4                1       25.000000           1          0.120016
+ MAG_41 Combined   3-a         Alpha_glucan_like        6                6      100.000000           6          0.346957
+ MAG_41 Combined   3-b         Alpha_glucan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   1-a         Alpha_mannan_like        9                5       55.555556           8          0.340430
+ MAG_41 Combined   1-b         Alpha_mannan_like        5                0        0.000000           0          0.000000
+ MAG_41 Combined   2-a         Alpha_mannan_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b         Alpha_mannan_like        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a         Alpha_mannan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   3-b         Alpha_mannan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   1-a                Xylan_like        9                4       44.444444           4          0.195055
+ MAG_41 Combined   1-b                Xylan_like        5                3       60.000000           3          0.278141
+ MAG_41 Combined   2-a                Xylan_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b                Xylan_like        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a                Xylan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   3-b                Xylan_like        6                3       50.000000           3          0.223781
+ MAG_41 Combined   1-a             Alginate_like        9                5       55.555556           6          0.274909
+ MAG_41 Combined   1-b             Alginate_like        5                0        0.000000           0          0.000000
+ MAG_41 Combined   2-a             Alginate_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b             Alginate_like        4                2       50.000000           2          0.246166
+ MAG_41 Combined   3-a             Alginate_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   3-b             Alginate_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   1-a        Beta_galactan_like        9                1       11.111111           1          0.048757
+ MAG_41 Combined   1-b        Beta_galactan_like        5                0        0.000000           0          0.000000
+ MAG_41 Combined   2-a        Beta_galactan_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b        Beta_galactan_like        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a        Beta_galactan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   3-b        Beta_galactan_like        6                0        0.000000           0          0.000000
+ MAG_41 Combined   1-a      Beta_1_3_glucan_like        9                3       33.333333           3          0.129543
+ MAG_41 Combined   1-b      Beta_1_3_glucan_like        5                4       80.000000           4          0.372278
+ MAG_41 Combined   2-a      Beta_1_3_glucan_like       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b      Beta_1_3_glucan_like        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a      Beta_1_3_glucan_like        6                6      100.000000           6          0.346957
+ MAG_41 Combined   3-b      Beta_1_3_glucan_like        6                3       50.000000           3          0.225708
+ MAG_41 Combined   1-a Sulfated_glycan_potential        9                5       55.555556           5          0.259937
+ MAG_41 Combined   1-b Sulfated_glycan_potential        5                3       60.000000           3          0.278141
+ MAG_41 Combined   2-a Sulfated_glycan_potential       11                0        0.000000           0          0.000000
+ MAG_41 Combined   2-b Sulfated_glycan_potential        4                0        0.000000           0          0.000000
+ MAG_41 Combined   3-a Sulfated_glycan_potential        6                0        0.000000           0          0.000000
+ MAG_41 Combined   3-b Sulfated_glycan_potential        6                5       83.333333           5          0.369071
+PASS: WP6.07
+======================================================================
+WP6.08 - LOCUS ARCHITECTURE
+======================================================================
+EXPORT: PUL_ordered_cluster_architectures.tsv | 144 rows
+EXPORT: PUL_pairwise_architecture_similarity.tsv | 10296 rows
+EXPORT: PUL_related_architecture_candidates.tsv | 334 rows
+EXPORT: PUL_Avci2020_descriptive_comparison.tsv | 30 rows
+PASS: WP6.08
+======================================================================
+WP6.09 - FIGURES
+======================================================================
+FIGURE: WP6_F06_substrate_prevalence
+FIGURE: WP6_F07_substrate_density
+FIGURE: WP6_F08_assignment_status
+FIGURE: WP6_F09_signature_sensitivity
+EXPORT: PUL_representative_loci.tsv | 19 rows
+FIGURE: WP6_F10_Laminarin_like_architecture
+FIGURE: WP6_F11_Alpha_glucan_like_architecture
+FIGURE: WP6_F12_Alpha_mannan_like_architecture
+FIGURE: WP6_F13_Xylan_like_architecture
+FIGURE: WP6_F14_Alginate_like_architecture
+FIGURE: WP6_F15_Beta_galactan_like_architecture
+FIGURE: WP6_F16_Beta_1_3_glucan_like_architecture
+FIGURE: WP6_F17_architecture_similarity
+======================================================================
+FINAL INTEGRITY AND WP7 INPUTS
+======================================================================
+EXPORT: PUL_WP6_06_09_input_manifest.tsv | 6 rows
+EXPORT: PUL_WP6_06_09_final_audit.tsv | 22 rows
+                           metric         value
+                          Genomes            48
+                     Primary_MAGs            41
+                   Candidate_loci           144
+               Gene_locus_records          1452
+    Loci_with_combined_signatures            86
+    Loci_with_stronger_hypotheses            86
+                  Unassigned_loci            58
+          Multiple_signature_loci            23
+        Sulfatase_associated_loci            20
+Pairwise_architecture_comparisons         10296
+  Related_architecture_candidates           334
+                          Figures            12
+                     Figure_files            36
+                  Input_integrity          PASS
+                  Substrate_rules   EXPLORATORY
+            dbCANsub_raw_evidence      EXPORTED
+     dbCANsub_substrate_agreement NOT_VALIDATED
+ Reference_PUL_sequence_alignment NOT_PERFORMED
+Experimental_substrate_validation NOT_PERFORMED
+          Phylogenetic_correction   PENDING_WP7
+                Visual_inspection       PENDING
+                       WP7_inputs         READY
+TSV exports: 18
+Execution seconds: 40.25
+PASS: WP6.09
+PASS: WP6.06-09 COMPLETE
+	Command being timed: "python -u 15_scripts/run_WP6_06_09_complete.py"
+	User time (seconds): 44.99
+	System time (seconds): 23.72
+	Percent of CPU this job got: 153%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 811564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1023
+	Minor (reclaiming a frame) page faults: 1294756
+	Voluntary context switches: 2298
+	Involuntary context switches: 4219
+	Swaps: 0
+	File system inputs: 223144
+	File system outputs: 20112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,5 @@
+threshold_percent	required_genomes	prevalent_markers	single_copy_markers
+100	48	6	2
+95	46	21	7
+90	44	36	16
+80	39	55	32

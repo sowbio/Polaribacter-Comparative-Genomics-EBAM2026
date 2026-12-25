@@ -1,0 +1,65 @@
+=== WP8.16 : SYNTHESE, AUDIT, CROISEMENT SUBSTRATS ===
+
+=== 1. SIGNATURES PAR CLADE ===
+clade  flank population  n_pairs  n_genomes  n_truncated  pairs_GH92_GH99_sulf  genomes_GH92_GH99_sulf  pairs_GH10_GH3_sulf  genomes_GH10_GH3_sulf  pairs_GH10_sulf  pairs_GH92_sulf
+  3-a     10        ALL       44          9           12                     5                       5                    0                      0                0                5
+  3-a     10        MAG       27          6           12                     2                       2                    0                      0                0                2
+  3-a     15        ALL       44          9           18                     5                       5                    0                      0                0                5
+  3-a     15        MAG       27          6           18                     2                       2                    0                      0                0                2
+  3-b     10        ALL       26          6           23                     0                       0                    2                      2                3                0
+  3-b     10        MAG       26          6           23                     0                       0                    2                      2                3                0
+  3-b     15        ALL       26          6           25                     0                       0                    2                      2                3                0
+  3-b     15        MAG       26          6           25                     0                       0                    2                      2                3                0
+
+=== 2. LOCI A SIGNATURE ===
+clade    pair_id            genome genome_type  truncated  n_sulfatases CAZyme_families      signature
+  3-a PAIR_00024 20100420_Bin_62_1         MAG       True             1       GH92;GH99 GH92+GH99+sulf
+  3-a PAIR_00029   20100423_Bin_63         MAG       True             5       GH92;GH99 GH92+GH99+sulf
+  3-a PAIR_00204       GHel1_33_49     ISOLATE      False             5   GH3;GH92;GH99 GH92+GH99+sulf
+  3-a PAIR_00210       GHel1_33_78     ISOLATE      False             5   GH3;GH92;GH99 GH92+GH99+sulf
+  3-a PAIR_00216       GHel1_33_96     ISOLATE      False             5   GH3;GH92;GH99 GH92+GH99+sulf
+  3-b PAIR_00053 20100504_Bin_70_1         MAG       True             5        GH10;GH3  GH10+GH3+sulf
+  3-b PAIR_00065   20100511_Bin_60         MAG       True             6            GH10      GH10+sulf
+  3-b PAIR_00097   20100518_Bin_59         MAG       True             4        GH10;GH3  GH10+GH3+sulf
+
+=== 3. AUDIT DES 55 ANOMALIES ===
+Anomalies recalculees: 55
+Anomalies dans le journal: 55
+clades      n_SusC  n_SusD
+1-a         2       1          2
+                    2         14
+            3       1          4
+2-a         2       1          5
+3-b         2       1          2
+                    2         10
+unassigned  2       1          2
+                    2         16
+Impliquant 3-a ou 3-b: 12
+
+=== 4. ANNOTATIONS DE SUBSTRATS EXISTANTES ===
+                                                                 file key_columns  rows_matching_70  rows_focus
+ 10_puls/WP6_06_09_substrates/PUL_Avci2020_descriptive_comparison.tsv                             0           0
+           10_puls/WP6_06_09_substrates/PUL_WP6_06_09_final_audit.tsv                             0           0
+        10_puls/WP6_06_09_substrates/PUL_WP6_06_09_input_manifest.tsv                             0           0
+        10_puls/WP6_06_09_substrates/PUL_all_substrate_signatures.tsv                             0           0
+   10_puls/WP6_06_09_substrates/PUL_combined_substrate_signatures.tsv                             0           0
+           10_puls/WP6_06_09_substrates/PUL_dbCANsub_raw_evidence.tsv                             0           0
+   10_puls/WP6_06_09_substrates/PUL_ordered_cluster_architectures.tsv                             0           0
+10_puls/WP6_06_09_substrates/PUL_pairwise_architecture_similarity.tsv                             0           0
+       10_puls/WP6_06_09_substrates/PUL_primary_MAG_clade_summary.tsv                             0           0
+ 10_puls/WP6_06_09_substrates/PUL_related_architecture_candidates.tsv                             0           0
+             10_puls/WP6_06_09_substrates/PUL_representative_loci.tsv                             0           0
+                 10_puls/WP6_06_09_substrates/PUL_signature_rules.tsv                             0           0
+   10_puls/WP6_06_09_substrates/PUL_stronger_substrate_hypotheses.tsv                             0           0
+     10_puls/WP6_06_09_substrates/PUL_substrate_assignment_status.tsv                             0           0
+         10_puls/WP6_06_09_substrates/PUL_substrate_clade_summary.tsv                             0           0
+     10_puls/WP6_06_09_substrates/PUL_substrate_exploratory_tests.tsv                             0           0
+       10_puls/WP6_06_09_substrates/PUL_substrate_genome_profiles.tsv                             0           0
+      10_puls/WP6_06_09_substrates/PUL_sulfated_glycan_candidates.tsv                             0           0
+Aucune annotation reliee automatiquement par pair_id.
+
+=== 5. RAPPORT SCIENTIFIQUE ===
+Rapport: /root/polaribacter-pangenome/14_wp8_reference_validation/WP8_16_FINAL_EVIDENCE/05_RAPPORT_WP8_16.md
+Aucun fichier source original modifie.
+
+PASS: WP8.16 TERMINE

@@ -1,0 +1,6 @@
+genome	annotated_contig	original_fasta_contig	mapping_status	cluster_matches	strand	total_hits	coherent_hits	coherent_fraction	reference_start	reference_end	mapped_span_bp	supported_mapping
+G20100413_Bin_64	G20100413_Bin_64_000000000007	NODE_1443_length_18362_cov_3.33461	unique_length_match	12	+	1823	1823	1.0	38161	56482	18321	True
+G20100413_Bin_64	G20100413_Bin_64_000000000074	NODE_707_length_31405_cov_3.54696	unique_length_match	4	+	2291	2291	1.0	15198	38199	23001	True
+G20100413_Bin_64	G20100413_Bin_64_000000000049	NODE_5027_length_7294_cov_3.33996	unique_length_match	4	+	716	716	1.0	56352	63645	7293	True
+G20110506_Bin_86_1	G20110506_Bin_86_1_000000000061	NODE_234_length_59158_cov_7.54297	unique_length_match	14	-	2303	2303	1.0	40442	63773	23331	True
+G20110506_Bin_86_1	G20110506_Bin_86_1_000000000063	NODE_467_length_41404_cov_7.51437	unique_length_match	5	+	2540	2540	1.0	15197	40886	25689	True

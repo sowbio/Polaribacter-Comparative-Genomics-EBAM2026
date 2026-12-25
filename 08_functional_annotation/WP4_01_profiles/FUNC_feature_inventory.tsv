@@ -1,0 +1,11 @@
+feature_type	distinct_features	protein_feature_associations	annotated_proteins	genome_profile_rows
+COG_category	25	93306	82131	1200
+COG_function	1977	86933	82131	94896
+COG_pathway	73	29436	29123	3504
+KO	1788	57754	56820	85824
+KEGG_module	281	35879	16472	13488
+KEGG_class	12	21109	16472	576
+KEGG_subclass	37	22991	16472	1776
+KEGG_BRITE_category	28	57175	41273	1344
+KEGG_pathway	176	58504	32105	8448
+KEGG_BRITE_general	105	119845	56697	5040

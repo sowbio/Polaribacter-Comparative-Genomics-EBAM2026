@@ -1,0 +1,97 @@
+========== INPUT VALIDATION ==========
+Input clusters: 9312
+Input validation: PASS
+
+========== CLUSTER CLASSIFICATION ==========
+Mutually exclusive categories: PASS
+
+========== COMPLEMENTARY CLASSIFICATION ==========
+Complementary categories: PASS
+
+========== PANGENOME COMPOSITION ==========
+       pan_category  gene_clusters  gene_copies  occupied_pairs  extra_copies  cluster_percent  gene_copy_percent
+        Core_strict            270        13824           12960           864            2.899             12.976
+Soft_core_exclusive            598        28952           27827          1125            6.422             27.175
+              Shell           2176        51658           49428          2230           23.368             48.487
+    Cloud_exclusive           2158         7848            7439           409           23.174              7.366
+    Genome_specific           4110         4257            4110           147           44.137              3.996
+
+========== COMPLEMENTARY SUMMARY ==========
+                    category  gene_clusters  cluster_percent  gene_copies
+              is_core_strict            270            2.899        13824
+      is_soft_core_inclusive            868            9.321        42776
+                is_accessory           9042           97.101        92715
+         is_single_copy_core             76            0.816         3648
+           is_multicopy_core            194            2.083        10176
+           is_true_singleton           4013           43.095         4013
+is_genome_specific_multicopy             97            1.042          244
+        is_multicopy_cluster           1779           19.104        58307
+
+========== PREVALENCE DISTRIBUTION ==========
+ genomes_present  gene_clusters  gene_copies  prevalence_percent  cluster_percent
+               1           4110         4257               2.083           44.137
+               2            880         1828               4.167            9.450
+               3            443         1394               6.250            4.757
+               4            286         1206               8.333            3.071
+               5            227         1221              10.417            2.438
+               6            183         1168              12.500            1.965
+               7            139         1031              14.583            1.493
+               8            138         1182              16.667            1.482
+               9            240         2272              18.750            2.577
+              10            186         1948              20.833            1.997
+              11            167         1924              22.917            1.793
+              12             80         1029              25.000            0.859
+              13             99         1372              27.083            1.063
+              14             46          696              29.167            0.494
+              15             87         1384              31.250            0.934
+              16             43          782              33.333            0.462
+              17             38          688              35.417            0.408
+              18             41          767              37.500            0.440
+              19             34          679              39.583            0.365
+              20             25          548              41.667            0.268
+              21             28          629              43.750            0.301
+              22             20          468              45.833            0.215
+              23             27          642              47.917            0.290
+              24             16          402              50.000            0.172
+              25             20          528              52.083            0.215
+              26             27          732              54.167            0.290
+              27             34          964              56.250            0.365
+              28             35         1033              58.333            0.376
+              29             17          515              60.417            0.183
+              30              8          240              62.500            0.086
+              31             21          671              64.583            0.226
+              32             38         1276              66.667            0.408
+              33             32         1096              68.750            0.344
+              34             22          771              70.833            0.236
+              35             24          876              72.917            0.258
+              36             24          952              75.000            0.258
+              37             24          967              77.083            0.258
+              38             17          660              79.167            0.183
+              39             38         1528              81.250            0.408
+              40             35         1432              83.333            0.376
+              41             45         1924              85.417            0.483
+              42             60         2612              87.500            0.644
+              43             87         3812              89.583            0.934
+              44             95         4300              91.667            1.020
+              45            158         7357              93.750            1.697
+              46            279        13320              95.833            2.996
+              47            319        15632              97.917            3.426
+              48            270        13824             100.000            2.899
+
+========== EXPORT ==========
+Saved: PAN_cluster_classification.tsv | 9312 rows
+Saved: PAN_composition_summary.tsv | 5 rows
+Saved: PAN_complementary_summary.tsv | 8 rows
+Saved: PAN_prevalence_distribution.tsv | 48 rows
+
+========== FINAL SUMMARY ==========
+Classified clusters: 9312/9312
+Gene copies: 106539
+Main categories: 5
+Unclassified clusters: 0
+Category overlap: 0 (main categories)
+Complementary classification: PASS
+Prevalence distribution: PASS
+Exported TSV files: 4
+
+PASS : PAN CLUSTER CLASSIFICATION

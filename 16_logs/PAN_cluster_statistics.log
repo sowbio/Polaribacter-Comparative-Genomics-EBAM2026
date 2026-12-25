@@ -1,0 +1,43 @@
+========== DATABASE VALIDATION ==========
+Genomes: 48
+SQLite integrity: PASS
+
+========== CLUSTER MEMBERSHIP ==========
+Clustered proteins: 106539
+Gene clusters: 9312
+
+========== COPY NUMBER ==========
+Occupied pairs: 101764
+
+========== CLUSTER STATISTICS ==========
+Cluster statistics: PASS
+
+========== MATRIX AUDIT ==========
+PASS | gene_cluster_frequencies | 446976 cells
+PASS | gene_cluster_presence_absence | 446976 cells
+
+========== DESCRIPTIVE STATISTICS ==========
+       genomes_present  genomes_absent  prevalence_percent  total_gene_copies  multicopy_genomes  max_copies_per_genome  extra_gene_copies
+count         9312.000        9312.000            9312.000           9312.000           9312.000               9312.000           9312.000
+mean            10.928          37.072              22.767             11.441              0.454                  1.221              0.513
+std             15.951          15.951              33.231             16.810              1.754                  0.541              2.380
+min              1.000           0.000               2.083              1.000              0.000                  1.000              0.000
+25%              1.000          37.000               2.083              1.000              0.000                  1.000              0.000
+50%              2.000          46.000               4.167              2.000              0.000                  1.000              0.000
+75%             11.000          47.000              22.917             12.000              0.000                  1.000              0.000
+max             48.000          47.000             100.000            163.000             48.000                 10.000            115.000
+
+========== EXPORT ==========
+
+========== FINAL SUMMARY ==========
+Genomes: 48
+Gene clusters: 9312
+Clustered proteins: 106539
+Occupied pairs: 101764
+Absent pairs: 345212
+Extra gene copies: 4775
+Frequency matrix: PASS
+Presence-absence matrix: PASS
+Exported TSV files: 2
+
+PASS : PAN CLUSTER STATISTICS

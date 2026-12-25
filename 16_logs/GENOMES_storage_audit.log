@@ -1,0 +1,132 @@
+PASS : G20110509_Bin_30_1 | Proteins and pairs identical
+PASS : G20110530_Bin_44_1 | Proteins and pairs identical
+PASS : G20110523_Bin_54_1 | Proteins and pairs identical
+PASS : G20110519_Bin_30_1 | Proteins and pairs identical
+PASS : G20120503_Bin_35_1 | Proteins and pairs identical
+PASS : G20110512_Bin_84_1 | Proteins and pairs identical
+PASS : G20120426_Bin_74_1 | Proteins and pairs identical
+PASS : G20100518_Bin_42_1 | Proteins and pairs identical
+PASS : G20110512_Bin_60 | Proteins and pairs identical
+PASS : G20110523_Bin_132 | Proteins and pairs identical
+PASS : G20120503_Bin_22_2 | Proteins and pairs identical
+PASS : G20110519_Bin_97 | Proteins and pairs identical
+PASS : G20110516_Bin_82 | Proteins and pairs identical
+PASS : G20120510_Bin_20_2 | Proteins and pairs identical
+PASS : G20100330_Bin_63 | Proteins and pairs identical
+PASS : G20100408_Bin_85_1 | Proteins and pairs identical
+PASS : G20110428_Bin_126_1 | Proteins and pairs identical
+PASS : G20110512_Bin_48 | Proteins and pairs identical
+PASS : G20110509_Bin_92 | Proteins and pairs identical
+PASS : G20120524_Bin_96_2 | Proteins and pairs identical
+PASS : G20120607_Bin_88_1 | Proteins and pairs identical
+PASS : G20100420_Bin_25 | Proteins and pairs identical
+PASS : G20100413_Bin_64 | Proteins and pairs identical
+PASS : G20110506_Bin_86_1 | Proteins and pairs identical
+PASS : G20100423_Bin_30 | Proteins and pairs identical
+PASS : G20100518_Bin_111 | Proteins and pairs identical
+PASS : G20100511_Bin_62 | Proteins and pairs identical
+PASS : G20100430_Bin_64 | Proteins and pairs identical
+PASS : G20100504_Bin_100 | Proteins and pairs identical
+PASS : G20100408_Bin_74 | Proteins and pairs identical
+PASS : G20100413_Bin_59 | Proteins and pairs identical
+PASS : G20100423_Bin_63 | Proteins and pairs identical
+PASS : G20100504_Bin_96 | Proteins and pairs identical
+PASS : G20100430_Bin_66_1 | Proteins and pairs identical
+PASS : G20100420_Bin_62_1 | Proteins and pairs identical
+PASS : G20100430_Bin_65_1 | Proteins and pairs identical
+PASS : G20100504_Bin_70_1 | Proteins and pairs identical
+PASS : G20100511_Bin_60 | Proteins and pairs identical
+PASS : G20100518_Bin_59 | Proteins and pairs identical
+PASS : G20110516_Bin_15_1 | Proteins and pairs identical
+PASS : G20110519_Bin_54 | Proteins and pairs identical
+PASS : GHel1_33_49 | Proteins and pairs identical
+PASS : GHel1_33_78 | Proteins and pairs identical
+PASS : GHel1_33_96 | Proteins and pairs identical
+PASS : GHel1_85 | Proteins and pairs identical
+PASS : GHel1_88 | Proteins and pairs identical
+PASS : GKT15 | Proteins and pairs identical
+PASS : GKT25b | Proteins and pairs identical
+
+========== FUNCTIONAL STORAGE AUDIT ==========
+
+COG24_CATEGORY
+  identical                   : 82131
+  pairs                       : 82131
+
+COG24_FUNCTION
+  identical                   : 82131
+  pairs                       : 82131
+
+COG24_PATHWAY
+  identical                   : 29123
+  pairs                       : 29123
+
+KEGG_BRITE
+  identical                   : 55764
+  multiple                    : 933
+  one_original_retained       : 933
+  pairs                       : 56697
+
+KEGG_Class
+  identical                   : 16243
+  multiple                    : 229
+  one_original_retained       : 229
+  pairs                       : 16472
+
+KEGG_Module
+  identical                   : 16243
+  multiple                    : 229
+  one_original_retained       : 229
+  pairs                       : 16472
+
+KOfam
+  identical                   : 55887
+  multiple                    : 933
+  one_original_retained       : 933
+  pairs                       : 56820
+
+========== MULTIPLE ANNOTATION EXAMPLES ==========
+
+Genome: G20110509_Bin_30_1
+Gene: 1060 | Source: KOfam
+CONTIGS.db: [('K12524', 'bifunctional aspartokinase / homoserine dehydrogenase 1 [EC:2.7.2.4 1.1.1.3]', 0), ('K00641', 'homoserine O-acetyltransferase/O-succinyltransferase [EC:2.3.1.31 2.3.1.46]', 7.2e-71)]
+GENOMES.db: [('K12524', 'bifunctional aspartokinase / homoserine dehydrogenase 1 [EC:2.7.2.4 1.1.1.3]', 0)]
+
+Genome: G20110509_Bin_30_1
+Gene: 758 | Source: KOfam
+CONTIGS.db: [('K14393', 'cation/acetate symporter', 2e-205), ('K03307', 'solute:Na+ symporter, SSS family', 4.9e-85)]
+GENOMES.db: [('K14393', 'cation/acetate symporter', 2e-205)]
+
+Genome: G20110509_Bin_30_1
+Gene: 546 | Source: KOfam
+CONTIGS.db: [('K01749', 'hydroxymethylbilane synthase [EC:2.5.1.61]', 9.6e-110), ('K01719', 'uroporphyrinogen-III synthase [EC:4.2.1.75]', 7.8e-28)]
+GENOMES.db: [('K01749', 'hydroxymethylbilane synthase [EC:2.5.1.61]', 9.6e-110)]
+
+Genome: G20110509_Bin_30_1
+Gene: 694 | Source: KOfam
+CONTIGS.db: [('K22230', 'scyllo-inositol 2-dehydrogenase (NADP+) [EC:1.1.1.-]', 1.3e-79), ('K00078', 'dihydrodiol dehydrogenase / D-xylose 1-dehydrogenase (NADP) [EC:1.3.1.20 1.1.1.179]', 3.7e-96)]
+GENOMES.db: [('K00078', 'dihydrodiol dehydrogenase / D-xylose 1-dehydrogenase (NADP) [EC:1.3.1.20 1.1.1.179]', 3.7e-96)]
+
+Genome: G20110509_Bin_30_1
+Gene: 1000 | Source: KOfam
+CONTIGS.db: [('K16091', 'Fe(3+) dicitrate transport protein', 2.2e-212), ('K02014', 'iron complex outermembrane recepter protein', 9.4e-67)]
+GENOMES.db: [('K16091', 'Fe(3+) dicitrate transport protein', 2.2e-212)]
+
+Genome: G20110509_Bin_30_1
+Gene: 719 | Source: KOfam
+CONTIGS.db: [('K01729', 'poly(beta-D-mannuronate) lyase [EC:4.2.2.3]', 1.1e-134), ('K19053', 'chondroitin B lyase [EC:4.2.2.19]', 7e-112)]
+GENOMES.db: [('K01729', 'poly(beta-D-mannuronate) lyase [EC:4.2.2.3]', 1.1e-134)]
+
+Genome: G20110509_Bin_30_1
+Gene: 722 | Source: KOfam
+CONTIGS.db: [('K00033', '6-phosphogluconate dehydrogenase [EC:1.1.1.44 1.1.1.343]', 2.7e-176), ('K00851', 'gluconokinase [EC:2.7.1.12]', 3.4e-61)]
+GENOMES.db: [('K00033', '6-phosphogluconate dehydrogenase [EC:1.1.1.44 1.1.1.343]', 2.7e-176)]
+
+Genome: G20110509_Bin_30_1
+Gene: 948 | Source: KOfam
+CONTIGS.db: [('K09810', 'lipoprotein-releasing system ATP-binding protein [EC:7.6.2.-]', 2e-106), ('K02003', 'putative ABC transport system ATP-binding protein', 2.1e-89)]
+GENOMES.db: [('K09810', 'lipoprotein-releasing system ATP-binding protein [EC:7.6.2.-]', 2e-106)]
+
+Protein sequences: IDENTICAL
+Gene-source pairs: IDENTICAL
+PASS : STORAGE STRUCTURAL AUDIT

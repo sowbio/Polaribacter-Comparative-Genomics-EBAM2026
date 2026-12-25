@@ -1,0 +1,57 @@
+========== INPUT VALIDATION ==========
+Input genomes: 48/48
+Genome identifiers: UNIQUE
+GENOMES.db identifiers: IDENTICAL
+
+Original clade labels:
+2-a           11
+1-a            9
+3-a            9
+3-b            6
+1-b            5
+2-b            4
+unassigned     4
+Name: clade, dtype: int64
+
+========== METADATA EXPORT ==========
+pan_layers_classification.tsv: 48 genomes, 3 variables
+pan_layers_quality.tsv: 48 genomes, 5 variables
+pan_layers_genome_features.tsv: 48 genomes, 5 variables
+pan_layers_taxonomy.tsv: 48 genomes, 3 variables
+
+========== CLADE DISTRIBUTION ==========
+1-a            9
+1-b            5
+2-a           11
+2-b            4
+3-a            9
+3-b            6
+Unassigned     4
+Name: Clade, dtype: int64
+
+========== GENOME TYPES ==========
+MAG        41
+Isolate     7
+Name: Genome_type, dtype: int64
+
+========== SAMPLING YEARS ==========
+Y2010      20
+Y2011      15
+Unknown     7
+Y2012       6
+Name: Sampling_year, dtype: int64
+
+========== QUALITY GROUPS ==========
+Strict           27
+Filtered_only    16
+Below_filter      5
+Name: Quality_group, dtype: int64
+
+========== FINAL SUMMARY ==========
+Genomes: 48
+Metadata groups: 4
+Metadata variables: 16
+Genome name matching: PASS
+Missing metadata cells: 0
+
+PASS : PAN METADATA PREPARATION

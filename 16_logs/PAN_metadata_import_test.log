@@ -1,0 +1,86 @@
+
+========== IMPORT: classification ==========
+                                                                               
+* 07_pangenome/metadata/pan_layers_classification.tsv successfully loaded
+
+                                                                               
+New data for 'layers' in data group 'classification'
+===============================================
+                                                                               Data key "Clade" .............................: Predicted type: str
+                                                                               Data key "Genome_type" .......................: Predicted type: str
+                                                                               Data key "Sampling_year" .....................: Predicted type: str
+
+                                                                               
+NEW DATA
+===============================================
+                                                                               Database .....................................: pan
+                                                                               Data group ...................................: classification
+                                                                               Data table ...................................: layers
+                                                                               New data keys ................................: Clade, Genome_type, Sampling_year.
+
+
+========== IMPORT: quality ==========
+                                                                               
+* 07_pangenome/metadata/pan_layers_quality.tsv successfully loaded
+
+                                                                               
+New data for 'layers' in data group 'quality'
+===============================================
+                                                                               Data key "Completeness_pct" ..................: Predicted type: float
+                                                                               Data key "Redundancy_pct" ....................: Predicted type: float
+                                                                               Data key "N50_bp" ............................: Predicted type: int
+                                                                               Data key "Contig_count" ......................: Predicted type: int
+                                                                               Data key "Quality_group" .....................: Predicted type: str
+
+                                                                               
+NEW DATA
+===============================================
+                                                                               Database .....................................: pan
+                                                                               Data group ...................................: quality
+                                                                               Data table ...................................: layers
+                                                                               New data keys ................................: Completeness_pct, Redundancy_pct, N50_bp, Contig_count, Quality_group.
+
+
+========== IMPORT: genome_features ==========
+                                                                               
+* 07_pangenome/metadata/pan_layers_genome_features.tsv successfully loaded
+
+                                                                               
+New data for 'layers' in data group 'genome_features'
+===============================================
+                                                                               Data key "Assembly_size_Mbp" .................: Predicted type: float
+                                                                               Data key "Estimated_size_Mbp" ................: Predicted type: float
+                                                                               Data key "GC_pct" ............................: Predicted type: float
+                                                                               Data key "Coding_gene_count" .................: Predicted type: int
+                                                                               Data key "Gene_density" ......................: Predicted type: float
+
+                                                                               
+NEW DATA
+===============================================
+                                                                               Database .....................................: pan
+                                                                               Data group ...................................: genome_features
+                                                                               Data table ...................................: layers
+                                                                               New data keys ................................: Assembly_size_Mbp, Estimated_size_Mbp, GC_pct, Coding_gene_count, Gene_density.
+
+
+========== IMPORT: taxonomy ==========
+                                                                               
+* 07_pangenome/metadata/pan_layers_taxonomy.tsv successfully loaded
+
+                                                                               
+New data for 'layers' in data group 'taxonomy'
+===============================================
+                                                                               Data key "GTDB_genus" ........................: Predicted type: str
+                                                                               Data key "GTDB_species" ......................: Predicted type: str
+                                                                               Data key "Taxonomic_support_pct" .............: Predicted type: float
+
+                                                                               
+NEW DATA
+===============================================
+                                                                               Database .....................................: pan
+                                                                               Data group ...................................: taxonomy
+                                                                               Data table ...................................: layers
+                                                                               New data keys ................................: GTDB_genus, GTDB_species, Taxonomic_support_pct.
+
+
+PASS : ALL FOUR METADATA GROUPS IMPORTED

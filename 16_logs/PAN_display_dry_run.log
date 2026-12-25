@@ -1,0 +1,13 @@
+                                                                               Interactive mode .............................: pan
+                                                                               Functions found .............................................: COG24_CATEGORY, COG24_FUNCTION, KOfam, KEGG_BRITE, COG24_PATHWAY, KEGG_Class, KEGG_Module
+                                                                               Genomes storage .............................................: Initialized (storage hash: hashc938b0bc)
+                                                                               Num genomes in storage ......................................: 48
+                                                                               Num genomes will be used ....................................: 48
+                                                                               Pan DB ......................................................: Initialized: 07_pangenome/global/Polaribacter_48/Polaribacter_48-PAN.db (v. 21)
+                                                                               Gene cluster homogeneity estimates ..........................: Functional: [YES]; Geometric: [YES]; Combined: [YES]
+                                                                               
+* Gene clusters are initialized for all 9312 gene clusters in the database.
+
+                                                                               
+* Dry run? Kthxbai.
+

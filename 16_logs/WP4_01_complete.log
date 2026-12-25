@@ -1,0 +1,160 @@
+
+======================================================================
+WP4.01A - INPUT VALIDATION
+======================================================================
+EXPORT: FUNC_genome_metadata.tsv | 48 rows
+Genomes: 48
+MAGs: 41
+Proteins: 106541
+Annotation rows: 342172
+PASS : WP4.01A
+
+======================================================================
+WP4.01B - ANNOTATION COVERAGE
+======================================================================
+EXPORT: FUNC_annotation_coverage.tsv | 48 rows
+COG_only     27014
+KEGG_only     1703
+Both         55117
+Neither      22707
+Either       83834
+dtype: int64
+PASS : WP4.01B
+
+======================================================================
+WP4.01C - COG PROFILES
+======================================================================
+EXPORT: FUNC_COG_category_dictionary.tsv | 25 rows
+COG categories: 25
+COG families: 1977
+COG pathway labels: 73
+PASS : WP4.01C
+
+======================================================================
+WP4.01D - KEGG PROFILES
+======================================================================
+EXPORT: FUNC_KEGG_pathway_dictionary.tsv | 176 rows
+EXPORT: FUNC_accession_parsing_audit.tsv | 4 rows
+KO families: 1788
+KEGG modules with associated proteins: 281
+KEGG pathway identifiers: 176
+PASS : WP4.01D
+
+======================================================================
+WP4.01E - NORMALIZATION
+======================================================================
+EXPORT: FUNC_COG_category_protein_associations.tsv | 93306 rows
+EXPORT: FUNC_COG_category_genome_profiles.tsv | 1200 rows
+EXPORT: FUNC_COG_function_protein_associations.tsv | 86933 rows
+EXPORT: FUNC_COG_function_genome_profiles.tsv | 94896 rows
+EXPORT: FUNC_COG_pathway_protein_associations.tsv | 29436 rows
+EXPORT: FUNC_COG_pathway_genome_profiles.tsv | 3504 rows
+EXPORT: FUNC_KO_protein_associations.tsv | 57754 rows
+EXPORT: FUNC_KO_genome_profiles.tsv | 85824 rows
+EXPORT: FUNC_KEGG_module_protein_associations.tsv | 35879 rows
+EXPORT: FUNC_KEGG_module_genome_profiles.tsv | 13488 rows
+EXPORT: FUNC_KEGG_class_protein_associations.tsv | 21109 rows
+EXPORT: FUNC_KEGG_class_genome_profiles.tsv | 576 rows
+EXPORT: FUNC_KEGG_subclass_protein_associations.tsv | 22991 rows
+EXPORT: FUNC_KEGG_subclass_genome_profiles.tsv | 1776 rows
+EXPORT: FUNC_KEGG_BRITE_category_protein_associations.tsv | 57175 rows
+EXPORT: FUNC_KEGG_BRITE_category_genome_profiles.tsv | 1344 rows
+EXPORT: FUNC_KEGG_pathway_protein_associations.tsv | 58504 rows
+EXPORT: FUNC_KEGG_pathway_genome_profiles.tsv | 8448 rows
+EXPORT: FUNC_KEGG_BRITE_general_protein_associations.tsv | 119845 rows
+EXPORT: FUNC_KEGG_BRITE_general_genome_profiles.tsv | 5040 rows
+EXPORT: FUNC_feature_inventory.tsv | 10 rows
+       feature_type  distinct_features  protein_feature_associations  annotated_proteins  genome_profile_rows
+       COG_category                 25                         93306               82131                 1200
+       COG_function               1977                         86933               82131                94896
+        COG_pathway                 73                         29436               29123                 3504
+                 KO               1788                         57754               56820                85824
+        KEGG_module                281                         35879               16472                13488
+         KEGG_class                 12                         21109               16472                  576
+      KEGG_subclass                 37                         22991               16472                 1776
+KEGG_BRITE_category                 28                         57175               41273                 1344
+       KEGG_pathway                176                         58504               32105                 8448
+ KEGG_BRITE_general                105                        119845               56697                 5040
+PASS : WP4.01E
+
+======================================================================
+WP4.01F/G - CLADE COMPARISONS
+======================================================================
+EXPORT: FUNC_dataset_inventory.tsv | 45 rows
+EXPORT: FUNC_COG_category_clade_summary.tsv | 1125 rows
+EXPORT: FUNC_COG_function_clade_summary.tsv | 88965 rows
+EXPORT: FUNC_COG_pathway_clade_summary.tsv | 3285 rows
+EXPORT: FUNC_KO_clade_summary.tsv | 80460 rows
+EXPORT: FUNC_KEGG_module_clade_summary.tsv | 12645 rows
+EXPORT: FUNC_KEGG_class_clade_summary.tsv | 540 rows
+EXPORT: FUNC_KEGG_subclass_clade_summary.tsv | 1665 rows
+EXPORT: FUNC_KEGG_BRITE_category_clade_summary.tsv | 1260 rows
+EXPORT: FUNC_KEGG_pathway_clade_summary.tsv | 7920 rows
+EXPORT: FUNC_KEGG_BRITE_general_clade_summary.tsv | 4725 rows
+EXPORT: FUNC_clade_annotation_coverage.tsv | 315 rows
+EXPORT: FUNC_COG_targeted_comparison.tsv | 270 rows
+clade feature  genomes  mean_count  mean_per_1000  mean_per_Mbp
+  1-a       C        9      97.222         47.978        44.456
+  1-a       E        9     175.444         85.926        79.495
+  1-a       G        9      98.222         46.416        42.513
+  1-b       C        5      97.000         50.675        46.728
+  1-b       E        5     131.600         68.591        63.010
+  1-b       G        5      71.200         37.182        34.233
+  2-a       C       11      91.091         46.173        44.972
+  2-a       E       11     173.273         87.802        85.467
+  2-a       G       11      66.182         33.521        32.620
+  2-b       C        4      90.750         46.806        44.262
+  2-b       E        4     179.500         92.611        87.564
+  2-b       G        4      78.250         40.344        38.180
+  3-a       C        6     129.333         50.899        44.875
+  3-a       E        6     195.000         76.743        67.656
+  3-a       G        6     109.000         42.892        37.802
+  3-b       C        6      84.333         40.134        37.493
+  3-b       E        6     166.667         79.319        74.094
+  3-b       G        6      89.667         42.656        39.863
+PASS : WP4.01F
+PASS : WP4.01G
+
+======================================================================
+WP4.01H - FIGURES
+======================================================================
+PASS : FUNC01_annotation_coverage
+PASS : FUNC02_COG_category_heatmap
+PASS : FUNC03_targeted_COG_categories
+PASS : FUNC04_KEGG_class_heatmap
+PASS : FUNC05_KEGG_pathway_categories
+EXPORT: FUNC_genome_functional_richness.tsv | 144 rows
+PASS : FUNC06_functional_richness
+PASS : FUNC07_quality_sensitivity
+
+======================================================================
+FINAL WP4.01 AUDIT
+======================================================================
+Original input files unchanged: PASS
+PDF: 7/7 | PASS
+SVG: 7/7 | PASS
+PNG: 7/7 | PASS
+
+========== FINAL SUMMARY ==========
+Genomes: 48
+Primary MAG dataset: 41
+Sensitivity datasets: 7 total
+Proteins: 106541
+Original annotations: 342172
+Functional feature types: 10
+Annotated by COG or KOfam: 83834
+Unannotated by both: 22707
+TSV files: 40
+Scientific figures: 7
+Graphic files: 21
+Execution time: 65.84 seconds
+WP4.01A: PASS
+WP4.01B: PASS
+WP4.01C: PASS
+WP4.01D: PASS
+WP4.01E: PASS
+WP4.01F: PASS
+WP4.01G: PASS
+WP4.01H: PASS
+
+PASS : WP4.01 COMPLETE

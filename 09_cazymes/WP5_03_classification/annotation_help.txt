@@ -1,0 +1,246 @@
+                                                                                
+ Usage: run_dbcan CAZyme_annotation [OPTIONS]                                   
+                                                                                
+ annotate CAZyme using run_dbcan with prokaryotic, metagenomics, and protein    
+ sequences.                                                                     
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│    --verbose              -v                         Shortcut for            │
+│                                                      --log-level DEBUG       │
+│                                                      (overrides --log-level  │
+│                                                      if both are passed).    │
+│    --log-file                 PATH                   Log file path           │
+│                                                      (truncates each run);   │
+│                                                      mirrors console when    │
+│                                                      set.                    │
+│    --log-level                [DEBUG|INFO|WARNING|E  Python logging level    │
+│                               RROR|CRITICAL]         for run_dbcan and       │
+│                                                      nested subcommands      │
+│                                                      (including easy_CGC /   │
+│                                                      easy_substrate steps).  │
+│                                                      DEBUG shows diagnostic  │
+│                                                      messages where          │
+│                                                      implemented. [default:  │
+│                                                      WARNING]                │
+│ *  --mode                     TEXT                   Input type: prok        │
+│                                                      (prokaryote DNA), meta  │
+│                                                      (metagenome DNA),       │
+│                                                      protein (amino-acid     │
+│                                                      FASTA). [default: prok] │
+│                                                      [required]              │
+│ *  --output_dir               DIRECTORY              Output directory        │
+│                                                      (created if needed).    │
+│                                                      All run_dbcan result    │
+│                                                      files are written here. │
+│                                                      [required]              │
+│ *  --input_raw_data           TEXT                   Path to input sequences │
+│                                                      (FASTA/FASTA.gz):       │
+│                                                      nucleotide for          │
+│                                                      prok/meta modes,        │
+│                                                      proteins when           │
+│                                                      --mode=protein.         │
+│                                                      [required]              │
+│ *  --db_dir                   DIRECTORY              Directory containing    │
+│                                                      dbCAN database files    │
+│                                                      (HMM, DIAMOND, etc.).   │
+│                                                      [required]              │
+│    --methods                  METHODS                CAZyme annotation       │
+│                                                      modules for             │
+│                                                      CAZyme_annotation /     │
+│                                                      easy_* step 1,          │
+│                                                      comma-separated.        │
+│                                                      Choices: diamond (CAZy  │
+│                                                      DIAMOND), hmm (dbCAN    │
+│                                                      HMM), dbCANsub          │
+│                                                      (dbCAN-sub HMM).        │
+│                                                      Example: --methods      │
+│                                                      diamond,hmm [default:   │
+│                                                      diamond,hmm,dbCANsub]   │
+│    --threads                  INTEGER                Parallel worker count   │
+│                                                      for supported tools     │
+│                                                      (DIAMOND, pyhmmer CPU   │
+│                                                      threads, etc.).         │
+│                                                      [default: 16]           │
+│    --verbose_option                                  Pass DIAMOND --verbose  │
+│                                                      (more DIAMOND stderr    │
+│                                                      output).                │
+│    --e_value_threshold        FLOAT                  Maximum E-value for     │
+│                                                      DIAMOND CAZy hits       │
+│                                                      (float; stricter =      │
+│                                                      smaller). [default:     │
+│                                                      1e-102]                 │
+│    --large_input_thresh…      INTEGER                If the input FASTA for  │
+│                                                      the HMM step exceeds    │
+│                                                      this size (MB), enable  │
+│                                                      large mode              │
+│                                                      automatically. Applies  │
+│                                                      to pyhmmer TF/STP in    │
+│                                                      gff_process (easy_*     │
+│                                                      step 2) as well—no      │
+│                                                      separate TF/STP memory  │
+│                                                      options. [default:      │
+│                                                      5000]                   │
+│    --large/--no-large                                Streaming-safe pyhmmer  │
+│                                                      mode for huge inputs    │
+│                                                      (less preload, lower    │
+│                                                      OOM risk). Applies to   │
+│                                                      pyhmmer TF/STP in       │
+│                                                      gff_process (easy_*     │
+│                                                      step 2) as well—no      │
+│                                                      separate TF/STP memory  │
+│                                                      options. [default:      │
+│                                                      no-large]               │
+│    --enable_memory_monit                             Track RAM and adapt     │
+│    oring/--no-enable_mem                             pyhmmer batching; use   │
+│    ory_monitoring                                    --no-enable_memory_moni │
+│                                                      toring to disable.      │
+│                                                      Applies to pyhmmer      │
+│                                                      TF/STP in gff_process   │
+│                                                      (easy_* step 2) as      │
+│                                                      well—no separate TF/STP │
+│                                                      memory options.         │
+│                                                      [default:               │
+│                                                      enable_memory_monitorin │
+│                                                      g]                      │
+│    --max_retries              INTEGER                Retries after           │
+│                                                      MemoryError during      │
+│                                                      pyhmmer HMM search,     │
+│                                                      halving batch each      │
+│                                                      retry. Applies to       │
+│                                                      pyhmmer TF/STP in       │
+│                                                      gff_process (easy_*     │
+│                                                      step 2) as well—no      │
+│                                                      separate TF/STP memory  │
+│                                                      options. [default: 3]   │
+│    --memory_safety_fact…      FLOAT                  Fraction of available   │
+│                                                      RAM used when           │
+│                                                      estimating automatic    │
+│                                                      batch_size (0.0–1.0;    │
+│                                                      lower = smaller         │
+│                                                      batches). Applies to    │
+│                                                      pyhmmer TF/STP in       │
+│                                                      gff_process (easy_*     │
+│                                                      step 2) as well—no      │
+│                                                      separate TF/STP memory  │
+│                                                      options. [default: 0.5] │
+│    --max_memory_usage         FLOAT                  If system memory usage  │
+│                                                      ratio exceeds this      │
+│                                                      (0.0–1.0), emit         │
+│                                                      warnings and tighten    │
+│                                                      batching. Applies to    │
+│                                                      pyhmmer TF/STP in       │
+│                                                      gff_process (easy_*     │
+│                                                      step 2) as well—no      │
+│                                                      separate TF/STP memory  │
+│                                                      options. [default: 0.8] │
+│    --batch_size               INTEGER                Protein sequences per   │
+│                                                      pyhmmer batch for dbCAN │
+│                                                      HMM; omit for automatic │
+│                                                      sizing from free RAM.   │
+│                                                      Applies to pyhmmer      │
+│                                                      TF/STP in gff_process   │
+│                                                      (easy_* step 2) as      │
+│                                                      well—no separate TF/STP │
+│                                                      memory options.         │
+│    --csv_buffer_size          INTEGER                Buffer this many HMM    │
+│                                                      hit rows before         │
+│                                                      flushing to TSV (larger │
+│                                                      = fewer writes,         │
+│                                                      slightly more RAM).     │
+│                                                      Applies to pyhmmer      │
+│                                                      TF/STP in gff_process   │
+│                                                      (easy_* step 2) as      │
+│                                                      well—no separate TF/STP │
+│                                                      memory options.         │
+│                                                      [default: 5000]         │
+│    --coverage_threshold…      FLOAT                  Minimum hit coverage    │
+│                                                      (0.0–1.0 fraction of    │
+│                                                      query length) for dbCAN │
+│                                                      HMM (step 1 only).      │
+│                                                      [default: 0.35]         │
+│    --e_value_threshold_…      FLOAT                  Maximum                 │
+│                                                      domain-independent      │
+│                                                      E-value to keep a dbCAN │
+│                                                      HMM hit (pyhmmer;       │
+│                                                      CAZyme_annotation /     │
+│                                                      easy_* step 1 only).    │
+│                                                      [default: 1e-15]        │
+│    --large_input_thresh…      INTEGER                dbCAN-sub: auto large   │
+│                                                      mode when input FASTA   │
+│                                                      exceeds this size (MB). │
+│                                                      [default: 5000]         │
+│    --large_dbsub/--no-la                             dbCAN-sub: force        │
+│    rge_dbsub                                         streaming-safe pyhmmer  │
+│                                                      mode. [default:         │
+│                                                      no-large_dbsub]         │
+│    --enable_memory_monit                             dbCAN-sub: enable RAM   │
+│    oring_dbsub/--no-enab                             monitoring and adaptive │
+│    le_memory_monitoring_                             batching. [default:     │
+│    dbsub                                             enable_memory_monitorin │
+│                                                      g_dbsub]                │
+│    --max_retries_dbsub        INTEGER                dbCAN-sub: max pyhmmer  │
+│                                                      retries after           │
+│                                                      MemoryError. [default:  │
+│                                                      3]                      │
+│    --memory_safety_fact…      FLOAT                  dbCAN-sub: RAM fraction │
+│                                                      used in automatic       │
+│                                                      batch_size estimate     │
+│                                                      (0.0–1.0). [default:    │
+│                                                      0.5]                    │
+│    --max_memory_usage_d…      FLOAT                  dbCAN-sub: system       │
+│                                                      memory usage ratio      │
+│                                                      threshold (0.0–1.0) for │
+│                                                      warnings / throttling.  │
+│                                                      [default: 0.8]          │
+│    --batch_size_dbsub         INTEGER                dbCAN-sub: sequences    │
+│                                                      per pyhmmer batch; omit │
+│                                                      for automatic sizing    │
+│                                                      (independent from       │
+│                                                      --batch_size).          │
+│    --csv_buffer_size_db…      INTEGER                dbCAN-sub: buffer this  │
+│                                                      many HMM hit rows       │
+│                                                      before flushing to      │
+│                                                      disk. [default: 5000]   │
+│    --coverage_threshold…      FLOAT                  Minimum hit coverage    │
+│                                                      (0.0–1.0) for dbCAN-sub │
+│                                                      HMM (step 1 only).      │
+│                                                      [default: 0.35]         │
+│    --e_value_threshold_…      FLOAT                  Maximum E-value to keep │
+│                                                      a dbCAN-sub HMM hit     │
+│                                                      (pyhmmer; step 1 only). │
+│                                                      [default: 1e-15]        │
+│    --force_topology/--no                             Recompute topology      │
+│    -force_topology                                   columns even when       │
+│                                                      overview already        │
+│                                                      contains predictions.   │
+│                                                      [default:               │
+│                                                      no-force_topology]      │
+│    --signalp_org              [other|euk]            SignalP organism class: │
+│                                                      other                   │
+│                                                      (bacteria/archaea) or   │
+│                                                      euk (eukaryotes).       │
+│                                                      [default: other]        │
+│    --deeptmhmm_python         TEXT                   Python interpreter used │
+│                                                      to launch DeepTMHMM     │
+│                                                      predict.py. [default:   │
+│                                                      python]                 │
+│    --deeptmhmm_dir            DIRECTORY              Directory that contains │
+│                                                      DeepTMHMM predict.py    │
+│                                                      (only used with         │
+│                                                      --run_deeptmhmm).       │
+│    --run_deeptmhmm/--no-                             Run a user-installed    │
+│    run_deeptmhmm                                     DeepTMHMM predict.py    │
+│                                                      and append              │
+│                                                      transmembrane           │
+│                                                      predictions to          │
+│                                                      overview. [default:     │
+│                                                      no-run_deeptmhmm]       │
+│    --run_signalp/--no-ru                             Run SignalP 6 (BioLib)  │
+│    n_signalp                                         on translated proteins  │
+│                                                      and append peptide      │
+│                                                      signal columns to       │
+│                                                      overview. [default:     │
+│                                                      no-run_signalp]         │
+│    --help                                            Show this message and   │
+│                                                      exit.                   │
+╰──────────────────────────────────────────────────────────────────────────────╯

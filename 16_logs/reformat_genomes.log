@@ -1,0 +1,1393 @@
+========================================
+Genome : 20100330_Bin_63
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100330_Bin_63.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100330_Bin_63.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 10
+                                                                               Total num nucleotides ........................: 2,179,488
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100330_Bin_63'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100330_Bin_63
+========================================
+Genome : 20100408_Bin_74
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100408_Bin_74.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100408_Bin_74.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 88
+                                                                               Total num nucleotides ........................: 2,858,501
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100408_Bin_74'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100408_Bin_74
+========================================
+Genome : 20100408_Bin_85_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100408_Bin_85_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100408_Bin_85_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 14
+                                                                               Total num nucleotides ........................: 2,180,564
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100408_Bin_85_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100408_Bin_85_1
+========================================
+Genome : 20100413_Bin_59
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100413_Bin_59.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100413_Bin_59.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 42
+                                                                               Total num nucleotides ........................: 2,922,208
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100413_Bin_59'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100413_Bin_59
+========================================
+Genome : 20100413_Bin_64
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100413_Bin_64.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100413_Bin_64.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 107
+                                                                               Total num nucleotides ........................: 2,239,880
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100413_Bin_64'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100413_Bin_64
+========================================
+Genome : 20100420_Bin_25
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100420_Bin_25.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100420_Bin_25.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 254
+                                                                               Total num nucleotides ........................: 2,001,383
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100420_Bin_25'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100420_Bin_25
+========================================
+Genome : 20100420_Bin_62_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100420_Bin_62_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100420_Bin_62_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 34
+                                                                               Total num nucleotides ........................: 2,894,587
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100420_Bin_62_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100420_Bin_62_1
+========================================
+Genome : 20100423_Bin_30
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100423_Bin_30.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100423_Bin_30.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 266
+                                                                               Total num nucleotides ........................: 1,831,412
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100423_Bin_30'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100423_Bin_30
+========================================
+Genome : 20100423_Bin_63
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100423_Bin_63.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100423_Bin_63.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 36
+                                                                               Total num nucleotides ........................: 2,937,260
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100423_Bin_63'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100423_Bin_63
+========================================
+Genome : 20100430_Bin_64
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100430_Bin_64.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100430_Bin_64.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 135
+                                                                               Total num nucleotides ........................: 2,054,866
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100430_Bin_64'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100430_Bin_64
+========================================
+Genome : 20100430_Bin_65_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100430_Bin_65_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100430_Bin_65_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 104
+                                                                               Total num nucleotides ........................: 2,199,804
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100430_Bin_65_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100430_Bin_65_1
+========================================
+Genome : 20100430_Bin_66_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100430_Bin_66_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100430_Bin_66_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 50
+                                                                               Total num nucleotides ........................: 2,820,701
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100430_Bin_66_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100430_Bin_66_1
+========================================
+Genome : 20100504_Bin_100
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100504_Bin_100.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100504_Bin_100.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 86
+                                                                               Total num nucleotides ........................: 2,083,063
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100504_Bin_100'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100504_Bin_100
+========================================
+Genome : 20100504_Bin_70_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100504_Bin_70_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100504_Bin_70_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 149
+                                                                               Total num nucleotides ........................: 2,153,776
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100504_Bin_70_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100504_Bin_70_1
+========================================
+Genome : 20100504_Bin_96
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100504_Bin_96.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100504_Bin_96.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 76
+                                                                               Total num nucleotides ........................: 2,863,228
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100504_Bin_96'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100504_Bin_96
+========================================
+Genome : 20100511_Bin_60
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100511_Bin_60.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100511_Bin_60.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 188
+                                                                               Total num nucleotides ........................: 2,278,014
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100511_Bin_60'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100511_Bin_60
+========================================
+Genome : 20100511_Bin_62
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100511_Bin_62.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100511_Bin_62.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 174
+                                                                               Total num nucleotides ........................: 2,025,272
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100511_Bin_62'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100511_Bin_62
+========================================
+Genome : 20100518_Bin_111
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100518_Bin_111.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100518_Bin_111.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 86
+                                                                               Total num nucleotides ........................: 2,037,064
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100518_Bin_111'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100518_Bin_111
+========================================
+Genome : 20100518_Bin_42_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100518_Bin_42_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100518_Bin_42_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 131
+                                                                               Total num nucleotides ........................: 2,589,784
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100518_Bin_42_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100518_Bin_42_1
+========================================
+Genome : 20100518_Bin_59
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20100518_Bin_59.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20100518_Bin_59.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 285
+                                                                               Total num nucleotides ........................: 2,257,215
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20100518_Bin_59'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20100518_Bin_59
+========================================
+Genome : 20110428_Bin_126_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110428_Bin_126_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110428_Bin_126_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 33
+                                                                               Total num nucleotides ........................: 2,189,427
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110428_Bin_126_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110428_Bin_126_1
+========================================
+Genome : 20110506_Bin_86_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110506_Bin_86_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110506_Bin_86_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 67
+                                                                               Total num nucleotides ........................: 2,039,152
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110506_Bin_86_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110506_Bin_86_1
+========================================
+Genome : 20110509_Bin_30_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110509_Bin_30_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110509_Bin_30_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 194
+                                                                               Total num nucleotides ........................: 2,325,130
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110509_Bin_30_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110509_Bin_30_1
+========================================
+Genome : 20110509_Bin_92
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110509_Bin_92.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110509_Bin_92.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 61
+                                                                               Total num nucleotides ........................: 2,112,012
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110509_Bin_92'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110509_Bin_92
+========================================
+Genome : 20110512_Bin_48
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110512_Bin_48.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110512_Bin_48.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 267
+                                                                               Total num nucleotides ........................: 1,763,997
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110512_Bin_48'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110512_Bin_48
+========================================
+Genome : 20110512_Bin_60
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110512_Bin_60.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110512_Bin_60.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 173
+                                                                               Total num nucleotides ........................: 2,819,318
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110512_Bin_60'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110512_Bin_60
+========================================
+Genome : 20110512_Bin_84_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110512_Bin_84_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110512_Bin_84_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 83
+                                                                               Total num nucleotides ........................: 2,278,868
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110512_Bin_84_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110512_Bin_84_1
+========================================
+Genome : 20110516_Bin_15_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110516_Bin_15_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110516_Bin_15_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 208
+                                                                               Total num nucleotides ........................: 2,296,938
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110516_Bin_15_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110516_Bin_15_1
+========================================
+Genome : 20110516_Bin_82
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110516_Bin_82.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110516_Bin_82.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 74
+                                                                               Total num nucleotides ........................: 2,158,999
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110516_Bin_82'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110516_Bin_82
+========================================
+Genome : 20110519_Bin_30_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110519_Bin_30_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110519_Bin_30_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 145
+                                                                               Total num nucleotides ........................: 1,668,939
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110519_Bin_30_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110519_Bin_30_1
+========================================
+Genome : 20110519_Bin_54
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110519_Bin_54.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110519_Bin_54.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 254
+                                                                               Total num nucleotides ........................: 2,310,741
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110519_Bin_54'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110519_Bin_54
+========================================
+Genome : 20110519_Bin_97
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110519_Bin_97.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110519_Bin_97.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 49
+                                                                               Total num nucleotides ........................: 2,167,638
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110519_Bin_97'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110519_Bin_97
+========================================
+Genome : 20110523_Bin_132
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110523_Bin_132.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110523_Bin_132.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 38
+                                                                               Total num nucleotides ........................: 2,145,022
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110523_Bin_132'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110523_Bin_132
+========================================
+Genome : 20110523_Bin_54_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110523_Bin_54_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110523_Bin_54_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 158
+                                                                               Total num nucleotides ........................: 1,712,497
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110523_Bin_54_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110523_Bin_54_1
+========================================
+Genome : 20110530_Bin_44_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20110530_Bin_44_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20110530_Bin_44_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 162
+                                                                               Total num nucleotides ........................: 2,090,629
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20110530_Bin_44_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20110530_Bin_44_1
+========================================
+Genome : 20120426_Bin_74_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120426_Bin_74_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120426_Bin_74_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 14
+                                                                               Total num nucleotides ........................: 2,685,446
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120426_Bin_74_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120426_Bin_74_1
+========================================
+Genome : 20120503_Bin_22_2
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120503_Bin_22_2.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120503_Bin_22_2.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 172
+                                                                               Total num nucleotides ........................: 2,124,573
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120503_Bin_22_2'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120503_Bin_22_2
+========================================
+Genome : 20120503_Bin_35_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120503_Bin_35_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120503_Bin_35_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 324
+                                                                               Total num nucleotides ........................: 1,944,707
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120503_Bin_35_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120503_Bin_35_1
+========================================
+Genome : 20120510_Bin_20_2
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120510_Bin_20_2.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120510_Bin_20_2.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 285
+                                                                               Total num nucleotides ........................: 1,855,586
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120510_Bin_20_2'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120510_Bin_20_2
+========================================
+Genome : 20120524_Bin_96_2
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120524_Bin_96_2.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120524_Bin_96_2.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 109
+                                                                               Total num nucleotides ........................: 1,992,502
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120524_Bin_96_2'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120524_Bin_96_2
+========================================
+Genome : 20120607_Bin_88_1
+                                                                               Input ........................................: 02_clean_genomes/decompressed/20120607_Bin_88_1.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/20120607_Bin_88_1.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 168
+                                                                               Total num nucleotides ........................: 1,884,469
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'G20120607_Bin_88_1'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] 20120607_Bin_88_1
+========================================
+Genome : Hel1_33_49
+                                                                               Input ........................................: 02_clean_genomes/decompressed/Hel1_33_49.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/Hel1_33_49.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 2
+                                                                               Total num nucleotides ........................: 3,012,752
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GHel1_33_49'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] Hel1_33_49
+========================================
+Genome : Hel1_33_78
+                                                                               Input ........................................: 02_clean_genomes/decompressed/Hel1_33_78.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/Hel1_33_78.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 1
+                                                                               Total num nucleotides ........................: 3,227,923
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GHel1_33_78'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] Hel1_33_78
+========================================
+Genome : Hel1_33_96
+                                                                               Input ........................................: 02_clean_genomes/decompressed/Hel1_33_96.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/Hel1_33_96.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 1
+                                                                               Total num nucleotides ........................: 3,095,995
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GHel1_33_96'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] Hel1_33_96
+========================================
+Genome : Hel1_85
+                                                                               Input ........................................: 02_clean_genomes/decompressed/Hel1_85.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/Hel1_85.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 4
+                                                                               Total num nucleotides ........................: 3,914,068
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GHel1_85'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] Hel1_85
+========================================
+Genome : Hel1_88
+                                                                               Input ........................................: 02_clean_genomes/decompressed/Hel1_88.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/Hel1_88.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 1
+                                                                               Total num nucleotides ........................: 3,996,527
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GHel1_88'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] Hel1_88
+========================================
+Genome : KT15
+                                                                               Input ........................................: 02_clean_genomes/decompressed/KT15.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/KT15.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 1
+                                                                               Total num nucleotides ........................: 3,221,776
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GKT15'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] KT15
+========================================
+Genome : KT25b
+                                                                               Input ........................................: 02_clean_genomes/decompressed/KT25b.fa
+                                                                               Output .......................................: 02_clean_genomes/formatted/KT25b.fa
+                                                                               
+WHAT WAS THERE
+===============================================
+                                                                               Total num contigs ............................: 1
+                                                                               Total num nucleotides ........................: 3,951,560
+                                                                               
+WHAT WAS ASKED
+===============================================
+                                                                               Simplify deflines? ...........................: Yes
+                                                                               Add prefix to sequence names? ................: Yes, add 'GKT25b'
+                                                                               Minimum length of contigs to keep ............: 0
+                                                                               Maximum length of contigs to keep ............: No limit
+                                                                               Max % gaps allowed ...........................: 100.00%
+                                                                               Max num gaps allowed .........................: 1,000,000
+                                                                               Exclude specific sequences? ..................: No
+                                                                               Keep specific sequences? .....................: No
+                                                                               Enforce sequence type? .......................: No
+                                                                               
+WHAT HAPPENED
+===============================================
+                                                                               Contigs removed ..............................: 0 (0.00% of all)
+                                                                               Nucleotides removed ..........................: 0 (0.00% of all)
+                                                                               Nucleotides modified .........................: 0 (0.00000% of all)
+                                                                               Deflines simplified ..........................: True
+[OK] KT25b
+Standardisation terminee.

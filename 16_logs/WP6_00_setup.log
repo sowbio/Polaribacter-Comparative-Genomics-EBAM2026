@@ -1,0 +1,372 @@
+==================================================
+WP6.00 - ENVIRONMENT AND INPUT AUDIT
+==================================================
+
+=== 1. SYSTEM RESOURCES ===
+Thu Dec 24 09:50:31 CET 2026
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.0Gi       4.7Gi       1.5Mi       228Mi       4.8Gi
+Swap:          4.0Gi       721Mi       3.3Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   91G  865G  10% /
+C:\             476G  399G   77G  84% /mnt/c
+16
+
+=== 2. SOFTWARE ===
+--- hmmsearch ---
+/root/miniconda3/envs/anvio-9/bin/hmmsearch
+--- hmmscan ---
+/root/miniconda3/envs/anvio-9/bin/hmmscan
+--- hmmpress ---
+/root/miniconda3/envs/anvio-9/bin/hmmpress
+--- hmmfetch ---
+/root/miniconda3/envs/anvio-9/bin/hmmfetch
+--- mafft ---
+NOT FOUND
+--- blastp ---
+/root/miniconda3/envs/anvio-9/bin/blastp
+--- diamond ---
+/root/miniconda3/envs/anvio-9/bin/diamond
+--- sqlite3 ---
+/root/miniconda3/envs/anvio-9/bin/sqlite3
+
+=== 3. HMMER VERSION ===
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Usage: hmmsearch [options] <hmmfile> <seqdb>
+
+Basic options:
+
+=== 4. DBCAN VERSION ===
+                                                                                
+ Usage: run_dbcan [OPTIONS] COMMAND [ARGS]...                                   
+                                                                                
+ Try 'run_dbcan --help' for help                                                
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ No such option '--version'. Did you mean '--verbose'?                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+                                                                                
+ERROR conda.cli.main_run:execute(148): `conda run run_dbcan --version` failed. (See above for error)
+
+=== 5. DBCAN AVAILABLE COMMANDS ===
+                                                                                
+ Usage: run_dbcan [OPTIONS] COMMAND [ARGS]...                                   
+                                                                                
+ use dbCAN tools to annotate and analyze CAZymes and CGCs.                      
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --verbose    -v                                Shortcut for --log-level      │
+│                                                DEBUG (overrides --log-level  │
+│                                                if both are passed).          │
+│ --log-file       PATH                          Log file path (truncates each │
+│                                                run); mirrors console when    │
+│                                                set.                          │
+│ --log-level      [DEBUG|INFO|WARNING|ERROR|CR  Python logging level for      │
+│                  ITICAL]                       run_dbcan and nested          │
+│                                                subcommands (including        │
+│                                                easy_CGC / easy_substrate     │
+│                                                steps). DEBUG shows           │
+│                                                diagnostic messages where     │
+│                                                implemented. [default:        │
+│                                                WARNING]                      │
+│ --help                                         Show this message and exit.   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────╮
+│ CAZyme_annotation     annotate CAZyme using run_dbcan with prokaryotic,      │
+│                       metagenomics, and protein sequences.                   │
+│ Pfam_null_cgc         identify CAZyme Gene Clusters(CGCs)                    │
+│ cgc_circle_plot       generate circular plots for CAZyme Gene                │
+│                       Clusters(CGCs).                                        │
+│ cgc_finder            identify CAZyme Gene Clusters(CGCs)                    │
+│ database              download dbCAN databases.                              │
+│ easy_CGC              Perform complete CGC analysis: CAZyme annotation, GFF  │
+│                       processing, and CGC identification in one step.        │
+│ easy_substrate        Perform complete CGC analysis: CAZyme annotation, GFF  │
+│                       processing, CGC identification, and substrate          │
+│                       prediction in one step.                                │
+│ gff_process           Generate GFF for CGC identification. need --input_gff  │
+│                       when --input_raw_data is protein sequence. if          │
+│                       --input_gff is not provided, will set default          │
+│                       <output_dir>/uniInput.gff.                             │
+│ substrate_prediction                                                         │
+│ version               show version information.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+=== 6. DBCAN DATABASE OPTIONS ===
+                                                                                
+ Usage: run_dbcan database [OPTIONS]                                            
+                                                                                
+ download dbCAN databases.                                                      
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│    --verbose              -v                          Shortcut for           │
+│                                                       --log-level DEBUG      │
+│                                                       (overrides --log-level │
+│                                                       if both are passed).   │
+│    --log-file                 PATH                    Log file path          │
+│                                                       (truncates each run);  │
+│                                                       mirrors console when   │
+│                                                       set.                   │
+│    --log-level                [DEBUG|INFO|WARNING|ER  Python logging level   │
+│                               ROR|CRITICAL]           for run_dbcan and      │
+│                                                       nested subcommands     │
+│                                                       (including easy_CGC /  │
+│                                                       easy_substrate steps). │
+│                                                       DEBUG shows diagnostic │
+│                                                       messages where         │
+│                                                       implemented. [default: │
+│                                                       WARNING]               │
+│    --verify-ssl/--no-ver                              Verify TLS             │
+│    ify-ssl                                            certificates for HTTPS │
+│                                                       downloads              │
+│                                                       (--no-verify-ssl:      │
+│                                                       insecure, not          │
+│                                                       recommended).          │
+│                                                       [default: verify-ssl]  │
+│    --no-overwrite                                     If set, skip           │
+│                                                       downloading files that │
+│                                                       already exist in       │
+│                                                       db_dir.                │
+│    --resume/--no-resume                               Resume partial         │
+│                                                       downloads when         │
+│                                                       supported              │
+│                                                       (--no-resume: always   │
+│                                                       fetch from scratch).   │
+│                                                       [default: resume]      │
+│    --retries                  INTEGER                 Retries for transient  │
+│                                                       HTTP/S3 download       │
+│                                                       failures. [default: 3] │
+│    --timeout                  INTEGER                 HTTP(S) request        │
+│                                                       timeout in seconds per │
+│                                                       download attempt.      │
+│                                                       [default: 30]          │
+│    --aws_s3                                           Download from the      │
+│                                                       pinned AWS S3 release; │
+│                                                       omit for HTTP          │
+│                                                       db_current (moving     │
+│                                                       snapshot).             │
+│    --cgc/--no-cgc                                     With --cgc (default):  │
+│                                                       download CGC-related   │
+│                                                       DB assets. With        │
+│                                                       --no-cgc: skip them    │
+│                                                       (database subcommand   │
+│                                                       only). [default: cgc]  │
+│ *  --db_dir                   DIRECTORY               Directory containing   │
+│                                                       dbCAN database files   │
+│                                                       (HMM, DIAMOND, etc.).  │
+│                                                       [required]             │
+│    --help                                             Show this message and  │
+│                                                       exit.                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+=== 7. EXISTING HMM DATABASES ===
+/root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913/dbCAN.hmm	129842960 bytes
+/root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913/dbCAN-sub.hmm	5132429983 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/tests/sandbox/workflows/ecophylo/Ribosomal_L16_external_hmm/genes.hmm.gz	14456 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/tests/sandbox/external_hmm_profile/genes.hmm.gz	52966 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/tests/sandbox/example_HMM_file/PF01029.hmm	63023 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/docs/programs/anvi-run-pfams.md	1315 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/docs/programs/anvi-setup-pfams.md	671 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/docs/programs/anvi-script-pfam-accessions-to-hmms-directory.md	781 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/docs/artifacts/pfams-data.md	243 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/docs/artifacts/pfam-accession.md	263 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/hmm/Ribosomal_RNA_18S/genes.hmm.gz	60847 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/hmm/Ribosomal_RNA_16S/genes.hmm.gz	145647 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/hmm/Bacteria_71/genes.hmm.gz	1060777 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/hmm/Archaea_76/genes.hmm.gz	1321074 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/hmm/Protista_83/genes.hmm.gz	1894002 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/._hmm_profiles_with_kofams_with_no_threshold.hmm	163 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/hmm_profiles_with_kofams_with_no_threshold.hmm	346583821 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/._anvio_hmm_profiles_for_stray_KOs.hmm	163 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/._anvio_hmm_profiles_for_stray_KOs.hmm.h3m	163 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/anvio_hmm_profiles_for_stray_KOs.hmm.h3m	143859036 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/orphan_data/anvio_hmm_profiles_for_stray_KOs.hmm	346917822 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/HMMs/Kofam.hmm	7143158010 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/HMMs/._Kofam.hmm.h3m	163 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/HMMs/._Kofam.hmm	163 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/HMMs/Kofam.hmm.h3m	2962123631 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/rRNAs/Ribosomal_RNA_23S/genes.hmm.gz	236098 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/rRNAs/Ribosomal_RNA_5S/genes.hmm.gz	12767 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/rRNAs/Ribosomal_RNA_12S/genes.hmm.gz	41716 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/rRNAs/Ribosomal_RNA_28S/genes.hmm.gz	176169 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/ANCHORS/Bac_DnaA_C/genes.hmm.gz	7516 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/POLYMERASES/RNA_Polymerase_Type_B/genes.hmm.gz	104587 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/POLYMERASES/RNA_Polymerase_Type_A/genes.hmm.gz	120457 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/HMM/POLYMERASES/DNA_Polymerase_Type_B/genes.hmm.gz	82518 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/__pycache__/pfam.cpython-310.pyc	21770 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/pfam_accessions_to_hmms_directory.py	7973 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/setup_pfams.py	2278 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/__pycache__/setup_pfams.cpython-310.pyc	2554 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/__pycache__/pfam_accessions_to_hmms_directory.cpython-310.pyc	6860 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/__pycache__/run_pfams.cpython-310.pyc	1448 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/cli/run_pfams.py	1237 bytes
+/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/pfam.py	26903 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/TE.hmm.gz	22526 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/KR.hmm.gz	19553 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/AMP.hmm.gz	45734 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/CStart.hmm.gz	27380 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/KS.hmm.gz	42914 bytes
+/root/miniconda3/envs/anvio-9/share/spades/biosynthetic_spades_hmms/AT.hmm.gz	28844 bytes
+/root/miniconda3/envs/anvio-9/share/spades/coronaspades_hmms/Phan-CoV.hmm.gz	372628 bytes
+/root/miniconda3/envs/anvio-9/share/spades/coronaspades_hmms/Pfam-A.SARS-CoV-2.hmm.gz	652403 bytes
+/root/miniconda3/envs/anvio-9/share/easel/demotic/examples/example.hmm	124370 bytes
+
+=== 8. WP6 INPUT FILES ===
+total 1.6M
+-rw-r--r-- 1 root root 645K Dec 24 09:33 PUL_CAZyme_concordant_evidence.tsv
+-rw-r--r-- 1 root root 714K Dec 24 09:33 PUL_CAZyme_primary_evidence.tsv
+-rw-r--r-- 1 root root 179K Dec 24 09:33 PUL_dbCANsub_substrate_predictions.tsv
+
+=== 9. DBCAN DATABASE CONTENT ===
+total 7.0G
+-rw-r--r-- 1 root root 2.1G Dec 23 16:32 CAZy.dmnd
+-rw-r--r-- 1 root root 4.8G Dec 23 17:02 dbCAN-sub.hmm
+-rw-r--r-- 1 root root 124M Dec 23 16:34 dbCAN.hmm
+-rw-r--r-- 1 root root  93K Dec 23 17:02 fam-substrate-mapping.tsv
+
+=== 10. GENOMIC COORDINATES AND METADATA ===
+CONTIGS databases: 48
+
+Example database: 20100330_Bin_63.db
+
+Available tables:
+['self', 'hmm_hits', 'hmm_hits_info', 'hmm_hits_in_splits', 'collections_info', 'collections_bins_info', 'collections_of_contigs', 'collections_of_splits', 'genes_in_contigs', 'genes_in_splits', 'splits_taxonomy', 'taxon_names', 'genes_taxonomy', 'contig_sequences', 'gene_functions', 'reaction_network_reactions', 'reaction_network_metabolites', 'reaction_network_kegg', 'gene_amino_acid_sequences', 'splits_basic_info', 'contigs_basic_info', 'nt_position_info', 'scg_taxonomy', 'trna_taxonomy', 'nucleotide_additional_data', 'amino_acid_additional_data', 'kmer_contigs', 'kmer_splits']
+
+TABLE: genes_in_contigs
+gene_callers_id numeric
+contig TEXT
+start numeric
+stop numeric
+direction TEXT
+partial numeric
+call_type numeric
+source TEXT
+version TEXT
+
+TABLE: genes_in_splits
+split TEXT
+gene_callers_id numeric
+start_in_split numeric
+stop_in_split numeric
+percentage_in_split numeric
+
+TABLE: gene_amino_acid_sequences
+gene_callers_id numeric
+sequence TEXT
+
+TABLE: gene_functions
+gene_callers_id numeric
+source TEXT
+accession TEXT
+function TEXT
+e_value numeric
+
+TABLE: contig_sequences
+contig str
+sequence str
+
+TABLE: contigs_basic_info
+contig str
+length numeric
+gc_content numeric
+num_splits numeric
+
+Example genomic coordinates:
+ gene_callers_id                        contig  start  stop direction  partial  call_type       source version
+               0 G20100330_Bin_63_000000000001      0  1197         f        1          1 pyrodigal-gv   0.3.2
+               1 G20100330_Bin_63_000000000001   1203  2811         f        0          1 pyrodigal-gv   0.3.2
+               2 G20100330_Bin_63_000000000001   2831  3932         f        0          1 pyrodigal-gv   0.3.2
+               3 G20100330_Bin_63_000000000001   3956  5633         f        0          1 pyrodigal-gv   0.3.2
+               4 G20100330_Bin_63_000000000001   5702  8504         f        0          1 pyrodigal-gv   0.3.2
+
+Total gene records: 106566
+
+FILE: PAN_final_protein_mapping.tsv
+Rows: 106541
+Columns: ['genome_name', 'gene_caller_id', 'partial', 'protein_length', 'protein_id', 'gene_cluster_id']
+     genome_name  gene_caller_id  partial  protein_length          protein_id gene_cluster_id
+G20100330_Bin_63               0        1             398 G20100330_Bin_63__0     GC_00001606
+G20100330_Bin_63               1        0             535 G20100330_Bin_63__1     GC_00001760
+
+FILE: FUNC_genome_metadata.tsv
+Rows: 48
+Columns: ['genome_id', 'genome_name', 'clade', 'genome_type', 'is_MAG', 'completeness', 'redundancy', 'pass_filtered', 'pass_strict', 'genome_size_Mbp', 'estimated_genome_size_Mbp', 'total_proteins']
+        genome_id        genome_name clade genome_type  is_MAG  completeness  redundancy  pass_filtered  pass_strict  genome_size_Mbp  estimated_genome_size_Mbp  total_proteins
+20110509_Bin_30_1 G20110509_Bin_30_1   1-a         MAG    True         81.69        1.41           True        False         2.325130                      2.846            2145
+20110530_Bin_44_1 G20110530_Bin_44_1   1-a         MAG    True         87.32        0.00           True        False         2.090629                      2.394            1993
+
+FILE: PUL_CAZyme_primary_evidence.tsv
+Rows: 3847
+Columns: ['protein_id', 'family', 'n_methods', 'methods', 'CAZyme_class', 'HMM_supported', 'dbCANsub_supported', 'family_concordant', 'degradative_class', 'evidence_status', 'genome_name', 'gene_caller_id', 'partial', 'protein_length', 'gene_cluster_id', 'genome_id', 'clade', 'genome_type', 'is_MAG', 'completeness', 'redundancy', 'pass_filtered', 'pass_strict', 'genome_size_Mbp', 'estimated_genome_size_Mbp', 'total_proteins']
+            protein_id family  n_methods      methods CAZyme_class  HMM_supported  dbCANsub_supported  family_concordant  degradative_class  evidence_status      genome_name  gene_caller_id  partial  protein_length gene_cluster_id       genome_id clade genome_type  is_MAG  completeness  redundancy  pass_filtered  pass_strict  genome_size_Mbp  estimated_genome_size_Mbp  total_proteins
+  G20100330_Bin_63__10    GT5          2 dbCANsub;hmm           GT           True                True               True              False HMM_and_dbCANsub G20100330_Bin_63              10        0             465     GC_00001790 20100330_Bin_63   2-a         MAG    True         98.59         0.0           True         True         2.179488                      2.211            2026
+G20100330_Bin_63__1014   GT51          2 dbCANsub;hmm           GT           True                True               True              False HMM_and_dbCANsub G20100330_Bin_63            1014        0             766     GC_00000358 20100330_Bin_63   2-a         MAG    True         98.59         0.0           True         True         2.179488                      2.211            2026
+
+FILE: PUL_CAZyme_concordant_evidence.tsv
+Rows: 3447
+Columns: ['protein_id', 'family', 'n_methods', 'methods', 'CAZyme_class', 'HMM_supported', 'dbCANsub_supported', 'family_concordant', 'degradative_class', 'evidence_status', 'genome_name', 'gene_caller_id', 'partial', 'protein_length', 'gene_cluster_id', 'genome_id', 'clade', 'genome_type', 'is_MAG', 'completeness', 'redundancy', 'pass_filtered', 'pass_strict', 'genome_size_Mbp', 'estimated_genome_size_Mbp', 'total_proteins']
+            protein_id family  n_methods      methods CAZyme_class  HMM_supported  dbCANsub_supported  family_concordant  degradative_class  evidence_status      genome_name  gene_caller_id  partial  protein_length gene_cluster_id       genome_id clade genome_type  is_MAG  completeness  redundancy  pass_filtered  pass_strict  genome_size_Mbp  estimated_genome_size_Mbp  total_proteins
+  G20100330_Bin_63__10    GT5          2 dbCANsub;hmm           GT           True                True               True              False HMM_and_dbCANsub G20100330_Bin_63              10        0             465     GC_00001790 20100330_Bin_63   2-a         MAG    True         98.59         0.0           True         True         2.179488                      2.211            2026
+G20100330_Bin_63__1014   GT51          2 dbCANsub;hmm           GT           True                True               True              False HMM_and_dbCANsub G20100330_Bin_63            1014        0             766     GC_00000358 20100330_Bin_63   2-a         MAG    True         98.59         0.0           True         True         2.179488                      2.211            2026
+
+FILE: PUL_dbCANsub_substrate_predictions.tsv
+Rows: 3902
+Columns: ['protein_id', 'subfamily_annotation', 'substrate_prediction']
+            protein_id subfamily_annotation substrate_prediction
+  G20100330_Bin_63__10       GT5_e50(3-461)                    -
+G20100330_Bin_63__1014    GT51_e218(61-238)                    -
+
+FILE: PAN_original_annotations.tsv
+Rows: 342172
+Columns: ['genome_name', 'gene_caller_id', 'source', 'accession', 'function', 'e_value', 'protein_id', 'gene_cluster_id']
+       genome_name  gene_caller_id         source accession                                                                          function      e_value            protein_id gene_cluster_id
+G20100518_Bin_42_1               0 COG24_FUNCTION   COG1526 Formate dehydrogenase assembly factor FdhD, a sulfurtransferase (FdhD) (PDB:2PW9) 4.640000e-89 G20100518_Bin_42_1__0     GC_00001292
+G20100518_Bin_42_1               0 COG24_CATEGORY         C                                                  Energy production and conversion 0.000000e+00 G20100518_Bin_42_1__0     GC_00001292
+
+PASS: GENOMIC INPUT AUDIT
+
+=== 11. TARGETED DOMAIN AVAILABILITY ===
+Annotation sources:
+COG24_FUNCTION    82131
+COG24_CATEGORY    82131
+KOfam             57754
+KEGG_BRITE        57631
+COG24_PATHWAY     29123
+KEGG_Module       16701
+KEGG_Class        16701
+
+Existing candidate annotation rows: 1417
+
+Candidate annotation sources:
+KOfam             733
+COG24_FUNCTION    528
+KEGG_BRITE        156
+
+Most frequent candidate annotations:
+source          accession                    function                                                                                                                                                                                                                                                                                                                                                                                        
+COG24_FUNCTION  COG3119                      Arylsulfatase A or related enzyme, AlkP superfamily (AslA) (PDB:1E1Z)                                                                                                                                                                                                                                                                                                                               420
+KOfam           K21572                       starch-binding outer membrane protein, SusD/RagB family                                                                                                                                                                                                                                                                                                                                             294
+                K21573                       TonB-dependent starch-binding outer membrane protein SusC                                                                                                                                                                                                                                                                                                                                           283
+COG24_FUNCTION  COG1262                      Formylglycine-generating enzyme, required for sulfatase activity, contains SUMF1/FGE domain (YfmG) (PDB:2AFT)                                                                                                                                                                                                                                                                                        86
+KEGG_BRITE      ko00001!!!ko01000            KEGG Orthology (KO)>>>09100 Metabolism>>>09103 Lipid metabolism>>>00600 Sphingolipid metabolism [PATH:ko00600]!!!Enzymes>>>3. Hydrolases>>>3.1  Acting on ester bonds>>>3.1.6  Sulfuric-ester hydrolases>>>3.1.6.1  arylsulfatase (type I)                                                                                                                                                           72
+KOfam           K01130                       arylsulfatase [EC:3.1.6.1]                                                                                                                                                                                                                                                                                                                                                                           72
+KEGG_BRITE      ko00001!!!ko00001!!!ko01000  KEGG Orthology (KO)>>>09100 Metabolism>>>09107 Glycan biosynthesis and metabolism>>>00531 Glycosaminoglycan degradation [PATH:ko00531]!!!KEGG Orthology (KO)>>>09140 Cellular Processes>>>09141 Transport and catabolism>>>04142 Lysosome [PATH:ko04142]!!!Enzymes>>>3. Hydrolases>>>3.1  Acting on ester bonds>>>3.1.6  Sulfuric-ester hydrolases>>>3.1.6.13  iduronate-2-sulfatase                 63
+KOfam           K01136                       iduronate 2-sulfatase [EC:3.1.6.13]                                                                                                                                                                                                                                                                                                                                                                  63
+COG24_FUNCTION  COG3119!!!COG3693            Arylsulfatase A or related enzyme, AlkP superfamily (AslA) (PDB:1E1Z)!!!Endo-1,4-beta-xylanase, GH35 family (XynA) (PDB:1B30)                                                                                                                                                                                                                                                                        21
+KEGG_BRITE      ko00001!!!ko01000            KEGG Orthology (KO)>>>09190 Not Included in Pathway or Brite>>>09191 Unclassified: metabolism>>>99980 Enzymes with EC numbers!!!Enzymes>>>3. Hydrolases>>>3.1  Acting on ester bonds>>>3.1.6  Sulfuric-ester hydrolases>>>3.1.6.6  choline-sulfatase                                                                                                                                                 11
+KOfam           K01133                       choline-sulfatase [EC:3.1.6.6]                                                                                                                                                                                                                                                                                                                                                                       11
+KEGG_BRITE      ko00001!!!ko00001!!!ko01000  KEGG Orthology (KO)>>>09100 Metabolism>>>09107 Glycan biosynthesis and metabolism>>>00531 Glycosaminoglycan degradation [PATH:ko00531]!!!KEGG Orthology (KO)>>>09140 Cellular Processes>>>09141 Transport and catabolism>>>04142 Lysosome [PATH:ko04142]!!!Enzymes>>>3. Hydrolases>>>3.1  Acting on ester bonds>>>3.1.6  Sulfuric-ester hydrolases>>>3.1.6.12  N-acetylgalactosamine-4-sulfatase      7
+KOfam           K01135                       arylsulfatase B [EC:3.1.6.12]                                                                                                                                                                                                                                                                                                                                                                         7
+KEGG_BRITE      ko00001!!!ko00001!!!ko01000  KEGG Orthology (KO)>>>09100 Metabolism>>>09103 Lipid metabolism>>>00600 Sphingolipid metabolism [PATH:ko00600]!!!KEGG Orthology (KO)>>>09140 Cellular Processes>>>09141 Transport and catabolism>>>04142 Lysosome [PATH:ko04142]!!!Enzymes>>>3. Hydrolases>>>3.1  Acting on ester bonds>>>3.1.6  Sulfuric-ester hydrolases>>>3.1.6.8  cerebroside-sulfatase                                           3
+KOfam           K01134                       arylsulfatase A [EC:3.1.6.8]                                                                                                                                                                                                                                                                                                                                                                          3
+COG24_FUNCTION  COG3119!!!COG6083            Arylsulfatase A or related enzyme, AlkP superfamily (AslA) (PDB:1E1Z)!!!Type IX system secreted protein, contains C-terminal sorting domain type A (CTD-A) (PUBMED:28396348)                                                                                                                                                                                                                          1
+
+EXPORT: 10_puls/WP6_00_setup/PUL_existing_annotation_candidates.tsv
+PASS: EXISTING ANNOTATION AUDIT
+
+==================================================
+END OF WP6.00 DIAGNOSTIC
+==================================================

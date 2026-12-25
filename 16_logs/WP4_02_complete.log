@@ -1,0 +1,158 @@
+
+======================================================================
+WP4.02 - INPUT VALIDATION
+======================================================================
+48 genomes validated
+41 MAGs in primary analysis
+10 functional profile types
+342172 original annotation rows
+
+======================================================================
+WP4.02A/B - FUNCTIONAL ENRICHMENT
+======================================================================
+COG_category comparisons: 150
+COG_function comparisons: 9450
+COG_pathway comparisons: 420
+KO comparisons: 8460
+KEGG_module comparisons: 1542
+KEGG_class comparisons: 72
+KEGG_subclass comparisons: 210
+KEGG_BRITE_category comparisons: 162
+KEGG_pathway comparisons: 990
+KEGG_BRITE_general comparisons: 600
+PASS : WP4.02A
+PASS : WP4.02B
+
+======================================================================
+WP4.02C - FDR CORRECTION
+======================================================================
+EXPORT: ENR_all_functional_tests.tsv | 22056 rows
+EXPORT: ENR_COG_category_tests.tsv | 150 rows
+EXPORT: ENR_COG_function_tests.tsv | 9450 rows
+EXPORT: ENR_COG_pathway_tests.tsv | 420 rows
+EXPORT: ENR_KO_tests.tsv | 8460 rows
+EXPORT: ENR_KEGG_module_tests.tsv | 1542 rows
+EXPORT: ENR_KEGG_class_tests.tsv | 72 rows
+EXPORT: ENR_KEGG_subclass_tests.tsv | 210 rows
+EXPORT: ENR_KEGG_BRITE_category_tests.tsv | 162 rows
+EXPORT: ENR_KEGG_pathway_tests.tsv | 990 rows
+EXPORT: ENR_KEGG_BRITE_general_tests.tsv | 600 rows
+EXPORT: ENR_global_FDR_candidates.tsv | 2431 rows
+EXPORT: ENR_enrichment_summary.tsv | 60 rows
+Total tests per statistical method: 22056
+Global-FDR candidate contrasts: 2431
+PASS : WP4.02C
+
+======================================================================
+WP4.02D/E/F - TARGETED FUNCTIONS
+======================================================================
+EXPORT: ENR_targeted_annotation_evidence.tsv | 22696 rows
+EXPORT: ENR_targeted_protein_associations.tsv | 19161 rows
+EXPORT: ENR_targeted_genome_profiles.tsv | 240 rows
+EXPORT: ENR_BRITE_peptidase_families.tsv | 2326 rows
+EXPORT: ENR_transporter_subgroups.tsv | 6447 rows
+EXPORT: ENR_carbohydrate_pathways.tsv | 7664 rows
+target_group
+COG_G                           4336
+EC3_4_peptidase_candidates      1480
+KEGG_carbohydrate_metabolism    4646
+KEGG_peptidase_candidates       2326
+KEGG_transporters               6373
+PASS : WP4.02D
+PASS : WP4.02E
+PASS : WP4.02F
+
+======================================================================
+WP4.02G - QUALITY SENSITIVITY
+======================================================================
+EXPORT: ENR_targeted_clade_summary.tsv | 120 rows
+EXPORT: ENR_targeted_statistical_tests.tsv | 120 rows
+EXPORT: ENR_candidate_quality_sensitivity.tsv | 7190 rows
+
+PRIMARY TARGETED FUNCTIONAL RESULTS
+clade                      feature  genomes  mean_count  mean_per_Mbp  mean_per_1000
+  1-a                        COG_G        9      98.222        42.513         46.416
+  1-a   EC3_4_peptidase_candidates        9      28.444        12.851         13.900
+  1-a KEGG_carbohydrate_metabolism        9      94.444        42.429         46.025
+  1-a    KEGG_peptidase_candidates        9      42.444        19.153         20.716
+  1-a            KEGG_transporters        9     126.667        56.256         61.203
+  1-b                        COG_G        5      71.200        34.233         37.182
+  1-b   EC3_4_peptidase_candidates        5      26.000        12.405         13.537
+  1-b KEGG_carbohydrate_metabolism        5      85.600        41.030         44.631
+  1-b    KEGG_peptidase_candidates        5      41.400        19.776         21.565
+  1-b            KEGG_transporters        5     112.200        53.707         58.488
+  2-a                        COG_G       11      66.182        32.620         33.521
+  2-a   EC3_4_peptidase_candidates       11      29.364        14.460         14.869
+  2-a KEGG_carbohydrate_metabolism       11      84.909        41.677         42.930
+  2-a    KEGG_peptidase_candidates       11      47.182        23.258         23.900
+  2-a            KEGG_transporters       11     109.000        53.566         55.137
+  2-b                        COG_G        4      78.250        38.180         40.344
+  2-b   EC3_4_peptidase_candidates        4      29.250        14.259         15.094
+  2-b KEGG_carbohydrate_metabolism        4      93.250        45.489         48.110
+  2-b    KEGG_peptidase_candidates        4      47.250        23.040         24.382
+  2-b            KEGG_transporters        4     122.000        59.499         62.943
+  3-a                        COG_G        6     109.000        37.802         42.892
+  3-a   EC3_4_peptidase_candidates        6      37.333        12.954         14.693
+  3-a KEGG_carbohydrate_metabolism        6     109.833        38.102         43.227
+  3-a    KEGG_peptidase_candidates        6      57.333        19.893         22.562
+  3-a            KEGG_transporters        6     159.000        55.156         62.575
+  3-b                        COG_G        6      89.667        39.863         42.656
+  3-b   EC3_4_peptidase_candidates        6      28.333        12.598         13.493
+  3-b KEGG_carbohydrate_metabolism        6      82.667        36.761         39.355
+  3-b    KEGG_peptidase_candidates        6      42.500        18.902         20.242
+  3-b            KEGG_transporters        6     126.333        56.204         60.178
+PASS : WP4.02G
+
+======================================================================
+WP4.02H - FIGURES
+======================================================================
+PASS : ENR01_enrichment_overview
+PASS : ENR02_COG_effect_sizes
+PASS : ENR03_KO_density_enrichment
+PASS : ENR04_targeted_nutrient_functions
+EXPORT: ENR_peptidase_family_density.tsv | 41 rows
+PASS : ENR05_BRITE_peptidase_families
+PASS : ENR06_quality_sensitivity
+
+======================================================================
+FINAL WP4.02 AUDIT
+======================================================================
+Original input files unchanged: PASS
+
+========== ENRICHMENT SUMMARY ==========
+       comparisons  prevalence_enriched  density_enriched  density_depleted  candidates
+clade                                                                                  
+1-a           3676                  110               293               219         294
+1-b           3676                   96               344               247         344
+2-a           3676                  120               828               278         832
+2-b           3676                   24               205                15         205
+3-a           3676                  332               464              1813         505
+3-b           3676                  112               247               220         251
+
+========== FINAL SUMMARY ==========
+Primary MAGs: 41
+Functional profile types: 10
+Functional contrasts: 22056
+Statistical tests: 44112
+Global-FDR candidate contrasts: 2431
+Targeted functional groups: 5
+BRITE peptidase families: 49
+TSV files: 23
+Scientific figures: 6
+Graphic files: 18
+Execution time: 164.68 seconds
+Statistical interpretation: EXPLORATORY
+Phylogenetic correction: NOT PERFORMED
+MEROPS annotation: NOT PERFORMED
+Module completeness: NOT ESTIMATED
+Visual inspection: PENDING
+WP4.02A: PASS
+WP4.02B: PASS
+WP4.02C: PASS
+WP4.02D: PASS
+WP4.02E: PASS
+WP4.02F: PASS
+WP4.02G: PASS
+WP4.02H: PASS
+
+PASS : WP4.02 COMPLETE

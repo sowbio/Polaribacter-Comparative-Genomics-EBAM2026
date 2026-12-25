@@ -1,0 +1,42 @@
+                                                                                
+ Usage: run_dbcan [OPTIONS] COMMAND [ARGS]...                                   
+                                                                                
+ use dbCAN tools to annotate and analyze CAZymes and CGCs.                      
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --verbose    -v                                Shortcut for --log-level      │
+│                                                DEBUG (overrides --log-level  │
+│                                                if both are passed).          │
+│ --log-file       PATH                          Log file path (truncates each │
+│                                                run); mirrors console when    │
+│                                                set.                          │
+│ --log-level      [DEBUG|INFO|WARNING|ERROR|CR  Python logging level for      │
+│                  ITICAL]                       run_dbcan and nested          │
+│                                                subcommands (including        │
+│                                                easy_CGC / easy_substrate     │
+│                                                steps). DEBUG shows           │
+│                                                diagnostic messages where     │
+│                                                implemented. [default:        │
+│                                                WARNING]                      │
+│ --help                                         Show this message and exit.   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────╮
+│ CAZyme_annotation     annotate CAZyme using run_dbcan with prokaryotic,      │
+│                       metagenomics, and protein sequences.                   │
+│ Pfam_null_cgc         identify CAZyme Gene Clusters(CGCs)                    │
+│ cgc_circle_plot       generate circular plots for CAZyme Gene                │
+│                       Clusters(CGCs).                                        │
+│ cgc_finder            identify CAZyme Gene Clusters(CGCs)                    │
+│ database              download dbCAN databases.                              │
+│ easy_CGC              Perform complete CGC analysis: CAZyme annotation, GFF  │
+│                       processing, and CGC identification in one step.        │
+│ easy_substrate        Perform complete CGC analysis: CAZyme annotation, GFF  │
+│                       processing, CGC identification, and substrate          │
+│                       prediction in one step.                                │
+│ gff_process           Generate GFF for CGC identification. need --input_gff  │
+│                       when --input_raw_data is protein sequence. if          │
+│                       --input_gff is not provided, will set default          │
+│                       <output_dir>/uniInput.gff.                             │
+│ substrate_prediction                                                         │
+│ version               show version information.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯

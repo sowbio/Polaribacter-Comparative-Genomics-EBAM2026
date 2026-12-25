@@ -1,0 +1,9 @@
+scenario	coverage	require_GA	max_intervening_genes	flank	pairs	candidate_loci	genomes_with_loci
+Primary	0.5	False	0	10	256	144	42
+Coverage35	0.35	False	0	10	274	153	42
+Coverage70	0.7	False	0	10	196	108	40
+GA_required	0.5	True	0	10	252	142	42
+One_intervening	0.5	False	1	10	261	144	42
+Two_intervening	0.5	False	2	10	268	144	42
+Window5	0.5	False	0	5	256	139	40
+Window15	0.5	False	0	15	256	146	42

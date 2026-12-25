@@ -1,0 +1,8 @@
+{
+  "python": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pandas": "1.4.4",
+  "project_root": "/root/polaribacter-pangenome",
+  "conda_executable": "/root/miniconda3/condabin/conda",
+  "anvio_executable": "/root/miniconda3/envs/anvio-9/bin/anvi-pan-genome"
+}

@@ -1,0 +1,53 @@
+dataset	model	minimum_genomes	coefficient	alpha	gamma	r2_log	rmse_original	points	interpretation	small_sample_warning
+Global_48	Marginal_Heaps	2	774.19206152	0.58498203		0.98905321	16.86012179	47	Open_model_compatible	False
+Global_48	Marginal_Heaps	3	727.08700535	0.56568801		0.99148624	8.78639193	46	Open_model_compatible	False
+Global_48	Marginal_Heaps	5	677.08348228	0.54419002		0.99206816	5.63228351	44	Open_model_compatible	False
+Global_48	Cumulative_power	1	2068.79217477		0.38436225	0.99932299	60.17764803	48	Descriptive_growth	False
+Filtered_43	Marginal_Heaps	2	802.68168223	0.58794675		0.98936625	16.40624262	42	Open_model_compatible	False
+Filtered_43	Marginal_Heaps	3	754.95530501	0.56852371		0.99133094	8.93037078	41	Open_model_compatible	False
+Filtered_43	Marginal_Heaps	5	701.11948414	0.54554599		0.99173586	5.75107068	39	Open_model_compatible	False
+Filtered_43	Cumulative_power	1	2110.54188236		0.38518077	0.99940481	55.13402758	43	Descriptive_growth	False
+Strict_27	Marginal_Heaps	2	914.48763465	0.58804543		0.99626399	11.35495736	26	Open_model_compatible	False
+Strict_27	Marginal_Heaps	3	872.66379536	0.57102731		0.99789930	5.41347929	25	Open_model_compatible	False
+Strict_27	Marginal_Heaps	5	828.17971260	0.55251082		0.99897437	2.38487391	23	Open_model_compatible	False
+Strict_27	Cumulative_power	1	2231.45891475		0.39759077	0.99926830	47.55413284	27	Descriptive_growth	False
+MAG_only_41	Marginal_Heaps	2	985.01029027	0.91752600		0.99683911	3.64949845	40	Open_model_compatible	False
+MAG_only_41	Marginal_Heaps	3	977.94861698	0.91521548		0.99601091	3.33465703	39	Open_model_compatible	False
+MAG_only_41	Marginal_Heaps	5	989.67084641	0.91897850		0.99420587	2.87023472	37	Open_model_compatible	False
+MAG_only_41	Cumulative_power	1	2129.77136205		0.27897282	0.99356223	78.65025986	41	Descriptive_growth	False
+MAG_filtered_36	Marginal_Heaps	2	1035.18415925	0.94896351		0.99603403	4.04137232	35	Open_model_compatible	False
+MAG_filtered_36	Marginal_Heaps	3	1038.02326203	0.94987651		0.99489178	4.05040538	34	Open_model_compatible	False
+MAG_filtered_36	Marginal_Heaps	5	1051.97835999	0.95425609		0.99232777	3.46446237	32	Open_model_compatible	False
+MAG_filtered_36	Cumulative_power	1	2159.63123677		0.27594560	0.99212813	83.74892015	36	Descriptive_growth	False
+MAG_strict_20	Marginal_Heaps	2	1168.50800644	1.04002165		0.99434316	15.47872737	19	Closed_model_compatible	False
+MAG_strict_20	Marginal_Heaps	3	1270.73875987	1.07361352		0.99528281	10.08470962	18	Closed_model_compatible	False
+MAG_strict_20	Marginal_Heaps	5	1497.63576528	1.13728401		0.99848920	3.26468201	16	Closed_model_compatible	False
+MAG_strict_20	Cumulative_power	1	2152.62170961		0.28222226	0.99439162	65.72092436	20	Descriptive_growth	False
+Assigned_clades_44	Marginal_Heaps	2	891.55142577	0.86161741		0.99361564	9.41783151	43	Open_model_compatible	False
+Assigned_clades_44	Marginal_Heaps	3	858.00585077	0.84954313		0.99277250	5.77351303	42	Open_model_compatible	False
+Assigned_clades_44	Marginal_Heaps	5	813.95666284	0.83328881		0.99026595	5.02868896	40	Open_model_compatible	False
+Assigned_clades_44	Cumulative_power	1	2172.52984456		0.27867339	0.99533771	63.79273419	44	Descriptive_growth	False
+Clade_1-a	Marginal_Heaps	2	579.73331614	0.92223194		0.92515735	30.57376020	8	Open_model_compatible	True
+Clade_1-a	Marginal_Heaps	3	362.78089263	0.66978330		0.97239377	5.91034136	7	Open_model_compatible	True
+Clade_1-a	Marginal_Heaps	5	268.02479856	0.51517628		0.99866317	0.40661970	5	Open_model_compatible	True
+Clade_1-a	Cumulative_power	1	1956.14333311		0.21407965	0.99646197	19.56784987	9	Descriptive_growth	True
+Clade_1-b	Marginal_Heaps	2	693.41605201	1.84846903		0.99802869	2.68164656	4	Closed_model_compatible	True
+Clade_1-b	Marginal_Heaps	3	588.84275550	1.73414399		0.99800242	0.90237403	3	Closed_model_compatible	True
+Clade_1-b	Marginal_Heaps	5						1	Insufficient_points	True
+Clade_1-b	Cumulative_power	1	1856.43852403		0.11537798	0.98144315	18.52045169	5	Descriptive_growth	True
+Clade_2-a	Marginal_Heaps	2	166.47396185	0.75180405		0.83994207	15.50723581	10	Open_model_compatible	True
+Clade_2-a	Marginal_Heaps	3	93.20309858	0.46350417		0.95498296	2.05676317	9	Open_model_compatible	True
+Clade_2-a	Marginal_Heaps	5	72.94202510	0.34704212		0.99868293	0.12847622	7	Open_model_compatible	True
+Clade_2-a	Cumulative_power	1	1883.75333989		0.09518008	0.99291140	12.73251407	11	Descriptive_growth	True
+Clade_2-b	Marginal_Heaps	2	272.77083645	1.71590085		0.96616889	4.06265789	3	Closed_model_compatible	True
+Clade_2-b	Marginal_Heaps	3						2	Insufficient_points	True
+Clade_2-b	Marginal_Heaps	5						0	Insufficient_points	True
+Clade_2-b	Cumulative_power	1	1873.05966003		0.05621734	0.99083852	5.49310966	4	Descriptive_growth	True
+Clade_3-a	Marginal_Heaps	2	114.83996677	0.50062521		0.92019270	4.85980560	8	Open_model_compatible	True
+Clade_3-a	Marginal_Heaps	3	87.97357123	0.35710393		0.97624505	1.03483775	7	Open_model_compatible	True
+Clade_3-a	Marginal_Heaps	5	74.98012256	0.27572803		0.98951571	0.26023694	5	Open_model_compatible	True
+Clade_3-a	Cumulative_power	1	2490.60697204		0.07093078	0.97673270	20.40892252	9	Descriptive_growth	True
+Clade_3-b	Marginal_Heaps	2	519.57313152	1.15975180		0.96918795	12.71141825	5	Closed_model_compatible	True
+Clade_3-b	Marginal_Heaps	3	341.21136587	0.88977643		0.99129339	2.16975233	4	Open_model_compatible	True
+Clade_3-b	Marginal_Heaps	5						2	Insufficient_points	True
+Clade_3-b	Cumulative_power	1	1990.65885353		0.15326956	0.99719409	10.88564065	6	Descriptive_growth	True

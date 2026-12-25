@@ -1,0 +1,55 @@
+========== DATABASE INTEGRITY ==========
+PASS | Original PAN.db
+PASS | Imported PAN.db
+Original PAN.db: UNCHANGED
+GENOMES.db: UNCHANGED
+
+========== TABLE STRUCTURE AUDIT ==========
+Table inventory: IDENTICAL
+Table column structures: IDENTICAL
+
+========== PANGENOME CONTENT AUDIT ==========
+PASS | collections_bins_info | 0 rows identical
+PASS | collections_info | 0 rows identical
+PASS | collections_of_contigs | 0 rows identical
+PASS | collections_of_splits | 0 rows identical
+PASS | gene_cluster_frequencies | 446976 rows identical
+PASS | gene_cluster_presence_absence | 446976 rows identical
+PASS | gene_clusters | 106539 rows identical
+PASS | item_additional_data | 93120 rows identical
+PASS | item_orders | 50 rows identical
+PASS | layer_orders | 2 rows identical
+PASS | pan_reaction_network_kegg | 0 rows identical
+PASS | pan_reaction_network_metabolites | 0 rows identical
+PASS | pan_reaction_network_reactions | 0 rows identical
+PASS | states | 0 rows identical
+PASS | views | 2 rows identical
+
+========== NATIVE METADATA AUDIT ==========
+Original metadata rows: 432
+Preserved metadata rows: 432
+Removed metadata rows: 0
+Total metadata rows: 1200
+
+========== NEW METADATA AUDIT ==========
+Table columns: ['item_name', 'data_key', 'data_value', 'data_type', 'data_group']
+PASS | classification | 144 values identical
+PASS | quality | 240 values identical
+PASS | genome_features | 240 values identical
+PASS | taxonomy | 144 values identical
+
+========== INTERNAL METADATA CHANGES ==========
+Removed internal metadata: []
+Added internal metadata: []
+
+========== FINAL SUMMARY ==========
+Database integrity: PASS
+Original databases: UNCHANGED
+Non-excluded tables validated: 15
+Native metadata preserved: 432/432
+New metadata validated: 768/768
+Total layer metadata: 1200
+Metadata duplicates: 0
+Metadata types: PASS
+
+PASS : PAN METADATA IMPORT AUDIT

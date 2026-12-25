@@ -1,0 +1,43 @@
+                                                                               Input FASTA file .............................: /root/polaribacter-pangenome/02_clean_genomes/formatted/20110509_Bin_30_1.fa
+                                                                               Name .........................................: G20110509_Bin_30_1
+                                                                               Description ..................................: No description is given
+                                                                               
+CITATION
+===============================================
+Anvi'o will use 'pyrodigal-gv' by Martin Larralde to identify open reading
+frames in your data. It is an extension of 'pyrodigal'
+(doi:10.21105/joss.04296), which builds upon the approach originally implemented
+by Hyatt et al (doi:10.1186/1471-2105-11-119), with additional metagenomics
+models for giant viruses and viruses with alternative genetic codes by Camargo
+et al. (doi:10.1038/s41587-023-01953-y). If you publish your findings, please do
+not forget to properly credit all three work.
+
+                                                                               
+Finding ORFs using pyrodigal-gv 0.3.2
+===============================================
+                                                                               Number of sequences ..........................: 194
+                                                                               Procedure ....................................: Metagenome (without `--prodigal-single-mode`)
+                                                                               Full gene calling reporting requested? .......: No
+                                                                               Result .......................................: Pyrodigal-gv (v0.3.2) has identified 2,145 genes.
+
+                                                                               
+CONTIGS DB CREATE REPORT
+===============================================
+                                                                               Split Length .................................: 20,000
+                                                                               K-mer size ...................................: 4
+                                                                               Skip gene calling? ...........................: False
+                                                                               External gene calls provided? ................: False
+                                                                               Is pyrodigal-gv run in single mode? ..........: NO
+                                                                               Ignoring internal stop codons? ...............: False
+                                                                               Splitting pays attention to gene calls? ......: True
+                                                                               Contigs with at least one gene call ..........: 194 of 194 (100.0%)
+                                                                               Contigs database .............................: A new database, 03_contigs_db/20110509_Bin_30_1.db, has been created.
+                                                                               Number of contigs ............................: 194
+                                                                               Number of splits .............................: 202
+                                                                               Total number of nucleotides ..................: 2,325,130
+                                                                               Gene calling step skipped ....................: False
+                                                                               Splits broke genes (non-mindful mode) ........: False
+                                                                               Desired split length (what the user wanted) ..: 20,000
+                                                                               Average split length (what anvi'o gave back) .: 23,670
+                                                                               
+✓ gen_contigs_database.py took 0:00:06.920607

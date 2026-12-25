@@ -1,0 +1,6 @@
+pan_category	gene_clusters	gene_copies	occupied_pairs	extra_copies	cluster_percent	gene_copy_percent
+Core_strict	270	13824	12960	864	2.89948454	12.97553009
+Soft_core_exclusive	598	28952	27827	1125	6.42182131	27.17502511
+Shell	2176	51658	49428	2230	23.36769759	48.48740837
+Cloud_exclusive	2158	7848	7439	409	23.17439863	7.36631656
+Genome_specific	4110	4257	4110	147	44.13659794	3.99571988

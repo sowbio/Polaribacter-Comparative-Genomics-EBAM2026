@@ -1,0 +1,25 @@
+                                                                               
+WARNING
+===============================================
+You did not provide a collection name. Anvi'o will assume that what is in your
+contigs database is a single genome (or genome bin).
+
+                                                                               
+Genome in "20110509_Bin_30_1.db"
+===============================================
+                                                                               
+* The 'domain' shown in this table is the domain anvi'o predicted for your contigs
+  in a given bin with the amount of confidence for that call in the 'domain'
+  column. If the domain is 'mixed', it means it is very likely you have contigs
+  in your bin that spans accross multiple domains of life (maybe it is worth a
+  Nobel, but more likely it is just garbage). If the domain is 'blank', it means
+  anvi'o did not find enough signal from single-copy core genes to determine
+  what domain it should use to estimate the completion and redundancy of this
+  bin accurately. You can get much more information about these estimations by
+  running the same command line with the additinal flag `--debug`.
+
++-------------------+----------+--------------+----------------+----------------+--------------+----------------+
+| bin name          | domain   |   confidence |   % completion |   % redundancy |   num_splits |   total length |
++===================+==========+==============+================+================+==============+================+
+| 20110509_Bin_30_1 | BACTERIA |          0.8 |          81.69 |           1.41 |          202 |        2325130 |
++-------------------+----------+--------------+----------------+----------------+--------------+----------------+

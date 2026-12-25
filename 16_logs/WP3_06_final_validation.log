@@ -1,0 +1,60 @@
+========== DATABASE VALIDATION ==========
+Database integrity: PASS
+Gene membership: PASS
+
+========== INDEPENDENT COPY MATRIX ==========
+Matrix dimensions: (9312, 48)
+Occupied pairs: 101764
+Extra copies: 4775
+Independent matrix: PASS
+
+========== CATEGORY VALIDATION ==========
+Core_strict: 270 | PASS
+Soft_core_exclusive: 598 | PASS
+Shell: 2176 | PASS
+Cloud_exclusive: 2158 | PASS
+Genome_specific: 4110 | PASS
+
+========== COMPOSITION SUMMARY ==========
+                     gene_clusters  gene_copies  occupied_pairs  extra_copies
+pan_category                                                                 
+Cloud_exclusive               2158         7848            7439           409
+Core_strict                    270        13824           12960           864
+Genome_specific               4110         4257            4110           147
+Shell                         2176        51658           49428          2230
+Soft_core_exclusive            598        28952           27827          1125
+Composition summary: PASS
+
+========== PREVALENCE VALIDATION ==========
+Prevalence distribution: PASS
+
+========== SINGLE-COPY CORE ==========
+Single-copy core: 76 | PASS
+Multicopy core: 194 | PASS
+SCG membership: 3648 | PASS
+
+========== FUNCTIONAL CONSENSUS ==========
+Functional annotation counts: PASS
+
+========== MULTICOPY VALIDATION ==========
+Multicopy clusters: 1779 | PASS
+
+========== PER-GENOME VALIDATION ==========
+Per-genome copy statistics: 48/48 | PASS
+
+========== FINAL SUMMARY ==========
+Genomes: 48
+Gene clusters: 9312
+Gene copies: 106539
+Core strict: 270
+Soft-core exclusive: 598
+Soft-core inclusive: 868
+Shell: 2176
+Cloud exclusive: 2158
+Genome-specific: 4110
+Single-copy core: 76
+Multicopy core: 194
+Multicopy clusters: 1779
+Extra copies: 4775
+
+PASS : WP3.06 COMPOSITION VALIDATION

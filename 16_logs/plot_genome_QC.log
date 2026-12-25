@@ -1,0 +1,32 @@
+[OK] QC01_completeness
+[OK] QC02_redundancy
+[OK] QC03_assembly_size
+[OK] QC04_estimated_genome_size
+[OK] QC05_N50
+[OK] QC06_contig_count
+[OK] QC07_GC_content
+[OK] QC08_gene_count
+[OK] QC09_gene_density
+[OK] QC10_completeness_vs_redundancy
+[OK] QC11_taxonomic_resolution
+[OK] QC12_quality_filtering
+[OK] QC13_MAGs_vs_isolates
+[OK] QC14_taxonomic_support
+[OK] QC15_composite_figure
+
+=== DATASET SUMMARY ===
+Total genomes: 48
+MAGs: 41
+Isolates: 7
+
+=== QUALITY FILTERS ===
+All: 48
+Filtered: 43
+Strict: 27
+
+=== GENERATED FILES ===
+PDF: 15
+SVG: 15
+PNG: 15
+
+QC figures completed.

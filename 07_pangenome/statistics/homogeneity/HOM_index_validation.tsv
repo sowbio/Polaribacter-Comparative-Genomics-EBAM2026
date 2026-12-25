@@ -1,0 +1,7 @@
+metric	total_clusters	original_missing	negative_sentinel	valid_all_clusters	valid_multisequence_clusters	minimum_valid	maximum_valid
+GHI	9312	0	0	9312	5299	0.49299889	1.00000000
+FHI	9312	0	0	9312	5299	0.44299022	1.00000000
+CHI	9312	0	0	9312	5299	0.54798950	1.00000000
+AAI_mean	9312	0	0	9312	5299	0.00000000	1.00000000
+AAI_min	9312	0	0	9312	5299	0.00000000	1.00000000
+AAI_max	9312	0	0	9312	5299	0.00000000	1.00000000

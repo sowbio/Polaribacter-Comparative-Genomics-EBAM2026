@@ -1,0 +1,226 @@
+
+======================================================================
+INPUT VALIDATION
+======================================================================
+Genomes: 48
+Gene clusters: 9312
+Input validation: PASS
+
+======================================================================
+WP3.07B - CLADE SPECIFICITY
+======================================================================
+EXPORT: PAN_clade_specificity_summary.tsv | 6 rows
+EXPORT: PAN_clade_specific_cluster_details.tsv | 3514 rows
+EXPORT: PAN_clade_specific_prevalence_distribution.tsv | 44 rows
+clade  clade_specific  globally_exclusive  clade_specific_core  globally_exclusive_core  clade_specific_80
+  1-a             873                 756                   24                       14                 52
+  1-b             482                 413                   93                       66                127
+  2-a             491                 474                   28                       23                 75
+  2-b             115                 104                   39                       32                 39
+  3-a             882                 542                  456                      165                493
+  3-b             671                 607                   90                       61                129
+PASS : WP3.07B
+
+======================================================================
+WP3.07C - CHARACTERISTIC CLUSTERS
+======================================================================
+EXPORT: PAN_clade_signature_threshold_sensitivity.tsv | 72 rows
+EXPORT: PAN_clade_characteristic_clusters.tsv | 991 rows
+clade
+1-a     53
+1-b    138
+2-a     77
+2-b     58
+3-a    512
+3-b    153
+PASS : WP3.07C
+
+======================================================================
+WP3.07D - INTERCLADE SHARING
+======================================================================
+EXPORT: PAN_clade_shared_cluster_matrix.tsv | 6 rows
+EXPORT: PAN_clade_jaccard_similarity.tsv | 6 rows
+EXPORT: PAN_clade_jaccard_distance.tsv | 6 rows
+EXPORT: PAN_clade_shared_core_matrix.tsv | 6 rows
+EXPORT: PAN_clade_pairwise_sharing.tsv | 15 rows
+EXPORT: PAN_clade_sharing_patterns.tsv | 9312 rows
+EXPORT: PAN_clade_sharing_pattern_summary.tsv | 60 rows
+Jaccard similarity:
+       1-a    1-b    2-a    2-b    3-a    3-b
+1-a  1.000  0.424  0.430  0.481  0.452  0.455
+1-b  0.424  1.000  0.429  0.485  0.427  0.442
+2-a  0.430  0.429  1.000  0.688  0.439  0.442
+2-b  0.481  0.485  0.688  1.000  0.484  0.492
+3-a  0.452  0.427  0.439  0.484  1.000  0.426
+3-b  0.455  0.442  0.442  0.492  0.426  1.000
+PASS : WP3.07D
+
+======================================================================
+WP3.07E - QUALITY SENSITIVITY
+======================================================================
+EXPORT: PAN_clade_quality_sensitivity.tsv | 36 rows
+EXPORT: PAN_clade_quality_signature_details.tsv | 6634 rows
+EXPORT: PAN_clade_candidate_retention.tsv | 108 rows
+           dataset clade  genomes  pangenome_clusters  core_strict  clade_specific  clade_specific_core  clade_specific_80  characteristic_clusters
+Assigned_clades_44   1-a        9                3128          761             873                   24                 52                       53
+Assigned_clades_44   1-b        5                2209         1409             482                   93                127                      138
+Assigned_clades_44   2-a       11                2381         1254             491                   28                 75                       77
+Assigned_clades_44   2-b        4                2010         1684             115                   39                 39                       58
+Assigned_clades_44   3-a        9                2937         2302             882                  456                493                      512
+Assigned_clades_44   3-b        6                2602         1382             671                   90                129                      153
+       Filtered_43   1-a        8                2926          907             774                   27                 63                       65
+       Filtered_43   1-b        4                2137         1613             454                  124                124                      129
+       Filtered_43   2-a        8                2331         1542             455                   48                 74                       76
+       Filtered_43   2-b        4                2010         1684             118                   40                 40                       60
+       Filtered_43   3-a        9                2937         2302             904                  463                502                      519
+       Filtered_43   3-b        6                2602         1382             677                   92                131                      152
+         Strict_27   1-a        2                2647         1900             593                  126                126                      139
+         Strict_27   1-b        2                1939         1856             319                  267                267                      270
+         Strict_27   2-a        6                2288         1768             437                   78                105                      106
+         Strict_27   2-b        3                1990         1729             122                   53                 53                       56
+         Strict_27   3-a        7                2918         2350             918                  489                538                      539
+         Strict_27   3-b        3                2137         1716             339                  183                183                      191
+       MAG_only_41   1-a        9                3128          761             912                   25                 53                       53
+       MAG_only_41   1-b        5                2209         1409             486                   95                129                      140
+       MAG_only_41   2-a       11                2381         1254             493                   29                 76                       77
+       MAG_only_41   2-b        4                2010         1684             115                   39                 39                       58
+       MAG_only_41   3-a        6                2581         2364             603                  495                517                      537
+       MAG_only_41   3-b        6                2602         1382             676                   92                131                      153
+   MAG_filtered_36   1-a        8                2926          907             808                   28                 65                       65
+   MAG_filtered_36   1-b        4                2137         1613             457                  126                126                      130
+   MAG_filtered_36   2-a        8                2331         1542             458                   49                 75                       76
+   MAG_filtered_36   2-b        4                2010         1684             118                   40                 40                       60
+   MAG_filtered_36   3-a        6                2581         2364             619                  503                526                      544
+   MAG_filtered_36   3-b        6                2602         1382             684                   94                133                      152
+     MAG_strict_20   1-a        2                2647         1900             628                  139                139                      140
+     MAG_strict_20   1-b        2                1939         1856             321                  269                269                      270
+     MAG_strict_20   2-a        6                2288         1768             440                   79                106                      106
+     MAG_strict_20   2-b        3                1990         1729             122                   53                 53                       56
+     MAG_strict_20   3-a        4                2562         2417             628                  532                532                      533
+     MAG_strict_20   3-b        3                2137         1716             345                  187                187                      191
+PASS : WP3.07E
+
+======================================================================
+WP3.07F - CANDIDATE EXTRACTION
+======================================================================
+EXPORT: PAN_clade_ranked_candidates.tsv | 991 rows
+EXPORT: PAN_clade_robust_candidates.tsv | 931 rows
+EXPORT: PAN_clade_robust_MAG_candidates.tsv | 931 rows
+EXPORT: PAN_globally_exclusive_core_candidates.tsv | 361 rows
+Clade_1-a_specific.txt: 873 clusters
+Clade_1-a_globally_exclusive.txt: 756 clusters
+Clade_1-a_specific_core.txt: 24 clusters
+Clade_1-a_globally_exclusive_core.txt: 14 clusters
+Clade_1-a_characteristic.txt: 53 clusters
+Clade_1-a_robust.txt: 49 clusters
+Clade_1-b_specific.txt: 482 clusters
+Clade_1-b_globally_exclusive.txt: 413 clusters
+Clade_1-b_specific_core.txt: 93 clusters
+Clade_1-b_globally_exclusive_core.txt: 66 clusters
+Clade_1-b_characteristic.txt: 138 clusters
+Clade_1-b_robust.txt: 127 clusters
+Clade_2-a_specific.txt: 491 clusters
+Clade_2-a_globally_exclusive.txt: 474 clusters
+Clade_2-a_specific_core.txt: 28 clusters
+Clade_2-a_globally_exclusive_core.txt: 23 clusters
+Clade_2-a_characteristic.txt: 77 clusters
+Clade_2-a_robust.txt: 73 clusters
+Clade_2-b_specific.txt: 115 clusters
+Clade_2-b_globally_exclusive.txt: 104 clusters
+Clade_2-b_specific_core.txt: 39 clusters
+Clade_2-b_globally_exclusive_core.txt: 32 clusters
+Clade_2-b_characteristic.txt: 58 clusters
+Clade_2-b_robust.txt: 48 clusters
+Clade_3-a_specific.txt: 882 clusters
+Clade_3-a_globally_exclusive.txt: 542 clusters
+Clade_3-a_specific_core.txt: 456 clusters
+Clade_3-a_globally_exclusive_core.txt: 165 clusters
+Clade_3-a_characteristic.txt: 512 clusters
+Clade_3-a_robust.txt: 504 clusters
+Clade_3-b_specific.txt: 671 clusters
+Clade_3-b_globally_exclusive.txt: 607 clusters
+Clade_3-b_specific_core.txt: 90 clusters
+Clade_3-b_globally_exclusive_core.txt: 61 clusters
+Clade_3-b_characteristic.txt: 153 clusters
+Clade_3-b_robust.txt: 130 clusters
+EXPORT: PAN_clade_candidate_summary.tsv | 6 rows
+clade  characteristic_clusters  robust_all_datasets  robust_MAG_datasets
+  1-a                       53                   49                   49
+  1-b                      138                  127                  127
+  2-a                       77                   73                   73
+  2-b                       58                   48                   48
+  3-a                      512                  504                  504
+  3-b                      153                  130                  130
+PASS : WP3.07F
+
+======================================================================
+WP3.07G - FINAL VALIDATION
+======================================================================
+Clade 1-a: independent validation PASS
+Clade 1-b: independent validation PASS
+Clade 2-a: independent validation PASS
+Clade 2-b: independent validation PASS
+Clade 3-a: independent validation PASS
+Clade 3-b: independent validation PASS
+PASS : WP3.07G
+
+======================================================================
+WP3.07H - SCIENTIFIC FIGURES
+======================================================================
+PASS : CLS01_clade_specificity
+PASS : CLS02_specific_cluster_prevalence
+PASS : CLS03_signature_threshold_sensitivity
+PASS : CLS04_interclade_jaccard
+PASS : CLS05_interclade_shared_clusters
+PASS : CLS06_quality_sensitivity
+PASS : CLS07_robust_candidates
+PASS : CLS08_clade_sharing_patterns
+
+======================================================================
+FINAL WP3.07 AUDIT
+======================================================================
+PDF: 8/8 | PASS
+SVG: 8/8 | PASS
+PNG: 8/8 | PASS
+
+========== SCIENTIFIC SUMMARY ==========
+clade  genomes  clade_specific  globally_exclusive  clade_specific_core  globally_exclusive_core  clade_specific_80
+  1-a        9             873                 756                   24                       14                 52
+  1-b        5             482                 413                   93                       66                127
+  2-a       11             491                 474                   28                       23                 75
+  2-b        4             115                 104                   39                       32                 39
+  3-a        9             882                 542                  456                      165                493
+  3-b        6             671                 607                   90                       61                129
+
+========== CANDIDATE SUMMARY ==========
+clade  characteristic_clusters  robust_all_datasets  robust_MAG_datasets
+  1-a                       53                   49                   49
+  1-b                      138                  127                  127
+  2-a                       77                   73                   73
+  2-b                       58                   48                   48
+  3-a                      512                  504                  504
+  3-b                      153                  130                  130
+
+========== GLOBAL TOTALS ==========
+Global clusters: 9312
+Specific clusters: 3514
+Globally exclusive clusters: 2896
+Specific core clusters: 730
+Globally exclusive core clusters: 361
+Characteristic candidates: 991
+Robust candidates: 931
+New TSV tables: 20
+Candidate ID lists: 36
+Scientific figures: 8
+Graphic files: 24
+Database modifications: none
+
+WP3.07B: PASS
+WP3.07C: PASS
+WP3.07D: PASS
+WP3.07E: PASS
+WP3.07F: PASS
+WP3.07G: PASS
+WP3.07H: PASS
+
+PASS : WP3.07 COMPLETE

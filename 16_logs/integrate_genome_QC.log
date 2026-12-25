@@ -1,0 +1,19 @@
+Total genomes: 48
+Filtered dataset: 43
+Strict dataset: 27
+
+Summary by clade:
+        n  mean_completeness  mean_redundancy  mean_assembly_Mbp  mean_estimated_Mbp  mean_genes  n_filtered  n_strict
+clade                                                                                                                 
+1-a     9             80.437            1.097              2.235               2.864    2049.889           8         2
+1-b     5             80.564            1.410              2.090               2.725    1917.600           4         2
+2-a    11             85.787            0.769              2.038               2.445    1977.545           8         6
+2-b     4             94.715            2.115              2.050               2.168    1938.250           4         3
+3-a     6             90.375            0.235              2.883               3.234    2541.167           6         4
+3-b     6             86.618            0.940              2.249               2.651    2102.167           6         3
+
+Dataset filtered: 43 genomes
+
+Dataset strict: 27 genomes
+
+QC integration completed.

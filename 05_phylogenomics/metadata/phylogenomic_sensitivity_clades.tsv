@@ -1,0 +1,8 @@
+clade	genomes	recovered_32SCG	support_32SCG	recovered_16SCG	support_16SCG
+1-a	9	True	100/100	True	100/100
+1-b	5	True	100/100	True	100/100
+2-a	11	True	100/100	True	100/100
+2-b	4	True	100/100	True	99.8/100
+3-a	9	True	100/100	True	100/100
+3-b	6	True	100/100	True	100/100
+2-a+2-b	15	True	100/100	True	100/100

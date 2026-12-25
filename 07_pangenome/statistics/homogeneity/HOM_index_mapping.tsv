@@ -1,0 +1,7 @@
+metric	database_key
+GHI	geometric_homogeneity_index
+FHI	functional_homogeneity_index
+CHI	combined_homogeneity_index
+AAI_mean	AAI_avg
+AAI_min	AAI_min
+AAI_max	AAI_max

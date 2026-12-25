@@ -1,0 +1,103 @@
+========== LOADING INPUTS ==========
+Input validation: PASS
+
+========== CLADE-SPECIFIC ANALYSIS ==========
+
+========== SPECIFICITY SUMMARY ==========
+clade  genomes  clade_specific  globally_exclusive  shared_with_unassigned  clade_specific_core  globally_exclusive_core
+  1-a        9             873                 756                     117                   24                       14
+  1-b        5             482                 413                      69                   93                       66
+  2-a       11             491                 474                      17                   28                       23
+  2-b        4             115                 104                      11                   39                       32
+  3-a        9             882                 542                     340                  456                      165
+  3-b        6             671                 607                      64                   90                       61
+
+========== HIGH-PREVALENCE CLUSTERS ==========
+clade  genomes  threshold_80_genomes  clade_specific_80  globally_exclusive_80
+  1-a        9                     8                 52                     27
+  1-b        5                     4                127                     89
+  2-a       11                     9                 75                     61
+  2-b        4                     4                 39                     32
+  3-a        9                     8                493                    193
+  3-b        6                     5                129                     92
+
+========== RELATIVE SPECIFICITY ==========
+clade  specific_pct_of_pangenome  exclusive_pct_of_specific  specific_core_pct_of_specific  specific_core_pct_of_clade_core
+  1-a                     27.909                     86.598                          2.749                            3.154
+  1-b                     21.820                     85.685                         19.295                            6.600
+  2-a                     20.622                     96.538                          5.703                            2.233
+  2-b                      5.721                     90.435                         33.913                            2.316
+  3-a                     30.031                     61.451                         51.701                           19.809
+  3-b                     25.788                     90.462                         13.413                            6.512
+
+========== PREVALENCE DISTRIBUTION ==========
+clade  clade_genomes  genomes_present  prevalence_pct  clade_specific_clusters  globally_exclusive_clusters
+  1-a              9                1          11.111                      541                          506
+  1-a              9                2          22.222                       99                           90
+  1-a              9                3          33.333                       46                           37
+  1-a              9                4          44.444                       24                           23
+  1-a              9                5          55.556                       42                           33
+  1-a              9                6          66.667                       39                           26
+  1-a              9                7          77.778                       30                           14
+  1-a              9                8          88.889                       28                           13
+  1-a              9                9         100.000                       24                           14
+  1-b              5                1          20.000                      132                          122
+  1-b              5                2          40.000                       88                           78
+  1-b              5                3          60.000                      135                          124
+  1-b              5                4          80.000                       34                           23
+  1-b              5                5         100.000                       93                           66
+  2-a             11                1           9.091                      312                          311
+  2-a             11                2          18.182                       28                           26
+  2-a             11                3          27.273                        9                            9
+  2-a             11                4          36.364                        8                            8
+  2-a             11                5          45.455                       13                           13
+  2-a             11                6          54.545                       11                           11
+  2-a             11                7          63.636                       24                           24
+  2-a             11                8          72.727                       11                           11
+  2-a             11                9          81.818                       13                           10
+  2-a             11               10          90.909                       34                           28
+  2-a             11               11         100.000                       28                           23
+  2-b              4                1          25.000                       52                           51
+  2-b              4                2          50.000                       10                            8
+  2-b              4                3          75.000                       14                           13
+  2-b              4                4         100.000                       39                           32
+  3-a              9                1          11.111                      293                          264
+  3-a              9                2          22.222                       27                           22
+  3-a              9                3          33.333                       26                           26
+  3-a              9                4          44.444                        7                            6
+  3-a              9                5          55.556                        7                            6
+  3-a              9                6          66.667                       12                            8
+  3-a              9                7          77.778                       17                           17
+  3-a              9                8          88.889                       37                           28
+  3-a              9                9         100.000                      456                          165
+  3-b              6                1          16.667                      337                          328
+  3-b              6                2          33.333                      107                          100
+  3-b              6                3          50.000                       30                           27
+  3-b              6                4          66.667                       68                           60
+  3-b              6                5          83.333                       39                           31
+  3-b              6                6         100.000                       90                           61
+
+========== GLOBAL TOTALS ==========
+clade_specific: 3514
+globally_exclusive: 2896
+shared_with_unassigned: 618
+clade_specific_core: 730
+globally_exclusive_core: 361
+clade_specific_80: 915
+globally_exclusive_80: 494
+
+========== EXPORT ==========
+PAN_clade_specificity_summary.tsv: 6 rows
+PAN_clade_specific_cluster_details.tsv: 3514 rows
+PAN_clade_specific_prevalence_distribution.tsv: 44 rows
+
+========== FINAL VALIDATION ==========
+Clades: 6/6
+Specific clusters: 3514
+Specific core clusters: 730
+Duplicate candidate clusters: 0
+Specificity consistency: PASS
+Prevalence consistency: PASS
+Exported TSV files: 3
+
+PASS : WP3.07B CLADE SPECIFICITY ANALYSIS

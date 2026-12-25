@@ -1,0 +1,5 @@
+source	analysis	expanded_rows	unique_protein_feature_pairs	duplicates_removed
+COG24_CATEGORY	accession	96049	93306	2743
+COG24_FUNCTION	accession	86933	86933	0
+KOfam	accession	57754	57754	0
+KEGG_Module	accession	36369	35879	490

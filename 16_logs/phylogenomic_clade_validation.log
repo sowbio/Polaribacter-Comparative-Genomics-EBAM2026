@@ -1,0 +1,21 @@
+=== CLADE VALIDATION ===
+  clade  expected_genomes  exclusive_split  best_split_size SH_aLRT_UFBoot missing_genomes additional_genomes
+    1-a                 9             True                9        100/100                                   
+    1-b                 5             True                5        100/100                                   
+    2-a                11             True               11        100/100                                   
+    2-b                 4             True                4        100/100                                   
+    3-a                 9             True                9        100/100                                   
+    3-b                 6             True                6        100/100                                   
+2-a+2-b                15             True               15        100/100                                   
+
+=== TAXONOMICALLY UNRESOLVED GENOMES ===
+         genome_id clade  completeness  redundancy t_genus
+ 20120510_Bin_20_2   1-b         49.30        2.82     NaN
+   20100330_Bin_63   2-a         98.59        0.00     NaN
+ 20100408_Bin_85_1   2-a         98.59        0.00     NaN
+20110428_Bin_126_1   2-a         98.59        0.00     NaN
+   20110512_Bin_48   2-a         54.93        0.00     NaN
+   20100413_Bin_64   2-a         95.77        1.41     NaN
+ 20110506_Bin_86_1   2-a         98.59        0.00     NaN
+
+Validation completed.

@@ -1,0 +1,104 @@
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KEGG_Class, KEGG_BRITE, COG24_PATHWAY, KEGG_Module, KOfam
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hash82341a5c)
+
+                                                                               
+Num genomes in storage .......................: 4
+
+                                                                               
+Num genomes will be used .....................: 4
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/Polaribacter_2_b-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 7,753
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 31,039 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,020
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,020 gene clusters across 4 genomes 🎉
+

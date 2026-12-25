@@ -1,0 +1,201 @@
+PASS: PYTHON SYNTAX
+======================================================================
+WP6.10 - INPUT VALIDATION
+======================================================================
+PASS: INPUT VALIDATION
+======================================================================
+WP6.10.1 - UNASSIGNED LOCI
+======================================================================
+EXPORT: VAL_unassigned_loci.tsv | 58 rows
+EXPORT: VAL_unassigned_gene_details.tsv | 503 rows
+EXPORT: VAL_unassigned_clade_summary.tsv | 7 rows
+     clade  unassigned_loci  edge_flagged  mean_degradative_proteins
+       1-a               17            14                   1.705882
+       1-b                4             4                   1.000000
+       2-a                5             1                   1.000000
+       2-b                4             0                   4.000000
+       3-a                9             3                   2.111111
+       3-b                8             8                   1.875000
+unassigned               11             0                   4.636364
+PASS: WP6.10.1
+======================================================================
+WP6.10.2-4 - TARGETED INVESTIGATION
+======================================================================
+EXPORT: VAL_target_family_proteins.tsv | 944 rows
+EXPORT: VAL_target_family_localization.tsv | 944 rows
+EXPORT: VAL_genome_family_localization.tsv | 816 rows
+EXPORT: VAL_extended_SusCD_windows.tsv | 1024 rows
+EXPORT: VAL_window_target_signatures.tsv | 4096 rows
+EXPORT: VAL_discordant_clade_investigation.tsv | 460 rows
+EXPORT: VAL_sulfatase_positive_windows.tsv | 187 rows
+EXPORT: VAL_clade3a_sulfatase_windows.tsv | 19 rows
+Sulfatase-positive 3-a windows:
+genome_type  flank
+MAG          5        1
+             10       2
+             15       2
+             20       2
+isolate      5        3
+             10       3
+             15       3
+             20       3
+Name: pair_id, dtype: int64
+EXPORT: VAL_sulfatase_genomic_localization.tsv | 505 rows
+PASS: WP6.10.2-4
+======================================================================
+WP6.10.5 - DBCANSUB EVIDENCE
+======================================================================
+EXPORT: VAL_dbCANsub_substrate_inventory.tsv | 34 rows
+Raw substrate vocabulary:
+                         substrate_prediction  proteins
+                                  beta-glucan       275
+                                  host glycan       243
+                                       chitin       176
+                                peptidoglycan       138
+                                 alpha-glucan       113
+                                  beta-mannan        62
+                                        xylan        56
+                           exo-polysaccharide        48
+                                   xyloglucan        46
+bacterial outer membrane (OM) polysaccharides        38
+                                       lignin        28
+                       beta-glucan;xyloglucan        24
+                                     fucoidan        18
+                            beta-glucan;xylan        16
+                              arabinogalactan        10
+                                     alginate        10
+                                      agarose        10
+                                beta-galactan         8
+                    human milk polysaccharide         8
+                                  carrageenan         7
+                                    trehalose         6
+                                       pectin         5
+                         cellulose;xyloglucan         5
+                                   glycolipid         5
+                                      fructan         5
+                         alpha-glucan;sucrose         5
+                                     rhamnose         4
+                alpha-galactan;beta-fucosides         4
+                                        ulvan         3
+                         host glycan;rhamnose         1
+                  -;alpha-rhamnoside;rhamnose         1
+              beta-galactan;beta-mannan;xylan         1
+                           alpha-glucan;xylan         1
+                               -;alpha-glucan         1
+EXPORT: VAL_dbCANsub_PUL_raw_evidence.tsv | 574 rows
+EXPORT: VAL_dbCANsub_explicit_matches.tsv | 68 rows
+EXPORT: VAL_dbCANsub_signature_agreement.tsv | 139 rows
+Family_signature_only      90
+dbCANsub_text_only         27
+Explicit_text_agreement    22
+Name: comparison, dtype: int64
+PASS: WP6.10.5
+======================================================================
+WP6.10.6 - SIGNATURE SENSITIVITY
+======================================================================
+EXPORT: VAL_signature_sensitivity_details.tsv | 1008 rows
+EXPORT: VAL_expanded_only_hypotheses.tsv | 37 rows
+EXPORT: VAL_unassigned_loci_expanded_hints.tsv | 32 rows
+EXPORT: VAL_signature_genome_profiles.tsv | 2961 rows
+EXPORT: VAL_signature_clade_summary.tsv | 504 rows
+Primary MAG comparison:
+dataset               criterion clade         signature  genomes  genomes_present  prevalence  total_loci  mean_density  prevalence_pct
+ MAG_41 dbCANsub_explicit_match   1-a Alpha_mannan_like        9                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   1-a    Laminarin_like        9                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   1-b Alpha_mannan_like        5                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   1-b    Laminarin_like        5                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   2-a Alpha_mannan_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   2-a    Laminarin_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   2-b Alpha_mannan_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   2-b    Laminarin_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   3-a Alpha_mannan_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   3-a    Laminarin_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   3-b Alpha_mannan_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41 dbCANsub_explicit_match   3-b    Laminarin_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   1-a Alpha_mannan_like        9                6    0.666667          12      0.538078       66.666667
+ MAG_41         expanded_screen   1-a    Laminarin_like        9                5    0.555556          12      0.534093       55.555556
+ MAG_41         expanded_screen   1-b Alpha_mannan_like        5                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   1-b    Laminarin_like        5                4    0.800000           5      0.466414       80.000000
+ MAG_41         expanded_screen   2-a Alpha_mannan_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   2-a    Laminarin_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   2-b Alpha_mannan_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   2-b    Laminarin_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41         expanded_screen   3-a Alpha_mannan_like        6                2    0.333333           2      0.114321       33.333333
+ MAG_41         expanded_screen   3-a    Laminarin_like        6                6    1.000000          11      0.635609      100.000000
+ MAG_41         expanded_screen   3-b Alpha_mannan_like        6                1    0.166667           1      0.072560       16.666667
+ MAG_41         expanded_screen   3-b    Laminarin_like        6                5    0.833333           6      0.446763       83.333333
+ MAG_41                  strict   1-a Alpha_mannan_like        9                5    0.555556           8      0.340430       55.555556
+ MAG_41                  strict   1-a    Laminarin_like        9                5    0.555556           7      0.310366       55.555556
+ MAG_41                  strict   1-b Alpha_mannan_like        5                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   1-b    Laminarin_like        5                4    0.800000           4      0.372278       80.000000
+ MAG_41                  strict   2-a Alpha_mannan_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   2-a    Laminarin_like       11                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   2-b Alpha_mannan_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   2-b    Laminarin_like        4                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   3-a Alpha_mannan_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   3-a    Laminarin_like        6                6    1.000000          11      0.635609      100.000000
+ MAG_41                  strict   3-b Alpha_mannan_like        6                0    0.000000           0      0.000000        0.000000
+ MAG_41                  strict   3-b    Laminarin_like        6                3    0.500000           4      0.302075       50.000000
+PASS: WP6.10.6
+======================================================================
+WP6.10.7 - FIGURES
+======================================================================
+FIGURE: WP6_F18_target_family_localization
+/root/polaribacter-pangenome/15_scripts/run_WP6_10_complete.py:67: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.tight_layout()
+FIGURE: WP6_F19_substrate_rule_sensitivity
+EXPORT: VAL_window_size_sensitivity.tsv | 96 rows
+FIGURE: WP6_F20_window_size_sensitivity
+FIGURE: WP6_F21_sulfatase_localization
+FIGURE: WP6_F22_dbCANsub_agreement
+EXPORT: VAL_input_manifest.tsv | 10 rows
+EXPORT: VAL_WP6_10_final_audit.tsv | 19 rows
+======================================================================
+FINAL AUDIT
+======================================================================
+                         metric          value
+                        Genomes             48
+                 Candidate_PULs            144
+       Original_unassigned_loci             58
+        Unassigned_edge_flagged             30
+ Unassigned_with_expanded_hints             31
+   Original_strict_associations            112
+            Strict_reproduction           PASS
+               Extended_windows           1024
+             Unique_SusCD_pairs            256
+      dbCANsub_explicit_matches             49
+dbCANsub_agreement_associations             22
+dbCANsub_text_only_associations             27
+                        Figures              5
+                   Figure_files             15
+                Input_integrity           PASS
+            Expanded_signatures SCREENING_ONLY
+  Reference_sequence_validation  NOT_PERFORMED
+        Experimental_validation  NOT_PERFORMED
+              Visual_inspection        PENDING
+TSV exports: 24
+Execution seconds: 30.38
+PASS: WP6.10 COMPLETE
+	Command being timed: "python -u 15_scripts/run_WP6_10_complete.py"
+	User time (seconds): 30.72
+	System time (seconds): 12.53
+	Percent of CPU this job got: 130%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 668460
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 576
+	Minor (reclaiming a frame) page faults: 837989
+	Voluntary context switches: 1408
+	Involuntary context switches: 3641
+	Swaps: 0
+	File system inputs: 192248
+	File system outputs: 7408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

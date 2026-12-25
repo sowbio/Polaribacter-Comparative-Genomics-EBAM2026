@@ -1,0 +1,33 @@
+========== GENOME IDENTIFIER AUDIT ==========
+PAN.db genomes: 48
+GENOMES.db genomes: 48
+Database genome names: IDENTICAL
+
+========== GROUP FILE AUDIT ==========
+PASS | classification | 48 genomes | 3 variables
+PASS | quality | 48 genomes | 5 variables
+PASS | genome_features | 48 genomes | 5 variables
+PASS | taxonomy | 48 genomes | 3 variables
+
+========== ORIGINAL DATA AUDIT ==========
+PASS | Completeness_pct | 48/48 values
+PASS | Redundancy_pct | 48/48 values
+PASS | N50_bp | 48/48 values
+PASS | Contig_count | 48/48 values
+PASS | Assembly_size_Mbp | 48/48 values
+PASS | Estimated_size_Mbp | 48/48 values
+PASS | GC_pct | 48/48 values
+PASS | Coding_gene_count | 48/48 values
+PASS | Gene_density | 48/48 values
+PASS | Taxonomic_support_pct | 48/48 values
+Traceback (most recent call last):
+  File "/root/polaribacter-pangenome/15_scripts/audit_pan_metadata.py", line 195, in <module>
+    "Sampling_year": reference["year"].map(
+  File "/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/pandas/core/series.py", line 4237, in map
+    new_values = self._map_values(arg, na_action=na_action)
+  File "/root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/pandas/core/base.py", line 880, in _map_values
+    new_values = map_f(values, mapper)
+  File "pandas/_libs/lib.pyx", line 2870, in pandas._libs.lib.map_infer
+  File "/root/polaribacter-pangenome/15_scripts/audit_pan_metadata.py", line 197, in <lambda>
+    if x == "" else f"Y{int(float(x))}"
+ValueError: could not convert string to float: 'NA'

@@ -1,0 +1,339 @@
+IQ-TREE 3.1.3 built Jul 26 2026
+
+Partition file name: 05_phylogenomics/concatenated/Bacteria71_32SCG_clean_partitions.nex
+Input file name: 05_phylogenomics/concatenated/Bacteria71_32SCG_clean.faa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 42
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 48 taxa with 3 partitions and 4807 total sites (0.606905% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	AA	46	1781	956	658	1045	1045	ADK+GrpE+RRF+RecO_C+Ribonuclease_P+Ribosomal_S2+RuvX+SecG
+   2	AA	46	2355	1057	472	1780	1780	RBFA+Ribosomal_L13+Ribosomal_L17+Ribosomal_L18p+Ribosomal_L23+Ribosomal_L27A+Ribosomal_L28+Ribosomal_L32p+Ribosomal_L35p+Ribosomal_L4+Ribosomal_L6+Ribosomal_L9_C+Ribosomal_S15+Ribosomal_S16+Ribosomal_S20p+Ribosomal_S6+Ribosomal_S9+SmpB
+   3	AA	44	671	195	46	608	608	Ribosomal_L20+Ribosomal_S10+Ribosomal_S11+Ribosomal_S13+Ribosomal_S8+eIF-1a
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.YEAST+F+I+G4:ADK+GrpE+RRF+RecO_C+Ribonuclease_P+Ribosomal_S2+RuvX+SecG,Q.PLANT+F+I+G4:RBFA+Ribosomal_L13+Ribosomal_L17+Ribosomal_L18p+Ribosomal_L23+Ribosomal_L27A+Ribosomal_L28+Ribosomal_L32p+Ribosomal_L35p+Ribosomal_L4+Ribosomal_L6+Ribosomal_L9_C+Ribosomal_S15+Ribosomal_S16+Ribosomal_S20p+Ribosomal_S6+Ribosomal_S9+SmpB,Q.INSECT+I+G4:Ribosomal_L20+Ribosomal_S10+Ribosomal_S11+Ribosomal_S13+Ribosomal_S8+eIF-1a
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  Q.YEAST+F+I+G4   -14798.701   29641.403 - 6.95e-310   29641.978 - 6.95e-310   29762.071 - 2.96e-323
+   2  Q.PLANT+F+I+G4   -13531.316   27106.633 - 6.95e-310   27107.067 - 6.95e-310   27233.447 - 2.96e-323
+   3  Q.INSECT+I+G4     -2612.134    5230.267 - 6.95e-310    5230.303 - 6.95e-310    5243.794 - 2.96e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  Q.YEAST+F+I+G4 1.7021  Q.YEAST+F+I{0.359309}+G4{0.849096}
+   2  Q.PLANT+F+I+G4 0.7008  Q.PLANT+F+I{0.568094}+G4{0.94454}
+   3  Q.INSECT+I+G4  0.1865  Q.INSECT+I{0.763938}+G4{0.788674}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30934.8823 (s.e. 431.2735)
+Unconstrained log-likelihood (without tree): -29895.0196
+Number of free parameters (#branches + #model parameters): 135
+Akaike information criterion (AIC) score: 62139.7646
+Corrected Akaike information criterion (AICc) score: 62147.6259
+Bayesian information criterion (BIC) score: 63014.2715
+
+Marginal log-likelihood of the tree: -31557.5022
+Marginal Akaike information criterion (mAIC) score: 63385.0045
+
+Total tree length (sum of branch lengths): 0.9050
+Sum of internal branch lengths: 0.6120 (67.6245% of tree length)
+
+WARNING: 10 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'G20100413_Bin_59' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**G20100413_Bin_59
+|
+|        +**G20100504_Bin_96
+|     +**| (0/77)
+|     |  +**G20100430_Bin_66_1
+|  +**| (0/87)
+|  |  |                                     +----------GKT15
+|  |  |                              +------| (100/100)
+|  |  |                              |      |                      +--G20110509_Bin_30_1
+|  |  |                              |      |                   +**| (0/72)
+|  |  |                              |      |                   |  +**G20110530_Bin_44_1
+|  |  |                              |      |                +--| (90.6/42)
+|  |  |                              |      |                |  |     +**G20110523_Bin_54_1
+|  |  |                              |      |                |  |  +--| (76.7/94)
+|  |  |                              |      |                |  |  |  +**G20110519_Bin_30_1
+|  |  |                              |      |                |  +--| (62.6/36)
+|  |  |                              |      |                |     |  +--G20110512_Bin_60
+|  |  |                              |      |                |     +--| (96.8/44)
+|  |  |                              |      |                |        |     +--G20120426_Bin_74_1
+|  |  |                              |      |                |        |  +--| (99.3/99)
+|  |  |                              |      |                |        |  |  +**G20120503_Bin_35_1
+|  |  |                              |      |                |        +--| (100/100)
+|  |  |                              |      |                |           +--G20110512_Bin_84_1
+|  |  |                              |      +----------------| (100/100)
+|  |  |                              |                       +--G20100518_Bin_42_1
+|  |  |                           +--| (2.5/46)
+|  |  |                           |  |                          +**G20100518_Bin_59
+|  |  |                           |  |                       +--| (99.9/100)
+|  |  |                           |  |                       |  |  +--G20100504_Bin_70_1
+|  |  |                           |  |                       |  +--| (10.1/72)
+|  |  |                           |  |                       |     |  +--G20100430_Bin_65_1
+|  |  |                           |  |                       |     +--| (91.2/97)
+|  |  |                           |  |                       |        +--G20100511_Bin_60
+|  |  |                           |  |  +--------------------| (100/100)
+|  |  |                           |  |  |                    |  +--G20110519_Bin_54
+|  |  |                           |  |  |                    +--| (98.8/100)
+|  |  |                           |  |  |                       +**G20110516_Bin_15_1
+|  |  |                           |  +--| (99.7/92)
+|  |  |                           |     |                        +**G20110523_Bin_132
+|  |  |                           |     |                     +--| (78.5/99)
+|  |  |                           |     |                     |  +**G20110519_Bin_97
+|  |  |                           |     |                  +--| (99.5/100)
+|  |  |                           |     |                  |  +**G20110516_Bin_82
+|  |  |                           |     |  +---------------| (100/100)
+|  |  |                           |     |  |               |  +**G20120503_Bin_22_2
+|  |  |                           |     |  |               +--| (97.4/100)
+|  |  |                           |     |  |                  +--G20120510_Bin_20_2
+|  |  |                           |     +--| (94.2/95)
+|  |  |                           |        +--------GHel1_85
+|  |  |                        +--| (98.5/94)
+|  |  |                        |  |                                               +**G20100413_Bin_64
+|  |  |                        |  |                                            +**| (0/19)
+|  |  |                        |  |                                            |  |     +--G20120607_Bin_88_1
+|  |  |                        |  |                                            |  |  +--| (75.1/48)
+|  |  |                        |  |                                            |  |  |  +--G20100420_Bin_25
+|  |  |                        |  |                                            |  +**| (0/39)
+|  |  |                        |  |                                            |     |     +**G20110512_Bin_48
+|  |  |                        |  |                                            |     |  +**| (0/47)
+|  |  |                        |  |                                            |     |  |  +--G20120524_Bin_96_2
+|  |  |                        |  |                                            |     +**| (0/63)
+|  |  |                        |  |                                            |        +**G20110509_Bin_92
+|  |  |                        |  |                                         +--| (77.3/52)
+|  |  |                        |  |                                         |  +**G20110428_Bin_126_1
+|  |  |                        |  |                                      +--| (100/100)
+|  |  |                        |  |                                      |  +**G20110506_Bin_86_1
+|  |  |                        |  |                                   +--| (100/100)
+|  |  |                        |  |                                   |  +--G20100423_Bin_30
+|  |  |                        |  +-----------------------------------| (100/100)
+|  |  |                        |                                      |        +--G20100430_Bin_64
+|  |  |                        |                                      |     +--| (11.1/61)
+|  |  |                        |                                      |     |  +--G20100511_Bin_62
+|  |  |                        |                                      |  +--| (90.9/99)
+|  |  |                        |                                      |  |  +**G20100504_Bin_100
+|  |  |                        |                                      +--| (100/100)
+|  |  |                        |                                         +**G20100518_Bin_111
+|  |  |           +------------| (100/100)
+|  |  |           |            |  +-----------------------GHel1_88
+|  |  |           |            +--| (94.4/91)
+|  |  |           |               +--------------------GKT25b
+|  |  |        +--| (92.9/93)
+|  |  |        |  +--GHel1_33_78
+|  |  |     +--| (76.9/90)
+|  |  |     |  +**GHel1_33_49
+|  |  |  +**| (0/72)
+|  |  |  |  +**G20100408_Bin_74
+|  |  +**| (0/69)
+|  |     +--G20100420_Bin_62_1
++**| (0/28)
+|  +**GHel1_33_96
+|
++**G20100423_Bin_63
+
+Tree in newick format:
+
+(G20100413_Bin_59:0.0000010000,(((G20100504_Bin_96:0.0000010000,G20100430_Bin_66_1:0.0000010000)0/77:0.0000010000,((((((((GKT15:0.0464291849,(((G20110509_Bin_30_1:0.0002861128,G20110530_Bin_44_1:0.0000010000)0/72:0.0000029817,((G20110523_Bin_54_1:0.0000010000,G20110519_Bin_30_1:0.0000010000)76.7/94:0.0004474619,(G20110512_Bin_60:0.0025339863,((G20120426_Bin_74_1:0.0028425667,G20120503_Bin_35_1:0.0000010000)99.3/99:0.0037617252,G20110512_Bin_84_1:0.0033196306)100/100:0.0063372202)96.8/44:0.0023359672)62.6/36:0.0002784268)90.6/42:0.0018447859,G20100518_Bin_42_1:0.0023829285)100/100:0.0712011041)100/100:0.0327589771,(((G20100518_Bin_59:0.0000026949,(G20100504_Bin_70_1:0.0006978235,(G20100430_Bin_65_1:0.0009032318,G20100511_Bin_60:0.0002320272)91.2/97:0.0008960377)10.1/72:0.0002732497)99.9/100:0.0061092932,(G20110519_Bin_54:0.0006195838,G20110516_Bin_15_1:0.0001731790)98.8/100:0.0053185909)100/100:0.0903575990,((((G20110523_Bin_132:0.0000010000,G20110519_Bin_97:0.0000010000)78.5/99:0.0002308028,G20110516_Bin_82:0.0000020147)99.5/100:0.0061184833,(G20120503_Bin_22_2:0.0000010000,G20120510_Bin_20_2:0.0006033723)97.4/100:0.0044548007)100/100:0.0663008762,GHel1_85:0.0384799962)94.2/95:0.0115902895)99.7/92:0.0153620568)2.5/46:0.0101945459,(((((G20100413_Bin_64:0.0000010000,((G20120607_Bin_88_1:0.0011845414,G20100420_Bin_25:0.0004057824)75.1/48:0.0007515292,((G20110512_Bin_48:0.0000010000,G20120524_Bin_96_2:0.0004560616)0/47:0.0000010000,G20110509_Bin_92:0.0000010000)0/63:0.0000010000)0/39:0.0000010000)0/19:0.0000010000,G20110428_Bin_126_1:0.0000010000)77.3/52:0.0002284263,G20110506_Bin_86_1:0.0000029006)100/100:0.0047277475,G20100423_Bin_30:0.0002612685)100/100:0.0165108556,(((G20100430_Bin_64:0.0002313984,G20100511_Bin_62:0.0002316710)11.1/61:0.0002304507,G20100504_Bin_100:0.0000010000)90.9/99:0.0004978191,G20100518_Bin_111:0.0000010000)100/100:0.0125865695)100/100:0.1517415370)98.5/94:0.0163120092,(GHel1_88:0.1005052284,GKT25b:0.0879128838)94.4/91:0.0157325143)100/100:0.0545438236,GHel1_33_78:0.0011267004)92.9/93:0.0016874441,GHel1_33_49:0.0000010000)76.9/90:0.0009255509,G20100408_Bin_74:0.0000010000)0/72:0.0000010000,G20100420_Bin_62_1:0.0004629594)0/69:0.0000010000)0/87:0.0000010000,GHel1_33_96:0.0000010000)0/28:0.0000026155,G20100423_Bin_63:0.0000010000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30936.201744
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--G20100413_Bin_59
+|
+|        +--G20100504_Bin_96
+|     +--| (77)
+|     |  +--G20100430_Bin_66_1
+|  +--| (87)
+|  |  |                                      +----------GKT15
+|  |  |                               +------| (100)
+|  |  |                               |      |                            +--G20110509_Bin_30_1
+|  |  |                               |      |                         +--| (72)
+|  |  |                               |      |                         |  +--G20110530_Bin_44_1
+|  |  |                               |      |                      +--| (19)
+|  |  |                               |      |                      |  +--G20100518_Bin_42_1
+|  |  |                               |      |                   +--| (29)
+|  |  |                               |      |                   |  |  +--G20110523_Bin_54_1
+|  |  |                               |      |                   |  +--| (94)
+|  |  |                               |      |                   |     +--G20110519_Bin_30_1
+|  |  |                               |      |                +--| (49)
+|  |  |                               |      |                |  +--G20110512_Bin_60
+|  |  |                               |      +----------------| (100)
+|  |  |                               |                       |     +--G20120426_Bin_74_1
+|  |  |                               |                       |  +--| (99)
+|  |  |                               |                       |  |  +--G20120503_Bin_35_1
+|  |  |                               |                       +--| (100)
+|  |  |                               |                          +--G20110512_Bin_84_1
+|  |  |                            +--| (46)
+|  |  |                            |  |                          +--G20100518_Bin_59
+|  |  |                            |  |                       +--| (100)
+|  |  |                            |  |                       |  |  +--G20100504_Bin_70_1
+|  |  |                            |  |                       |  +--| (72)
+|  |  |                            |  |                       |     |  +--G20100430_Bin_65_1
+|  |  |                            |  |                       |     +--| (97)
+|  |  |                            |  |                       |        +--G20100511_Bin_60
+|  |  |                            |  |  +--------------------| (100)
+|  |  |                            |  |  |                    |  +--G20110519_Bin_54
+|  |  |                            |  |  |                    +--| (100)
+|  |  |                            |  |  |                       +--G20110516_Bin_15_1
+|  |  |                            |  +--| (92)
+|  |  |                            |     |                       +--G20110523_Bin_132
+|  |  |                            |     |                    +--| (99)
+|  |  |                            |     |                    |  +--G20110519_Bin_97
+|  |  |                            |     |                 +--| (100)
+|  |  |                            |     |                 |  +--G20110516_Bin_82
+|  |  |                            |     |  +--------------| (100)
+|  |  |                            |     |  |              |  +--G20120503_Bin_22_2
+|  |  |                            |     |  |              +--| (100)
+|  |  |                            |     |  |                 +--G20120510_Bin_20_2
+|  |  |                            |     +--| (95)
+|  |  |                            |        +--------GHel1_85
+|  |  |                        +---| (94)
+|  |  |                        |   |                                                     +**G20100413_Bin_64
+|  |  |                        |   |                                                  +**|
+|  |  |                        |   |                                                  |  +**G20100408_Bin_85_1
+|  |  |                        |   |                                               +--|
+|  |  |                        |   |                                               |  +**G20100330_Bin_63
+|  |  |                        |   |                                            +--| (50)
+|  |  |                        |   |                                            |  +--G20110428_Bin_126_1
+|  |  |                        |   |                                         +--| (52)
+|  |  |                        |   |                                         |  |     +--G20120607_Bin_88_1
+|  |  |                        |   |                                         |  |  +--| (48)
+|  |  |                        |   |                                         |  |  |  +--G20100420_Bin_25
+|  |  |                        |   |                                         |  +--| (39)
+|  |  |                        |   |                                         |     |     +--G20110512_Bin_48
+|  |  |                        |   |                                         |     |  +--| (47)
+|  |  |                        |   |                                         |     |  |  +--G20120524_Bin_96_2
+|  |  |                        |   |                                         |     +--| (63)
+|  |  |                        |   |                                         |        +--G20110509_Bin_92
+|  |  |                        |   |                                      +--| (100)
+|  |  |                        |   |                                      |  +--G20110506_Bin_86_1
+|  |  |                        |   |                                   +--| (100)
+|  |  |                        |   |                                   |  +--G20100423_Bin_30
+|  |  |                        |   +-----------------------------------| (100)
+|  |  |                        |                                       |        +--G20100430_Bin_64
+|  |  |                        |                                       |     +--| (61)
+|  |  |                        |                                       |     |  +--G20100511_Bin_62
+|  |  |                        |                                       |  +--| (99)
+|  |  |                        |                                       |  |  +--G20100504_Bin_100
+|  |  |                        |                                       +--| (100)
+|  |  |                        |                                          +--G20100518_Bin_111
+|  |  |           +------------| (100)
+|  |  |           |            |  +-----------------------GHel1_88
+|  |  |           |            +--| (91)
+|  |  |           |               +--------------------GKT25b
+|  |  |        +--| (93)
+|  |  |        |  +--GHel1_33_78
+|  |  |     +**| (90)
+|  |  |     |  +--GHel1_33_49
+|  |  |  +--| (72)
+|  |  |  |  +--G20100408_Bin_74
+|  |  +--| (69)
+|  |     +--G20100420_Bin_62_1
++--| (39)
+|  +--G20100423_Bin_63
+|
++--GHel1_33_96
+
+
+Consensus tree in newick format: 
+
+(G20100413_Bin_59:0.0000022182,(((G20100504_Bin_96:0.0000022182,G20100430_Bin_66_1:0.0000022182)77:0.0000022182,((((((((GKT15:0.0464856372,(((((G20110509_Bin_30_1:0.0002871550,G20110530_Bin_44_1:0.0000022182)72:0.0000026253,G20100518_Bin_42_1:0.0040294549)19:0.0000025156,(G20110523_Bin_54_1:0.0000022182,G20110519_Bin_30_1:0.0000022182)94:0.0006383496)29:0.0022599464,G20110512_Bin_60:0.0030029409)49:0.0025185107,((G20120426_Bin_74_1:0.0027993746,G20120503_Bin_35_1:0.0000020165)99:0.0034129150,G20110512_Bin_84_1:0.0037785094)100:0.0038552545)100:0.0711572232)100:0.0327370707,(((G20100518_Bin_59:0.0000022182,(G20100504_Bin_70_1:0.0006990902,(G20100430_Bin_65_1:0.0009032382,G20100511_Bin_60:0.0002321471)97:0.0008958473)72:0.0002741563)100:0.0060447246,(G20110519_Bin_54:0.0006193753,G20110516_Bin_15_1:0.0001732737)100:0.0053877550)100:0.0901592552,((((G20110523_Bin_132:0.0000022182,G20110519_Bin_97:0.0000022182)99:0.0002303434,G20110516_Bin_82:0.0000022182)100:0.0061256542,(G20120503_Bin_22_2:0.0000022205,G20120510_Bin_20_2:0.0006036979)100:0.0044517938)100:0.0663293764,GHel1_85:0.0384981871)95:0.0116151570)92:0.0149003856)46:0.0103255663,(((((((G20100413_Bin_64:0.0000000000,G20100408_Bin_85_1:0.0000000000):0.0000000000,G20100330_Bin_63:0.0000000000):0.0000022182,G20110428_Bin_126_1:0.0000022182)50:0.0000022182,((G20120607_Bin_88_1:0.0011858087,G20100420_Bin_25:0.0004073470)48:0.0007515236,((G20110512_Bin_48:0.0000028861,G20120524_Bin_96_2:0.0004550073)47:0.0000020146,G20110509_Bin_92:0.0000022182)63:0.0000022182)39:0.0000023979)52:0.0002283475,G20110506_Bin_86_1:0.0000022182)100:0.0047278305,G20100423_Bin_30:0.0002615222)100:0.0165460278,(((G20100430_Bin_64:0.0000022182,G20100511_Bin_62:0.0004618016)61:0.0002313061,G20100504_Bin_100:0.0002315444)99:0.0002516113,G20100518_Bin_111:0.0000022182)100:0.0125918093)100:0.1518751203)94:0.0166342893,(GHel1_88:0.1007318738,GKT25b:0.0877605793)91:0.0157250583)100:0.0546861965,GHel1_33_78:0.0011265006)93:0.0016889121,GHel1_33_49:0.0000022182)90:0.0000011320,G20100408_Bin_74:0.0000022182)72:0.0009253829,G20100420_Bin_62_1:0.0004634472)69:0.0000022182)87:0.0000022182,G20100423_Bin_63:0.0000022182)39:0.0000022182,GHel1_33_96:0.0000022182);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.treefile -p 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 05_phylogenomics/concatenated/Bacteria71_32SCG_clean.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 05_phylogenomics/concatenated/Bacteria71_32SCG_clean.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 15:56:03 2026
+Total CPU time used: 4559.695236 seconds (1h:15m:59s)
+Total wall-clock time used: 1312.235818 seconds (0h:21m:52s)
+

@@ -1,0 +1,43 @@
+========== GENOME IDENTIFIER AUDIT ==========
+PAN.db genomes: 48
+GENOMES.db genomes: 48
+Database genome names: IDENTICAL
+
+========== GROUP FILE AUDIT ==========
+PASS | classification | 48 genomes | 3 variables
+PASS | quality | 48 genomes | 5 variables
+PASS | genome_features | 48 genomes | 5 variables
+PASS | taxonomy | 48 genomes | 3 variables
+
+========== ORIGINAL DATA AUDIT ==========
+PASS | Completeness_pct | 48/48 values
+PASS | Redundancy_pct | 48/48 values
+PASS | N50_bp | 48/48 values
+PASS | Contig_count | 48/48 values
+PASS | Assembly_size_Mbp | 48/48 values
+PASS | Estimated_size_Mbp | 48/48 values
+PASS | GC_pct | 48/48 values
+PASS | Coding_gene_count | 48/48 values
+PASS | Gene_density | 48/48 values
+PASS | Taxonomic_support_pct | 48/48 values
+PASS | Clade | 48/48 values
+PASS | Genome_type | 48/48 values
+PASS | Sampling_year | 48/48 values
+PASS | GTDB_genus | 48/48 values
+PASS | GTDB_species | 48/48 values
+PASS | Quality_group | 48/48 values
+
+========== DATABASE PROTECTION AUDIT ==========
+UNCHANGED | Polaribacter_48-PAN.db
+UNCHANGED | Polaribacter_48-GENOMES.db
+
+========== FINAL SUMMARY ==========
+Genomes validated: 48/48
+Metadata variables validated: 16/16
+Metadata values validated: 768/768
+Metadata groups validated: 4/4
+Genome ID mapping: PASS
+Original data consistency: PASS
+Database protection: PASS
+
+PASS : PAN METADATA AUDIT

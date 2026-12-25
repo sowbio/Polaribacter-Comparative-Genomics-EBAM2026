@@ -1,0 +1,9 @@
+clade	flank	population	n_genomes	n_pairs	n_truncated	pairs_with_sulfatase	pairs_with_FGE	pairs_sulf_and_CAzyme
+3-a	10	ALL	9	44	12	5	0	5
+3-a	10	MAG	6	27	12	2	0	2
+3-a	15	ALL	9	44	18	5	0	5
+3-a	15	MAG	6	27	18	2	0	2
+3-b	10	ALL	6	26	23	4	0	3
+3-b	10	MAG	6	26	23	4	0	3
+3-b	15	ALL	6	26	25	4	0	3
+3-b	15	MAG	6	26	25	4	0	3

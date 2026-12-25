@@ -1,0 +1,19 @@
+#nexus
+begin sets;
+    charset ADK = 1-372;
+    charset RBFA = 376-507;
+    charset RRF = 511-694;
+    charset RecO_C = 698-938;
+    charset Ribosomal_L17 = 942-1102;
+    charset Ribosomal_L18p = 1106-1221;
+    charset Ribosomal_L27A = 1225-1373;
+    charset Ribosomal_L28 = 1377-1479;
+    charset Ribosomal_L32p = 1483-1548;
+    charset Ribosomal_L9_C = 1552-1699;
+    charset Ribosomal_S15 = 1703-1804;
+    charset Ribosomal_S16 = 1808-2004;
+    charset Ribosomal_S2 = 2008-2356;
+    charset Ribosomal_S9 = 2360-2487;
+    charset SecG = 2491-2603;
+    charset SmpB = 2607-2761;
+end;

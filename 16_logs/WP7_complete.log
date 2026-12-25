@@ -1,0 +1,232 @@
+PASS: PYTHON SYNTAX
+======================================================================
+WP7.01 - INPUT VALIDATION
+======================================================================
+PASS: INPUT VALIDATION
+======================================================================
+WP7.02 - FEATURE MATRICES
+======================================================================
+EXPORT: STAT_matrix_Pangenome_presence.tsv | 48 rows
+EXPORT: STAT_matrix_CAZyme_presence.tsv | 48 rows
+EXPORT: STAT_matrix_CAZyme_density.tsv | 48 rows
+EXPORT: STAT_matrix_CAZyme_concordant_density.tsv | 48 rows
+EXPORT: STAT_matrix_Degradative_density.tsv | 48 rows
+EXPORT: STAT_matrix_PUL_substrate_density.tsv | 48 rows
+EXPORT: STAT_matrix_PUL_expanded_density.tsv | 48 rows
+EXPORT: STAT_integrated_genome_profiles.tsv | 48 rows
+PASS: WP7.02
+======================================================================
+WP7.03 - DATASETS AND ANI
+======================================================================
+EXPORT: STAT_ANI_dereplication.tsv | 123 rows
+EXPORT: STAT_dataset_inventory.tsv | 49 rows
+             dataset      clade  genomes  dataset_total
+            Global48        2-a       11             48
+            Global48        1-a        9             48
+            Global48        3-a        9             48
+            Global48        3-b        6             48
+            Global48        1-b        5             48
+            Global48        2-b        4             48
+            Global48 unassigned        4             48
+               MAG41        2-a       11             41
+               MAG41        1-a        9             41
+               MAG41        3-a        6             41
+               MAG41        3-b        6             41
+               MAG41        1-b        5             41
+               MAG41        2-b        4             41
+       MAGfiltered36        1-a        8             36
+       MAGfiltered36        2-a        8             36
+       MAGfiltered36        3-a        6             36
+       MAGfiltered36        3-b        6             36
+       MAGfiltered36        1-b        4             36
+       MAGfiltered36        2-b        4             36
+         MAGstrict20        2-a        6             20
+         MAGstrict20        3-a        4             20
+         MAGstrict20        2-b        3             20
+         MAGstrict20        3-b        3             20
+         MAGstrict20        1-a        2             20
+         MAGstrict20        1-b        2             20
+          Assigned44        2-a       11             44
+          Assigned44        1-a        9             44
+          Assigned44        3-a        9             44
+          Assigned44        3-b        6             44
+          Assigned44        1-b        5             44
+          Assigned44        2-b        4             44
+Derep_ANI99.0_AF80.0        1-a        9             23
+Derep_ANI99.0_AF80.0        2-a        5             23
+Derep_ANI99.0_AF80.0        3-b        4             23
+Derep_ANI99.0_AF80.0        1-b        3             23
+Derep_ANI99.0_AF80.0        2-b        1             23
+Derep_ANI99.0_AF80.0        3-a        1             23
+Derep_ANI99.0_AF90.0        1-a        9             30
+Derep_ANI99.0_AF90.0        2-a        8             30
+Derep_ANI99.0_AF90.0        3-b        6             30
+Derep_ANI99.0_AF90.0        1-b        3             30
+Derep_ANI99.0_AF90.0        2-b        3             30
+Derep_ANI99.0_AF90.0        3-a        1             30
+Derep_ANI99.5_AF80.0        1-a        9             23
+Derep_ANI99.5_AF80.0        2-a        5             23
+Derep_ANI99.5_AF80.0        3-b        4             23
+Derep_ANI99.5_AF80.0        1-b        3             23
+Derep_ANI99.5_AF80.0        2-b        1             23
+Derep_ANI99.5_AF80.0        3-a        1             23
+PASS: WP7.03
+======================================================================
+WP7.04 - DISTANCES AND PCOA
+======================================================================
+EXPORT: STAT_distance_Pangenome_presence.tsv | 48 rows
+EXPORT: STAT_distance_CAZyme_presence.tsv | 48 rows
+EXPORT: STAT_distance_CAZyme_density.tsv | 48 rows
+EXPORT: STAT_distance_CAZyme_concordant_density.tsv | 48 rows
+EXPORT: STAT_distance_Degradative_density.tsv | 48 rows
+EXPORT: STAT_distance_PUL_substrate_density.tsv | 48 rows
+EXPORT: STAT_distance_PUL_expanded_density.tsv | 48 rows
+EXPORT: STAT_PCoA_coordinates.tsv | 336 rows
+PASS: WP7.04
+======================================================================
+WP7.05 - MULTIVARIATE TESTS
+======================================================================
+MAG41 Pangenome_presence R2= 0.7808 p= 0.0001 dispersion_p= 0.0021
+MAG41 CAZyme_presence R2= 0.685 p= 0.0001 dispersion_p= 0.0001
+MAG41 CAZyme_density R2= 0.7078 p= 0.0001 dispersion_p= 0.0001
+MAG41 CAZyme_concordant_density R2= 0.7085 p= 0.0001 dispersion_p= 0.0001
+MAG41 Degradative_density R2= 0.7095 p= 0.0001 dispersion_p= 0.0001
+MAG41 PUL_substrate_density R2= 0.3706 p= 0.0001 dispersion_p= 0.019
+MAG41 PUL_expanded_density R2= 0.5497 p= 0.0001 dispersion_p= 0.0391
+MAGfiltered36 Pangenome_presence R2= 0.8142 p= 0.0001 dispersion_p= 0.0025
+MAGfiltered36 CAZyme_presence R2= 0.7184 p= 0.0001 dispersion_p= 0.0001
+MAGfiltered36 CAZyme_density R2= 0.7355 p= 0.0001 dispersion_p= 0.0001
+MAGfiltered36 CAZyme_concordant_density R2= 0.7368 p= 0.0001 dispersion_p= 0.0001
+MAGfiltered36 Degradative_density R2= 0.7364 p= 0.0001 dispersion_p= 0.0001
+MAGfiltered36 PUL_substrate_density R2= 0.4078 p= 0.0001 dispersion_p= 0.0019
+MAGfiltered36 PUL_expanded_density R2= 0.6077 p= 0.0001 dispersion_p= 0.0143
+MAGstrict20 Pangenome_presence R2= 0.9389 p= 0.0001 dispersion_p= 0.0532
+MAGstrict20 CAZyme_presence R2= 0.9374 p= 0.0001 dispersion_p= 0.0032
+MAGstrict20 CAZyme_density R2= 0.9316 p= 0.0001 dispersion_p= 0.0035
+MAGstrict20 CAZyme_concordant_density R2= 0.9241 p= 0.0001 dispersion_p= 0.0033
+MAGstrict20 Degradative_density R2= 0.9388 p= 0.0001 dispersion_p= 0.0088
+MAGstrict20 PUL_substrate_density R2= 0.5699 p= 0.0011 dispersion_p= 0.0326
+MAGstrict20 PUL_expanded_density R2= 0.6872 p= 0.0003 dispersion_p= 0.2503
+Assigned44 Pangenome_presence R2= 0.7933 p= 0.0001 dispersion_p= 0.0036
+Assigned44 CAZyme_presence R2= 0.6949 p= 0.0001 dispersion_p= 0.0001
+Assigned44 CAZyme_density R2= 0.7142 p= 0.0001 dispersion_p= 0.0001
+Assigned44 CAZyme_concordant_density R2= 0.716 p= 0.0001 dispersion_p= 0.0001
+Assigned44 Degradative_density R2= 0.714 p= 0.0001 dispersion_p= 0.0001
+Assigned44 PUL_substrate_density R2= 0.3935 p= 0.0001 dispersion_p= 0.0135
+Assigned44 PUL_expanded_density R2= 0.5569 p= 0.0001 dispersion_p= 0.0374
+Derep_ANI99.0_AF80.0 Pangenome_presence R2= 0.6829 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF80.0 CAZyme_presence R2= 0.5584 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF80.0 CAZyme_density R2= 0.5957 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF80.0 CAZyme_concordant_density R2= 0.5935 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF80.0 Degradative_density R2= 0.5966 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF80.0 PUL_substrate_density R2= 0.3062 p= 0.0897 dispersion_p= nan
+Derep_ANI99.0_AF80.0 PUL_expanded_density R2= 0.4512 p= 0.0008 dispersion_p= nan
+Derep_ANI99.0_AF90.0 Pangenome_presence R2= 0.7145 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF90.0 CAZyme_presence R2= 0.6268 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF90.0 CAZyme_density R2= 0.6627 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF90.0 CAZyme_concordant_density R2= 0.6634 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF90.0 Degradative_density R2= 0.6632 p= 0.0001 dispersion_p= nan
+Derep_ANI99.0_AF90.0 PUL_substrate_density R2= 0.299 p= 0.0128 dispersion_p= nan
+Derep_ANI99.0_AF90.0 PUL_expanded_density R2= 0.5468 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 Pangenome_presence R2= 0.6829 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 CAZyme_presence R2= 0.5584 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 CAZyme_density R2= 0.5957 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 CAZyme_concordant_density R2= 0.5935 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 Degradative_density R2= 0.5966 p= 0.0001 dispersion_p= nan
+Derep_ANI99.5_AF80.0 PUL_substrate_density R2= 0.3062 p= 0.0815 dispersion_p= nan
+Derep_ANI99.5_AF80.0 PUL_expanded_density R2= 0.4512 p= 0.0002 dispersion_p= nan
+EXPORT: STAT_multivariate_tests.tsv | 49 rows
+PASS: WP7.05
+======================================================================
+WP7.06 - UNIVARIATE TESTS
+======================================================================
+EXPORT: STAT_univariate_permutation_tests.tsv | 5595 rows
+EXPORT: STAT_primary_enriched_features.tsv | 161 rows
+Primary enriched contrasts: 161
+Previous evidence labels: ['Primary_HMM' 'Concordant' 'All_candidates']
+EXPORT: STAT_previous_test_comparison.tsv | 1380 rows
+PASS: WP7.06
+======================================================================
+WP7.07 - GENETIC DISTANCE SENSITIVITY
+======================================================================
+EXPORT: STAT_genetic_functional_distance.tsv | 7 rows
+PASS: WP7.07
+======================================================================
+WP7.08 - ROBUSTNESS
+======================================================================
+EXPORT: STAT_enrichment_robustness.tsv | 964 rows
+EXPORT: STAT_quality_associations.tsv | 15 rows
+PASS: WP7.08
+======================================================================
+WP7.09 - FIGURES AND AUDIT
+======================================================================
+FIGURE: WP7_F01_PCoA_Pangenome_presence
+FIGURE: WP7_F02_PCoA_CAZyme_density
+FIGURE: WP7_F03_PCoA_Degradative_density
+FIGURE: WP7_F04_PCoA_PUL_substrate_density
+FIGURE: WP7_F05_CAZyme_clustering
+FIGURE: WP7_F06_multivariate_effect_sizes
+FIGURE: WP7_F07_multivariate_robustness
+FIGURE: WP7_F08_CAZyme_effect_sizes
+FIGURE: WP7_F09_genetic_functional_distance
+FIGURE: WP7_F10_CAZyme_density_heatmap
+EXPORT: STAT_input_manifest.tsv | 11 rows
+EXPORT: STAT_WP7_final_audit.tsv | 17 rows
+======================================================================
+PRIMARY MULTIVARIATE RESULTS
+======================================================================
+dataset                    matrix  genomes  clades  minimum_clade_size  PERMANOVA_F  PERMANOVA_R2  PERMANOVA_p  PERMDISP_F  PERMDISP_p  negative_eigenvalue_fraction  permutations  PERMANOVA_q  PERMDISP_q
+  MAG41        Pangenome_presence       41       6                   4    24.934410      0.780801       0.0001   17.567132      0.0021                      0.001713          9999       0.0001    0.002940
+  MAG41           CAZyme_presence       41       6                   4    15.225661      0.685049       0.0001   29.160722      0.0001                      0.032760          9999       0.0001    0.000175
+  MAG41            CAZyme_density       41       6                   4    16.958612      0.707829       0.0001   36.794313      0.0001                      0.042648          9999       0.0001    0.000175
+  MAG41 CAZyme_concordant_density       41       6                   4    17.010562      0.708462       0.0001   38.175485      0.0001                      0.050403          9999       0.0001    0.000175
+  MAG41       Degradative_density       41       6                   4    17.098303      0.709523       0.0001   28.522883      0.0001                      0.062711          9999       0.0001    0.000175
+  MAG41     PUL_substrate_density       41       6                   4     4.122455      0.370643       0.0001    8.056005      0.0190                      0.062708          9999       0.0001    0.022167
+  MAG41      PUL_expanded_density       41       6                   4     8.545084      0.549697       0.0001    5.523746      0.0391                      0.087057          9999       0.0001    0.039100
+======================================================================
+FINAL AUDIT
+======================================================================
+                        metric              value
+                       Genomes                 48
+                  Primary_MAGs                 41
+              Feature_matrices                  7
+                      Datasets                  8
+                  Permutations               9999
+                   Random_seed                 42
+            Multivariate_tests                 49
+          Univariate_contrasts               5595
+    Primary_enriched_contrasts                161
+                       Figures                 10
+                  Figure_files                 30
+             ANI_dereplication          PERFORMED
+   Tie_aware_permutation_tests          PERFORMED
+Formal_phylogenetic_correction      NOT_PERFORMED
+   Permutation_exchangeability ASSUMPTION_LIMITED
+             Visual_inspection            PENDING
+               Input_integrity               PASS
+TSV exports: 27
+Execution seconds: 169.18
+PASS: WP7 COMPLETE
+	Command being timed: "python -u 15_scripts/run_WP7_complete.py"
+	User time (seconds): 166.02
+	System time (seconds): 22.88
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:53.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1753812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1042
+	Minor (reclaiming a frame) page faults: 1783149
+	Voluntary context switches: 2241
+	Involuntary context switches: 395
+	Swaps: 0
+	File system inputs: 235424
+	File system outputs: 20816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

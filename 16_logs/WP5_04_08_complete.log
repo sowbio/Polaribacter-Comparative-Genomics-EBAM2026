@@ -1,0 +1,210 @@
+============================================================
+WP5.04 - INPUT VALIDATION
+============================================================
+PASS: INPUT VALIDATION
+============================================================
+WP5.04 - DENSITY AND DIVERSITY
+============================================================
+EXPORT: CAZY_class_genome_profiles.tsv | 1152 rows
+EXPORT: CAZY_family_genome_profiles.tsv | 19536 rows
+EXPORT: CAZY_genome_diversity.tsv | 144 rows
+EXPORT: CAZY_class_clade_summary.tsv | 1008 rows
+EXPORT: CAZY_family_clade_summary.tsv | 17094 rows
+PASS: WP5.04
+============================================================
+WP5.05 - STATISTICAL ENRICHMENT
+============================================================
+EXPORT: CAZY_class_statistical_tests.tsv | 576 rows
+EXPORT: CAZY_family_statistical_tests.tsv | 5520 rows
+EXPORT: CAZY_primary_enriched_families.tsv | 84 rows
+Primary family contrasts: 474
+Enriched contrasts: 84
+PASS: WP5.05
+============================================================
+WP5.06 - PANGENOME AND SENSITIVITY
+============================================================
+EXPORT: CAZY_pangenome_cluster_associations.tsv | 523 rows
+EXPORT: CAZY_robust_clade_cluster_associations.tsv | 47 rows
+EXPORT: CAZY_robust_clade_cluster_summary.tsv | 14 rows
+EXPORT: CAZY_enrichment_sensitivity.tsv | 958 rows
+CAZyme-associated clusters: 486
+Robust CAZyme-associated clusters: 46
+PASS: WP5.06
+============================================================
+WP5.07 - LITERATURE COMPARISON
+============================================================
+EXPORT: CAZY_literature_target_profiles.tsv | 288 rows
+EXPORT: CAZY_literature_target_summary.tsv | 36 rows
+EXPORT: CAZY_Avci2020_targeted_comparison.tsv | 5 rows
+PASS: WP5.07
+============================================================
+WP5.08 - FIGURES AND FINAL AUDIT
+============================================================
+FIGURE: WP5_F01_total_CAZyme_density
+FIGURE: WP5_F02_degradative_CAZyme_density
+FIGURE: WP5_F03_CAZyme_class_heatmap
+FIGURE: WP5_F04_family_richness
+FIGURE: WP5_F05_family_Shannon_diversity
+FIGURE: WP5_F06_variable_CAZyme_families
+FIGURE: WP5_F07_enriched_CAZyme_families
+FIGURE: WP5_F08_literature_target_groups
+FIGURE: WP5_F09_annotation_sensitivity
+EXPORT: CAZY_input_manifest.tsv | 7 rows
+EXPORT: CAZY_WP5_final_audit.tsv | 17 rows
+
+=== PRIMARY CLADE DENSITIES ===
+clade     feature  genomes  mean_per_Mbp  median_per_Mbp
+  1-a All_CAZymes        9     31.470248       33.976595
+  1-a    GH_PL_CE        9     19.806913       20.108392
+  1-b All_CAZymes        5     29.817577       29.986557
+  1-b    GH_PL_CE        5     15.285453       15.061850
+  2-a All_CAZymes       11     26.528653       26.971996
+  2-a    GH_PL_CE       11     13.813494       14.158956
+  2-b All_CAZymes        4     28.416171       28.271386
+  2-b    GH_PL_CE        4     16.466240       16.187486
+  3-a All_CAZymes        6     32.196876       32.037210
+  3-a    GH_PL_CE        6     19.359452       19.182815
+  3-b All_CAZymes        6     38.006016       39.267345
+  3-b    GH_PL_CE        6     20.156876       20.848817
+
+=== ENRICHED FAMILIES ===
+clade feature  cliff_delta  q_fisher  q_mannwhitney
+  1-a     CE3     0.777778  0.000127   5.749108e-06
+  1-a   GH125     0.555556  0.003465   2.572415e-04
+  1-a     CE4     0.684028  0.020055   6.138452e-03
+  1-a    AA18     0.611111  0.012632   6.188329e-03
+  1-a    PL17     0.611111  0.012632   6.188329e-03
+  1-a     PL7     0.625000  0.020607   6.188329e-03
+  1-a    GH20     0.618056  0.043674   1.383617e-02
+  1-a   GH130     0.486111  0.027643   2.049922e-02
+  1-a   GH109     0.593750  0.232726   2.616967e-02
+  1-a     PL6     0.510417  0.113775   2.617319e-02
+  1-a    GH92     0.604167  0.749757   2.991469e-02
+  1-a   GH187     0.222222  0.198188   3.422233e-02
+  1-a    GT11     0.222222  0.198188   3.422233e-02
+  1-a    GT25     0.222222  0.198188   3.422233e-02
+  1-a    PL12     0.222222  0.198188   3.422233e-02
+  1-b    GT90     1.000000  0.000127   3.444649e-08
+  1-b     GT9     0.955556  0.000949   1.075584e-05
+  1-b   GT128     0.600000  0.012632   7.980016e-05
+  1-b    GT26     0.600000  0.012632   7.980016e-05
+  1-b     PL8     0.600000  0.012632   7.980016e-05
+  1-b    PL29     0.588889  0.033498   8.542271e-04
+  1-b    GH30     0.933333  1.000000   6.952200e-03
+  1-b  CBM102     0.900000  1.000000   9.595417e-03
+  1-b   GH109     0.766667  0.240564   2.312876e-02
+  1-b    GH17     0.788889  1.000000   2.570611e-02
+  1-b    GH88     0.533333  0.258775   3.797133e-02
+  1-b   CBM48     0.677778  0.269786   4.735369e-02
+  2-a    CBM4     0.987879  0.026398   3.548599e-05
+  2-a    GH65     0.866667  0.001575   1.840999e-04
+  2-a  CBM103     0.836364  0.000949   2.572415e-04
+  2-a     CE1     0.848485  1.000000   7.323103e-04
+  2-a    GH13     0.739394  0.320224   4.046420e-03
+  2-a    GH31     0.703030  0.119590   6.188329e-03
+  2-a   GH158     0.660606  0.041373   6.571461e-03
+  2-a    GT19     0.684848  1.000000   7.205693e-03
+  2-a   GH113     0.654545  0.119590   9.595417e-03
+  2-a     GT5     0.654545  1.000000   1.027533e-02
+  2-a    GH73     0.593939  1.000000   2.243353e-02
+  2-a   GT119     0.575758  1.000000   2.624223e-02
+  2-a    CE11     0.539394  1.000000   3.797133e-02
+  2-a   GT117     0.539394  1.000000   3.797133e-02
+  2-a   GH171     0.533333  1.000000   4.087443e-02
+  2-a    GT30     0.527273  1.000000   4.278116e-02
+  2-a    GT83     0.527273  1.000000   4.278116e-02
+  2-b    GH32     1.000000  0.001560   1.059370e-06
+  2-b    GH37     1.000000  0.003191   8.900610e-06
+  2-b    AA18     0.837838  0.041373   6.571461e-03
+  2-b    PL17     0.837838  0.041373   6.571461e-03
+  2-b     PL6     0.837838  0.052051   7.993074e-03
+  2-b     PL7     0.810811  0.052051   1.027533e-02
+  2-b   GH188     0.945946  1.000000   1.407478e-02
+  2-b  CBM103     0.770270  0.183251   3.260022e-02
+  2-b    CBM9     0.810811  1.000000   3.781429e-02
+  2-b     AA3     0.675676  0.067902   4.087443e-02
+  3-a     CE7     1.000000  0.000026   3.444649e-08
+  3-a   GH163     1.000000  0.000026   3.444649e-08
+  3-a    GH74     1.000000  0.000026   3.444649e-08
+  3-a   GT121     1.000000  0.000026   3.444649e-08
+  3-a     AA3     1.000000  0.010916   1.518012e-04
+  3-a    GH88     0.828571  0.000886   2.572415e-04
+  3-a    GH26     0.885714  0.002435   2.752605e-04
+  3-a    GH99     0.523810  0.040488   1.389346e-02
+  3-a    GH16     0.780952  1.000000   1.625778e-02
+  3-a     GH2     0.657143  0.010916   1.680143e-02
+  3-a    CBM6     0.714286  0.310163   2.599606e-02
+  3-a    GH20     0.600000  0.037634   4.305462e-02
+  3-a    GH23     0.647619  1.000000   4.847086e-02
+  3-a   CBM98     0.542857  0.010916   5.148743e-02
+  3-a    GH81     0.485714  0.013885   9.649757e-02
+  3-b    CE13     0.666667  0.003191   3.038917e-05
+  3-b     CE2     0.942857  0.002435   1.009985e-04
+  3-b   CBM57     0.500000  0.020211   4.269989e-04
+  3-b   GH136     0.500000  0.020211   4.269989e-04
+  3-b     PL9     0.500000  0.020211   4.269989e-04
+  3-b    CE20     0.876190  0.004059   5.104731e-04
+  3-b     GT4     1.000000  1.000000   1.772869e-03
+  3-b     GT2     0.914286  1.000000   5.064491e-03
+  3-b   GH128     0.333333  0.114089   6.188329e-03
+  3-b     GH5     0.838095  0.136941   6.571461e-03
+  3-b    GH18     0.695238  0.043674   6.952200e-03
+  3-b   GH130     0.571429  0.126588   2.025213e-02
+  3-b    GH10     0.638095  0.013885   2.365255e-02
+  3-b     GH3     0.723810  1.000000   2.617319e-02
+  3-b     CE4     0.542857  0.027180   6.842984e-02
+
+=== LITERATURE COMPARISON ===
+clade family    evidence  genomes  genomes_present  mean_count  mean_per_Mbp  median_per_Mbp  sd_per_Mbp  mean_per_1000  prevalence_pct dataset feature  cliff_delta  q_fisher  q_mannwhitney  density_enriched  prevalence_enriched
+  1-a   GH92 Primary_HMM        9                9    3.888889      1.692999        1.720334    0.583916       1.853252      100.000000  MAG_41    GH92     0.604167  0.749757       0.029915              True                False
+  1-a    GH2 Primary_HMM        9                4    0.888889      0.353666        0.000000    0.507842       0.400696       44.444444  MAG_41     GH2     0.187500  1.000000       0.480639             False                False
+  3-a   GH92 Primary_HMM        6                6    4.666667      1.613929        1.730404    0.549314       1.836984      100.000000  MAG_41    GH92     0.533333  1.000000       0.118457             False                False
+  3-b   GH10 Primary_HMM        6                6    1.500000      0.668545        0.448805    0.372732       0.717875      100.000000  MAG_41    GH10     0.638095  0.013885       0.023653              True                 True
+  3-b  GH128 Primary_HMM        6                2    0.333333      0.144687        0.000000    0.224150       0.153429       33.333333  MAG_41   GH128     0.333333  0.114089       0.006188              True                False
+
+=== FINAL AUDIT ===
+                      metric                value
+                     Genomes                   48
+     Primary_CAZyme_proteins                 3688
+     Primary_CAZyme_families                  138
+         Concordant_proteins                 3291
+Primary_degradative_proteins                 2156
+  CAZyme_associated_clusters                  486
+      Robust_CAZyme_clusters                   46
+        Primary_family_tests                  474
+  Primary_enriched_contrasts                   84
+                     Figures                    9
+                Figure_files                   27
+                     DIAMOND        NOT_PERFORMED
+             Input_integrity                 PASS
+           Visual_inspection              PENDING
+     Phylogenetic_correction        NOT_PERFORMED
+       Literature_comparison TARGETED_DESCRIPTIVE
+                  WP6_inputs                READY
+TSV exports: 17
+Execution seconds: 75.84
+PASS: WP5.08
+PASS: WP5.04-08 COMPLETE
+	Command being timed: "python -u 15_scripts/run_WP5_04_08_complete.py"
+	User time (seconds): 64.99
+	System time (seconds): 29.42
+	Percent of CPU this job got: 116%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1393048
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1025
+	Minor (reclaiming a frame) page faults: 2129904
+	Voluntary context switches: 2355
+	Involuntary context switches: 244
+	Swaps: 0
+	File system inputs: 237440
+	File system outputs: 21936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

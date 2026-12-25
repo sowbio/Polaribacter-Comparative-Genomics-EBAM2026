@@ -1,0 +1,192 @@
+[OK] G20110509_Bin_30_1: present=58, single=57, multi=1
+[OK] G20110530_Bin_44_1: present=62, single=62, multi=0
+[OK] G20110523_Bin_54_1: present=51, single=50, multi=1
+[OK] G20110519_Bin_30_1: present=60, single=59, multi=1
+[OK] G20120503_Bin_35_1: present=59, single=58, multi=1
+[OK] G20110512_Bin_84_1: present=36, single=36, multi=0
+[OK] G20120426_Bin_74_1: present=70, single=70, multi=0
+[OK] G20100518_Bin_42_1: present=50, single=50, multi=0
+[OK] G20110512_Bin_60: present=68, single=65, multi=3
+[OK] G20110523_Bin_132: present=70, single=70, multi=0
+[OK] G20120503_Bin_22_2: present=52, single=50, multi=2
+[OK] G20110519_Bin_97: present=69, single=69, multi=0
+[OK] G20110516_Bin_82: present=60, single=59, multi=1
+[OK] G20120510_Bin_20_2: present=35, single=33, multi=2
+[OK] G20100330_Bin_63: present=70, single=70, multi=0
+[OK] G20100408_Bin_85_1: present=70, single=70, multi=0
+[OK] G20110428_Bin_126_1: present=70, single=70, multi=0
+[OK] G20110512_Bin_48: present=39, single=39, multi=0
+[OK] G20110509_Bin_92: present=45, single=45, multi=0
+[OK] G20120524_Bin_96_2: present=67, single=67, multi=0
+[OK] G20120607_Bin_88_1: present=61, single=59, multi=2
+[OK] G20100420_Bin_25: present=62, single=61, multi=1
+[OK] G20100413_Bin_64: present=68, single=67, multi=1
+[OK] G20110506_Bin_86_1: present=70, single=70, multi=0
+[OK] G20100423_Bin_30: present=48, single=46, multi=2
+[OK] G20100518_Bin_111: present=63, single=62, multi=1
+[OK] G20100511_Bin_62: present=69, single=66, multi=3
+[OK] G20100430_Bin_64: present=68, single=66, multi=2
+[OK] G20100504_Bin_100: present=69, single=69, multi=0
+[OK] G20100408_Bin_74: present=67, single=67, multi=0
+[OK] G20100413_Bin_59: present=70, single=70, multi=0
+[OK] G20100423_Bin_63: present=70, single=70, multi=0
+[OK] G20100504_Bin_96: present=57, single=57, multi=0
+[OK] G20100430_Bin_66_1: present=51, single=50, multi=1
+[OK] G20100420_Bin_62_1: present=70, single=70, multi=0
+[OK] G20100430_Bin_65_1: present=70, single=70, multi=0
+[OK] G20100504_Bin_70_1: present=70, single=70, multi=0
+[OK] G20100511_Bin_60: present=69, single=69, multi=0
+[OK] G20100518_Bin_59: present=53, single=52, multi=1
+[OK] G20110516_Bin_15_1: present=55, single=52, multi=3
+[OK] G20110519_Bin_54: present=52, single=52, multi=0
+[OK] GHel1_33_49: present=70, single=70, multi=0
+[OK] GHel1_33_78: present=70, single=69, multi=1
+[OK] GHel1_33_96: present=70, single=70, multi=0
+[OK] GHel1_85: present=70, single=70, multi=0
+[OK] GHel1_88: present=70, single=70, multi=0
+[OK] GKT15: present=70, single=69, multi=1
+[OK] GKT25b: present=70, single=69, multi=1
+
+=== MATRIX DIMENSIONS ===
+(48, 71)
+
+=== GENOME SUMMARY ===
+                     markers_present  markers_absent  single_copy  multi_copy  total_copies
+genome                                                                                     
+G20110509_Bin_30_1                58              13           57           1            59
+G20110530_Bin_44_1                62               9           62           0            62
+G20110523_Bin_54_1                51              20           50           1            52
+G20110519_Bin_30_1                60              11           59           1            61
+G20120503_Bin_35_1                59              12           58           1            60
+G20110512_Bin_84_1                36              35           36           0            36
+G20120426_Bin_74_1                70               1           70           0            70
+G20100518_Bin_42_1                50              21           50           0            50
+G20110512_Bin_60                  68               3           65           3            71
+G20110523_Bin_132                 70               1           70           0            70
+G20120503_Bin_22_2                52              19           50           2            54
+G20110519_Bin_97                  69               2           69           0            69
+G20110516_Bin_82                  60              11           59           1            61
+G20120510_Bin_20_2                35              36           33           2            37
+G20100330_Bin_63                  70               1           70           0            70
+G20100408_Bin_85_1                70               1           70           0            70
+G20110428_Bin_126_1               70               1           70           0            70
+G20110512_Bin_48                  39              32           39           0            39
+G20110509_Bin_92                  45              26           45           0            45
+G20120524_Bin_96_2                67               4           67           0            67
+G20120607_Bin_88_1                61              10           59           2            63
+G20100420_Bin_25                  62               9           61           1            63
+G20100413_Bin_64                  68               3           67           1            69
+G20110506_Bin_86_1                70               1           70           0            70
+G20100423_Bin_30                  48              23           46           2            50
+G20100518_Bin_111                 63               8           62           1            64
+G20100511_Bin_62                  69               2           66           3            72
+G20100430_Bin_64                  68               3           66           2            70
+G20100504_Bin_100                 69               2           69           0            69
+G20100408_Bin_74                  67               4           67           0            67
+G20100413_Bin_59                  70               1           70           0            70
+G20100423_Bin_63                  70               1           70           0            70
+G20100504_Bin_96                  57              14           57           0            57
+G20100430_Bin_66_1                51              20           50           1            52
+G20100420_Bin_62_1                70               1           70           0            70
+G20100430_Bin_65_1                70               1           70           0            70
+G20100504_Bin_70_1                70               1           70           0            70
+G20100511_Bin_60                  69               2           69           0            69
+G20100518_Bin_59                  53              18           52           1            54
+G20110516_Bin_15_1                55              16           52           3            58
+G20110519_Bin_54                  52              19           52           0            52
+GHel1_33_49                       70               1           70           0            70
+GHel1_33_78                       70               1           69           1            72
+GHel1_33_96                       70               1           70           0            70
+GHel1_85                          70               1           70           0            70
+GHel1_88                          70               1           70           0            70
+GKT15                             70               1           69           1            71
+GKT25b                            70               1           69           1            71
+
+=== MARKER SUMMARY ===
+                 genomes_present  genomes_absent  genomes_single_copy  genomes_multi_copy  total_copies  prevalence_percent
+marker                                                                                                                     
+ADK                           46               2                   46                   0            46               95.83
+AICARFT_IMPCHas               46               2                   45                   1            47               95.83
+ATP-synt                      47               1                   45                   2            49               97.92
+ATP-synt_A                    46               2                   45                   1            47               95.83
+Adenylsucc_synt               47               1                   44                   3            50               97.92
+Chorismate_synt               42               6                   40                   2            44               87.50
+EF_TS                         45               3                   44                   1            46               93.75
+Exonuc_VII_L                   0              48                    0                   0             0                0.00
+GrpE                          43               5                   43                   0            43               89.58
+Ham1p_like                    48               0                   47                   1            49              100.00
+IPPT                          48               0                   46                   2            50              100.00
+OSCP                          45               3                   44                   1            46               93.75
+PGK                           47               1                   44                   3            51               97.92
+Pept_tRNA_hydro               45               3                   44                   1            46               93.75
+RBFA                          48               0                   48                   0            48              100.00
+RNA_pol_L                     42               6                   41                   1            43               87.50
+RNA_pol_Rpb6                  47               1                   46                   1            48               97.92
+RRF                           44               4                   44                   0            44               91.67
+RecO_C                        46               2                   46                   0            46               95.83
+Ribonuclease_P                43               5                   43                   0            43               89.58
+Ribosom_S12_S23               35              13                   35                   0            35               72.92
+Ribosomal_L1                  36              12                   36                   0            36               75.00
+Ribosomal_L13                 43               5                   43                   0            43               89.58
+Ribosomal_L14                 37              11                   37                   0            37               77.08
+Ribosomal_L16                 33              15                   33                   0            33               68.75
+Ribosomal_L17                 46               2                   46                   0            46               95.83
+Ribosomal_L18p                44               4                   44                   0            44               91.67
+Ribosomal_L19                 48               0                   47                   1            49              100.00
+Ribosomal_L2                  36              12                   36                   0            36               75.00
+Ribosomal_L20                 41               7                   41                   0            41               85.42
+Ribosomal_L21p                45               3                   44                   1            46               93.75
+Ribosomal_L22                 36              12                   36                   0            36               75.00
+Ribosomal_L23                 40               8                   40                   0            40               83.33
+Ribosomal_L27                 45               3                   43                   2            47               93.75
+Ribosomal_L27A                45               3                   45                   0            45               93.75
+Ribosomal_L28                 46               2                   46                   0            46               95.83
+Ribosomal_L29                 33              15                   33                   0            33               68.75
+Ribosomal_L3                  38              10                   38                   0            38               79.17
+Ribosomal_L32p                46               2                   46                   0            46               95.83
+Ribosomal_L35p                42               6                   42                   0            42               87.50
+Ribosomal_L4                  40               8                   40                   0            40               83.33
+Ribosomal_L5                  38              10                   38                   0            38               79.17
+Ribosomal_L6                  42               6                   42                   0            42               87.50
+Ribosomal_L9_C                45               3                   45                   0            45               93.75
+Ribosomal_S10                 40               8                   40                   0            40               83.33
+Ribosomal_S11                 42               6                   42                   0            42               87.50
+Ribosomal_S13                 41               7                   41                   0            41               85.42
+Ribosomal_S15                 45               3                   45                   0            45               93.75
+Ribosomal_S16                 45               3                   45                   0            45               93.75
+Ribosomal_S17                 34              14                   34                   0            34               70.83
+Ribosomal_S19                 36              12                   36                   0            36               75.00
+Ribosomal_S2                  45               3                   45                   0            45               93.75
+Ribosomal_S20p                41               7                   41                   0            41               85.42
+Ribosomal_S3_C                34              14                   34                   0            34               70.83
+Ribosomal_S6                  43               5                   43                   0            43               89.58
+Ribosomal_S7                  36              12                   36                   0            36               75.00
+Ribosomal_S8                  40               8                   40                   0            40               83.33
+Ribosomal_S9                  44               4                   44                   0            44               91.67
+RsfS                          48               0                   47                   1            49              100.00
+RuvX                          43               5                   43                   0            43               89.58
+SecE                          35              13                   35                   0            35               72.92
+SecG                          48               0                   48                   0            48              100.00
+SecY                          45               3                   44                   1            46               93.75
+SmpB                          44               4                   44                   0            44               91.67
+TsaE                          46               2                   44                   2            48               95.83
+UPF0054                       47               1                   46                   1            48               97.92
+YajC                          43               5                   42                   1            44               89.58
+eIF-1a                        42               6                   42                   0            42               87.50
+ribosomal_L24                 38              10                   38                   0            38               79.17
+tRNA-synt_1d                  47               1                   46                   1            48               97.92
+tRNA_m1G_MT                   46               2                   45                   1            47               95.83
+
+=== THRESHOLD COMPARISON ===
+ threshold_percent  required_genomes  prevalent_markers  single_copy_markers
+               100                48                  6                    2
+                95                46                 21                    7
+                90                44                 36                   16
+                80                39                 55                   32
+
+=== TOTAL OBSERVATIONS ===
+Absent: 425
+Single copy: 2951
+Multi copy: 32
+
+Bacteria_71 inventory completed.

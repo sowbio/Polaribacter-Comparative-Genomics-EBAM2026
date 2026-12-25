@@ -1,0 +1,7 @@
+clade	genomes	storage_genes	pangenome_genes	missing_genes	independent_pangenome	independent_core	independent_core_pct	single_copy_core	multicopy_core	soft_core_threshold	soft_core_inclusive	accessory_clusters	genome_specific	true_singletons	global_extracted_pangenome	global_extracted_core	pangenome_difference	core_difference	shared_gene_memberships	exact_cluster_matches	exact_match_pct_local	local_clusters_mapping_multiple_global	global_clusters_mapping_multiple_local
+1-a	9	18449	18449	0	3134	762	24.31397575	515	247	9	762	2372	781	769	3128	761	6	1	18449	3062	97.70261646	20	26
+1-b	5	9588	9588	0	2213	1411	63.75960235	1181	230	5	1411	802	183	179	2209	1409	4	2	9588	2193	99.09624944	4	8
+2-a	11	21753	21753	0	2390	1258	52.63598326	816	442	11	1258	1132	350	350	2381	1254	9	4	21753	2360	98.74476987	5	13
+2-b	4	7753	7753	0	2020	1688	83.56435644	1493	195	4	1688	332	109	109	2010	1684	10	4	7753	1992	98.61386139	2	13
+3-a	9	23331	23329	2	2945	2301	78.13242784	2108	193	9	2301	644	371	355	2937	2302	8	-1	23329	2921	99.18505942	4	10
+3-b	6	12613	12613	0	2612	1382	52.90964778	1042	340	6	1382	1230	424	419	2602	1382	10	0	12613	2569	98.35375191	10	17

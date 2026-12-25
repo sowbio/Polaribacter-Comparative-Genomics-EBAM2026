@@ -1,0 +1,311 @@
+
+======================================================================
+WP3.11A - DATABASE AUDIT
+======================================================================
+PASS : 07_pangenome/global/Polaribacter_48/Polaribacter_48-PAN.db
+PASS : 07_pangenome/genomes_storage/Polaribacter_48-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_1-a/PAN/Polaribacter_1_a-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_1-a/Polaribacter_1_a-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_1-b/PAN/Polaribacter_1_b-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_1-b/Polaribacter_1_b-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_2-a/PAN/Polaribacter_2_a-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_2-a/Polaribacter_2_a-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_2-b/PAN/Polaribacter_2_b-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_2-b/Polaribacter_2_b-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_3-a/PAN/Polaribacter_3_a-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_3-a/Polaribacter_3_a-GENOMES.db
+PASS : 07_pangenome/clade_pangenomes/Clade_3-b/PAN/Polaribacter_3_b-PAN.db
+PASS : 07_pangenome/clade_pangenomes/Clade_3-b/Polaribacter_3_b-GENOMES.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_42_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110509_Bin_30_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110512_Bin_60.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110512_Bin_84_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110519_Bin_30_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110523_Bin_54_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110530_Bin_44_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120426_Bin_74_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120503_Bin_35_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110516_Bin_82.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110519_Bin_97.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110523_Bin_132.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120503_Bin_22_2.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120510_Bin_20_2.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100330_Bin_63.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100408_Bin_85_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100413_Bin_64.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100420_Bin_25.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100423_Bin_30.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110428_Bin_126_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110506_Bin_86_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110509_Bin_92.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110512_Bin_48.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120524_Bin_96_2.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20120607_Bin_88_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_64.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_100.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100511_Bin_62.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_111.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100408_Bin_74.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100413_Bin_59.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100420_Bin_62_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100423_Bin_63.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_66_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_96.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/Hel1_33_49.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/Hel1_33_78.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/Hel1_33_96.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_65_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_70_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100511_Bin_60.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_59.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110516_Bin_15_1.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/20110519_Bin_54.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/Hel1_85.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/Hel1_88.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/KT15.db
+PASS : /root/polaribacter-pangenome/03_contigs_db/KT25b.db
+EXPORT: 07_pangenome/final_exports/audit/WP3_database_integrity.tsv | 62 rows
+Databases validated: 62/62
+PASS : WP3.11A
+
+======================================================================
+WP3.11B - CLUSTER EXPORTS
+======================================================================
+EXPORT: 07_pangenome/final_exports/tables/PAN_final_cluster_master.tsv | 9312 rows
+EXPORT: 07_pangenome/final_exports/tables/PAN_final_gene_membership.tsv | 106539 rows
+EXPORT: 07_pangenome/final_exports/tables/PAN_final_copy_matrix.tsv | 9312 rows
+EXPORT: 07_pangenome/final_exports/tables/PAN_final_presence_matrix.tsv | 9312 rows
+PASS : WP3.11B
+
+======================================================================
+WP3.11C - PROTEIN EXPORTS
+======================================================================
+FASTA: 07_pangenome/final_exports/sequences/Polaribacter_48_all_proteins.faa | 106541 proteins
+FASTA: 07_pangenome/final_exports/sequences/Polaribacter_48_clustered_proteins.faa | 106539 proteins
+FASTA: 07_pangenome/final_exports/sequences/PAN_unclustered_proteins.faa | 2 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100330_Bin_63.faa | 2026 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100408_Bin_74.faa | 2571 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100408_Bin_85_1.faa | 2023 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100413_Bin_59.faa | 2568 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100413_Bin_64.faa | 2211 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100420_Bin_25.faa | 2002 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100420_Bin_62_1.faa | 2520 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100423_Bin_30.faa | 1889 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100423_Bin_63.faa | 2559 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100430_Bin_64.faa | 1961 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100430_Bin_65_1.faa | 2025 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100430_Bin_66_1.faa | 2487 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100504_Bin_100.faa | 1939 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100504_Bin_70_1.faa | 1985 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100504_Bin_96.faa | 2542 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100511_Bin_60.faa | 2115 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100511_Bin_62.faa | 1951 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100518_Bin_111.faa | 1902 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100518_Bin_42_1.faa | 2318 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20100518_Bin_59.faa | 2142 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110428_Bin_126_1.faa | 2055 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110506_Bin_86_1.faa | 1943 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110509_Bin_30_1.faa | 2145 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110509_Bin_92.faa | 1972 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110512_Bin_48.faa | 1839 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110512_Bin_60.faa | 2475 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110512_Bin_84_1.faa | 1998 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110516_Bin_15_1.faa | 2142 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110516_Bin_82.faa | 1939 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110519_Bin_30_1.faa | 1586 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110519_Bin_54.faa | 2204 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110519_Bin_97.faa | 1942 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110523_Bin_132.faa | 1923 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110523_Bin_54_1.faa | 1618 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20110530_Bin_44_1.faa | 1993 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120426_Bin_74_1.faa | 2345 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120503_Bin_22_2.faa | 1963 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120503_Bin_35_1.faa | 1971 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120510_Bin_20_2.faa | 1821 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120524_Bin_96_2.faa | 1931 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/G20120607_Bin_88_1.faa | 1862 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GHel1_33_49.faa | 2608 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GHel1_33_78.faa | 2804 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GHel1_33_96.faa | 2672 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GHel1_85.faa | 3428 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GHel1_88.faa | 3428 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GKT15.faa | 2797 proteins
+FASTA: 07_pangenome/final_exports/sequences/individual_proteomes/GKT25b.faa | 3401 proteins
+EXPORT: 07_pangenome/final_exports/tables/PAN_final_protein_mapping.tsv | 106541 rows
+All proteins: 106541
+Clustered proteins: 106539
+Unclustered proteins: 2
+Individual proteomes: 48
+PASS : WP3.11C
+
+======================================================================
+WP3.11D - FUNCTIONAL ANNOTATIONS
+======================================================================
+EXPORT: 07_pangenome/final_exports/tables/PAN_storage_annotations.tsv | 339846 rows
+EXPORT: 07_pangenome/final_exports/tables/PAN_original_annotations.tsv | 342172 rows
+EXPORT: 07_pangenome/final_exports/tables/PAN_annotation_source_summary.tsv | 7 rows
+        source  annotation_rows  annotated_proteins  annotated_clusters
+COG24_CATEGORY            82131               82131                5217
+COG24_FUNCTION            82131               82131                5217
+ COG24_PATHWAY            29123               29123                1305
+    KEGG_BRITE            57631               56697                3007
+    KEGG_Class            16701               16472                 625
+   KEGG_Module            16701               16472                 625
+         KOfam            57754               56820                3015
+EXPORT: 07_pangenome/final_exports/tables/PAN_cluster_functional_associations.tsv | 19566 rows
+PASS : WP3.11D
+
+======================================================================
+WP3.11E - COLLECTIONS
+======================================================================
+
+COMMAND: anvi-import-collection 07_pangenome/final_exports/collections/PAN_category_collection.tsv -p 07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db -C PAN_CATEGORIES
+                                                                               
+WARNING
+===============================================
+You did not provide a contigs database. Fine. So be it. But know this: anvi'o
+has no way to check the consistency of names you provide in the input file. So
+if you made a mistake while generating this collection, it probably will cause
+issues later on.
+
+                                                                               Item names in input ..........................: 9,312
+                                                                               Num bins in input ............................: 5
+                                                                               Items in pan database ........................: 9,312
+                                                                               Item names shared between input and db .......: 9,312
+                                                                               Collections ..................................: The collection 'PAN_CATEGORIES' that describes 9,312 items in 5 bins was successfully added to the to the database at '07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db'. Here is a full list of the bin names in this collection: Core_strict, Shell, Soft_core_exclusive, Cloud_exclusive, Genome_specific.
+
+COMMAND: anvi-import-collection 07_pangenome/final_exports/collections/PAN_clade_specific_collection.tsv -p 07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db -C CLADE_SPECIFIC
+                                                                               
+WARNING
+===============================================
+You did not provide a contigs database. Fine. So be it. But know this: anvi'o
+has no way to check the consistency of names you provide in the input file. So
+if you made a mistake while generating this collection, it probably will cause
+issues later on.
+
+                                                                               Item names in input ..........................: 3,514
+                                                                               Num bins in input ............................: 6
+                                                                               Items in pan database ........................: 9,312
+                                                                               Item names shared between input and db .......: 3,514
+                                                                               
+WARNING
+===============================================
+5798 item(s) that were in the database, but were not in the input file, will not
+be described by any bin in the collection CLADE_SPECIFIC. That is totally fine,
+but anvi'o hopes that you are aware of that. This means you have more things in
+your database than the number of things your input file describes. Here is an
+example of something that is in your database but not in any bin in your input
+file: GC_00005531.
+
+                                                                               Collections ..................................: The collection 'CLADE_SPECIFIC' that describes 3,514 items in 6 bins was successfully added to the to the database at '07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db'. Here is a full list of the bin names in this collection: Clade_1_a, Clade_1_b, Clade_2_a, Clade_2_b, Clade_3_a, Clade_3_b.
+PASS : WP3.11E
+
+======================================================================
+WP3.11F - HTML SUMMARY
+======================================================================
+
+COMMAND: anvi-summarize -p 07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db -g 07_pangenome/genomes_storage/Polaribacter_48-GENOMES.db -C PAN_CATEGORIES -o 07_pangenome/final_exports/html/PAN_summary_20261223_153832
+                                                                               Functions found .............................................: COG24_CATEGORY, COG24_FUNCTION, KOfam, KEGG_BRITE, COG24_PATHWAY, KEGG_Class, KEGG_Module
+                                                                               Genomes storage .............................................: Initialized (storage hash: hashc938b0bc)
+                                                                               Num genomes in storage ......................................: 48
+                                                                               Num genomes will be used ....................................: 48
+                                                                               Pan DB ......................................................: Initialized: 07_pangenome/final_exports/working_database/Polaribacter_48-export-PAN.db (v. 21)
+                                                                               Gene cluster homogeneity estimates ..........................: Functional: [YES]; Geometric: [YES]; Combined: [YES]
+                                                                               
+* Gene clusters are initialized for all 9312 gene clusters in the database.
+
+                                                                               
+Misc data reported for layers ...............................: default, classification, quality, genome_features, taxonomy
+                                                                               
+Misc data reported for items ................................: default
+                                                                               
+HTML Output .................................................: /root/polaribacter-pangenome/07_pangenome/final_exports/html/PAN_summary_20261223_153832/index.html
+
+HTML: 07_pangenome/final_exports/html/PAN_summary_20261223_153832/index.html
+HTML: 07_pangenome/final_exports/html/PAN_summary_20261223_153832/.html
+PASS : WP3.11F
+
+======================================================================
+WP3.11G - WP4 PREPARATION
+======================================================================
+EXPORT: 08_functional_annotation/WP4_inputs/WP4_input_manifest.tsv | 10 rows
+EXPORT: 07_pangenome/final_exports/audit/WP3_figure_inventory.tsv | 216 rows
+EXPORT: 07_pangenome/final_exports/audit/WP3_figure_summary.tsv | 24 rows
+                      directory format  files
+              13_figures/WP1_QC    pdf     15
+              13_figures/WP1_QC    png     15
+              13_figures/WP1_QC    svg     15
+             13_figures/WP2_ANI    pdf      6
+             13_figures/WP2_ANI    png      6
+             13_figures/WP2_ANI    svg      6
+   13_figures/WP2_phylogenomics    pdf      7
+   13_figures/WP2_phylogenomics    png      7
+   13_figures/WP2_phylogenomics    svg      7
+13_figures/WP3_clade_pangenomes    pdf      6
+13_figures/WP3_clade_pangenomes    png      6
+13_figures/WP3_clade_pangenomes    svg      6
+  13_figures/WP3_clade_specific    pdf      8
+  13_figures/WP3_clade_specific    png      8
+  13_figures/WP3_clade_specific    svg      8
+     13_figures/WP3_homogeneity    pdf      8
+     13_figures/WP3_homogeneity    png      8
+     13_figures/WP3_homogeneity    svg      8
+       13_figures/WP3_pangenome    pdf     14
+       13_figures/WP3_pangenome    png     14
+       13_figures/WP3_pangenome    svg     14
+     13_figures/WP3_rarefaction    pdf      8
+     13_figures/WP3_rarefaction    png      8
+     13_figures/WP3_rarefaction    svg      8
+EXPORT: 07_pangenome/final_exports/audit/WP3_project_file_inventory.tsv | 565 rows
+PASS : WP3.11G
+
+======================================================================
+WP3.11H - FINAL VALIDATION
+======================================================================
+Original databases unchanged: 62/62
+EXPORT: 07_pangenome/final_exports/audit/WP3_final_summary.tsv | 29 rows
+
+========== FINAL SUMMARY ==========
+genomes: 48
+MAGs: 41
+isolates: 7
+assigned_genomes: 44
+clades: 6
+pangenome_clusters: 9312
+strict_core: 270
+single_copy_core: 76
+multicopy_core: 194
+soft_core_exclusive: 598
+shell: 2176
+cloud_exclusive: 2158
+genome_specific: 4110
+true_singletons: 4013
+clade_specific: 3514
+all_proteins: 106541
+clustered_proteins: 106539
+unclustered_proteins: 2
+original_annotation_rows: 342172
+storage_annotation_rows: 339846
+databases_validated: 62
+original_databases_modified: 0
+scientific_figures_detected: 72
+graphic_files_detected: 216
+incomplete_figure_sets: 0
+visual_inspection: PENDING
+interactive_state: NOT_VERIFIED
+html_summary: 07_pangenome/final_exports/html/PAN_summary_20261223_153832
+computational_status: PASS
+
+Execution time: 1.4 minutes
+WP3.11A: PASS
+WP3.11B: PASS
+WP3.11C: PASS
+WP3.11D: PASS
+WP3.11E: PASS
+WP3.11F: PASS
+WP3.11G: PASS
+WP3.11H: PASS
+
+PASS : WP3.11 COMPLETE
+PASS : WP3 COMPUTATIONAL WORKFLOW
+READY : WP4 FUNCTIONAL ANALYSIS

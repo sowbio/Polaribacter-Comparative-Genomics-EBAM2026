@@ -1,0 +1,16 @@
+metric	value
+Genomes	48
+Primary_MAGs	41
+Pangenome_clusters	9312
+Specific_clusters	3514
+Characteristic_clusters	991
+Robust_clusters	931
+Proteins_for_WP5	106541
+Functional_enrichment_candidates	2431
+Integrated_associations	2102
+Scientific_figures	6
+Graphic_files	18
+Phylogenetic_correction	NOT_PERFORMED
+MEROPS_annotation	NOT_PERFORMED
+KEGG_module_completeness	NOT_ESTIMATED
+Visual_inspection	PENDING

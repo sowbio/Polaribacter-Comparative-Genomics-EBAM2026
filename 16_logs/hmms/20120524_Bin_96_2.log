@@ -1,0 +1,148 @@
+                                                                               Contigs DB ...................................: 03_contigs_db/20120524_Bin_96_2.db
+                                                                               HMM sources ..................................: Ribosomal_RNA_18S, Ribosomal_RNA_16S, Bacteria_71, Archaea_76, Protista_83
+                                                                               Alphabet/context target found ................: RNA:CONTIG
+                                                                               Alphabet/context target found ................: AA:GENE
+                                                                               Target sequences determined ..................: 109 sequences for RNA:CONTIG; 1,931 sequences for AA:GENE
+                                                                               
+HMM Profiling for Ribosomal_RNA_18S
+===============================================
+                                                                               Reference ....................................: Seeman T, https://github.com/tseemann/barrnap
+                                                                               Kind .........................................: Ribosomal_RNA_18S
+                                                                               Alphabet .....................................: RNA
+                                                                               Context ......................................: CONTIG
+                                                                               Domain .......................................: N/A
+                                                                               HMM model path ...............................: /tmp/tmpt1afbh8j/Ribosomal_RNA_18S.hmm
+                                                                               Number of genes in HMM model .................: 1
+                                                                               Number of sequences in database ..............: 109
+                                                                               Noise cutoff term(s) .........................: --cut_ga
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: nhmmscan
+                                                                               Temporary work dir ...........................: /tmp/tmpb8qm6xxn
+                                                                               Log file for thread 0 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.3_log
+                                                                               
+Done with Ribosomal_RNA_18S 🎊
+
+                                                                               Number of raw hits in table file .............: 0
+                                                                               
+* The HMM source 'Ribosomal_RNA_18S' returned 0 hits. SAD (but it's OK).
+                                                                               
+HMM Profiling for Ribosomal_RNA_16S
+===============================================
+                                                                               Reference ....................................: Seeman T, https://github.com/tseemann/barrnap
+                                                                               Kind .........................................: Ribosomal_RNA_16S
+                                                                               Alphabet .....................................: RNA
+                                                                               Context ......................................: CONTIG
+                                                                               Domain .......................................: N/A
+                                                                               HMM model path ...............................: /tmp/tmpt1afbh8j/Ribosomal_RNA_16S.hmm
+                                                                               Number of genes in HMM model .................: 3
+                                                                               Number of sequences in database ..............: 109
+                                                                               Noise cutoff term(s) .........................: --cut_ga
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: nhmmscan
+                                                                               Temporary work dir ...........................: /tmp/tmpb8qm6xxn
+                                                                               Log file for thread 0 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmpb8qm6xxn/RNA_contig_sequences.fa.3_log
+                                                                               
+Done with Ribosomal_RNA_16S 🎊
+
+                                                                               Number of raw hits in table file .............: 0
+                                                                               
+* The HMM source 'Ribosomal_RNA_16S' returned 0 hits. SAD (but it's OK).
+                                                                               
+WARNING
+===============================================
+SequencesForHMMHits class here. The current database (at
+03_contigs_db/20120524_Bin_96_2.db) contains 0 HMM hits, at least within the HMM
+sources or splits that were requested. It might not be a problem for your case,
+but we just thought you should know, in case it is. So there you have it.
+
+                                                                               
+HMM Profiling for Bacteria_71
+===============================================
+                                                                               Reference ....................................: Lee modified, https://doi.org/10.1093/bioinformatics/btz188
+                                                                               Kind .........................................: singlecopy
+                                                                               Alphabet .....................................: AA
+                                                                               Context ......................................: GENE
+                                                                               Domain .......................................: bacteria
+                                                                               HMM model path ...............................: /tmp/tmpt1afbh8j/Bacteria_71.hmm
+                                                                               Number of genes in HMM model .................: 71
+                                                                               Number of sequences in database ..............: 1,931
+                                                                               Noise cutoff term(s) .........................: --cut_ga
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: hmmscan
+                                                                               Temporary work dir ...........................: /tmp/tmpz85kvyb4
+                                                                               Log file for thread 0 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.3_log
+                                                                               
+Done with Bacteria_71 🎊
+
+                                                                               Number of raw hits in table file .............: 67
+                                                                               Number of weak hits removed by HMMER parser ..: 0
+                                                                               Number of hits in annotation dict  ...........: 67
+                                                                               
+WARNING
+===============================================
+SequencesForHMMHits class here. The current database (at
+03_contigs_db/20120524_Bin_96_2.db) contains 0 HMM hits, at least within the HMM
+sources or splits that were requested. It might not be a problem for your case,
+but we just thought you should know, in case it is. So there you have it.
+
+                                                                               
+HMM Profiling for Archaea_76
+===============================================
+                                                                               Reference ....................................: Lee, https://doi.org/10.1093/bioinformatics/btz188
+                                                                               Kind .........................................: singlecopy
+                                                                               Alphabet .....................................: AA
+                                                                               Context ......................................: GENE
+                                                                               Domain .......................................: archaea
+                                                                               HMM model path ...............................: /tmp/tmpt1afbh8j/Archaea_76.hmm
+                                                                               Number of genes in HMM model .................: 76
+                                                                               Number of sequences in database ..............: 1,931
+                                                                               Noise cutoff term(s) .........................: --cut_ga
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: hmmscan
+                                                                               Temporary work dir ...........................: /tmp/tmpz85kvyb4
+                                                                               Log file for thread 0 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.3_log
+                                                                               
+Done with Archaea_76 🎊
+
+                                                                               Number of raw hits in table file .............: 32
+                                                                               Number of weak hits removed by HMMER parser ..: 0
+                                                                               Number of hits in annotation dict  ...........: 32
+                                                                               
+HMM Profiling for Protista_83
+===============================================
+                                                                               Reference ....................................: Delmont, http://merenlab.org/delmont-euk-scgs
+                                                                               Kind .........................................: singlecopy
+                                                                               Alphabet .....................................: AA
+                                                                               Context ......................................: GENE
+                                                                               Domain .......................................: eukarya
+                                                                               HMM model path ...............................: /tmp/tmpt1afbh8j/Protista_83.hmm
+                                                                               Number of genes in HMM model .................: 83
+                                                                               Number of sequences in database ..............: 1,931
+                                                                               Noise cutoff term(s) .........................: -E 1e-25
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: hmmscan
+                                                                               Temporary work dir ...........................: /tmp/tmpz85kvyb4
+                                                                               Log file for thread 0 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmpz85kvyb4/AA_gene_sequences.fa.3_log
+                                                                               
+Done with Protista_83 🎊
+
+                                                                               Number of raw hits in table file .............: 2
+                                                                               Number of weak hits removed by HMMER parser ..: 0
+                                                                               Number of hits in annotation dict  ...........: 2
+                                                                               
+✓ run_hmms.py took 0:00:05.664707

@@ -1,0 +1,8 @@
+signature	anchor_families	support_families	interpretation
+Laminarin_like	GH16;GH17	GH3;GH30;GH5	Operational hypothesis
+Alpha_glucan_like	GH13	GH31;GH65	Operational hypothesis
+Alpha_mannan_like	GH92;GH99	GH130;GH2;GH3	Operational hypothesis
+Xylan_like	GH10;GH11	GH115;GH3;GH43;GH67	Operational hypothesis
+Alginate_like	PL15;PL17;PL7	PL15;PL17;PL6;PL7	Operational hypothesis
+Beta_galactan_like	GH53	GH2;GH35	Operational hypothesis
+Beta_1_3_glucan_like	GH128;GH17	GH16;GH3	Operational hypothesis

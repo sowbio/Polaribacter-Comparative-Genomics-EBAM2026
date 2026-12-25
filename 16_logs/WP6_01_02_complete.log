@@ -1,0 +1,170 @@
+==========================================
+WP6.01-02 - TARGETED DOMAIN IDENTIFICATION
+==========================================
+Thu Dec 24 09:53:23 CET 2026
+/root/miniconda3/envs/anvio-9/bin/hmmsearch
+/root/miniconda3/envs/anvio-9/bin/curl
+=== INPUT PROTEINS ===
+Proteins: 106541
+=== SOFTWARE VERSIONS ===
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+dbCAN version: 5.2.9
+=== DOWNLOAD TARGETED PROFILES ===
+Processing PF07980
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  28475 100  28475   0      0 156.6k      0                              0100  28475 100  28475   0      0 156.5k      0                              0100  28475 100  28475   0      0 156.5k      0                              0
+PASS: PF07980
+Processing PF12741
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  43186 100  43186   0      0 158.3k      0                              0100  43186 100  43186   0      0 158.2k      0                              0100  43186 100  43186   0      0 158.2k      0                              0
+PASS: PF12741
+Processing PF12771
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  38821 100  38821   0      0 253.8k      0                              0100  38821 100  38821   0      0 252.6k      0                              0100  38821 100  38821   0      0 251.9k      0                              0
+PASS: PF12771
+Processing PF14322
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  18933 100  18933   0      0 137.5k      0                              0100  18933 100  18933   0      0 137.4k      0                              0100  18933 100  18933   0      0 137.3k      0                              0
+PASS: PF14322
+Processing PF00884
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  30703 100  30703   0      0 185.0k      0                              0100  30703 100  30703   0      0 184.8k      0                              0100  30703 100  30703   0      0 184.7k      0                              0
+PASS: PF00884
+=== TIGRFAM PROFILE ===
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0100  94952 100  94952   0      0 424.1k      0                              0100  94952 100  94952   0      0 423.9k      0                              0100  94952 100  94952   0      0 423.8k      0                              0
+PASS: TIGR04056
+=== PROFILE VALIDATION ===
+--- TIGR04056 ---
+NAME  OMP_RagA_SusC
+ACC   TIGR04056.1
+DESC  SusC/RagA family TonB-linked outer membrane protein
+LENG  981
+GA    368.25 368.25
+TC    368.25 368.25
+NC    338.25 338.25
+--- PF07980 ---
+NAME  SusD_RagB
+ACC   PF07980.19
+DESC  SusD family
+LENG  292
+GA    23.1 23.1;
+TC    23.1 23.1;
+NC    23 23;
+--- PF12741 ---
+NAME  SusD-like
+ACC   PF12741.15
+DESC  Susd and RagB outer membrane lipoprotein 
+LENG  493
+GA    27 27;
+TC    27 27;
+NC    26.9 26.9;
+--- PF12771 ---
+NAME  SusD-like_2
+ACC   PF12771.15
+DESC  Starch-binding associating with outer membrane
+LENG  422
+GA    27 27;
+TC    27 27;
+NC    26.9 26.9;
+--- PF14322 ---
+NAME  SusD-like_3
+ACC   PF14322.14
+DESC  Starch-binding associating with outer membrane
+LENG  190
+GA    27 27;
+TC    27 27;
+NC    26.9 26.9;
+--- PF00884 ---
+NAME  Sulfatase
+ACC   PF00884.30
+DESC  Sulfatase
+LENG  305
+GA    25 25;
+TC    25 25;
+NC    24.9 24.9;
+=== HMM SEARCH ===
+	Command being timed: "hmmsearch --cpu 2 -E 1e-10 --domE 1e-10 --noali --tblout 10_puls/WP6_01_02_domains/raw/PUL_targeted_hits.tbl --domtblout 10_puls/WP6_01_02_domains/raw/PUL_targeted_domains.domtbl 10_puls/WP6_01_02_domains/PUL_targeted_profiles.hmm 07_pangenome/final_exports/sequences/Polaribacter_48_all_proteins.faa"
+	User time (seconds): 23.99
+	System time (seconds): 0.21
+	Percent of CPU this job got: 216%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 67584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 22595
+	Voluntary context switches: 665
+	Involuntary context switches: 54
+	Swaps: 0
+	File system inputs: 112
+	File system outputs: 2728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== DOMAIN CLASSIFICATION ===
+
+=== PRIMARY CANDIDATES ===
+               role  proteins  genomes
+Sulfatase_candidate       505       48
+     SusC_candidate       318       48
+          SusD_like       269       48
+
+=== PROFILE INVENTORY ===
+  profile                role  proteins  genomes
+  PF00884 Sulfatase_candidate       505       48
+  PF07980           SusD_like       164       44
+  PF12741           SusD_like        39       28
+  PF12771           SusD_like        63       35
+  PF14322           SusD_like       137       48
+TIGR04056      SusC_candidate       318       48
+
+=== COVERAGE SENSITIVITY ===
+
+HMM coverage: 0.35
+role
+Sulfatase_candidate    514
+SusC_candidate         334
+SusD_like              283
+
+HMM coverage: 0.5
+role
+Sulfatase_candidate    505
+SusC_candidate         318
+SusD_like              269
+
+HMM coverage: 0.7
+role
+Sulfatase_candidate    496
+SusC_candidate         295
+SusD_like              204
+
+PASS: DOMAIN CLASSIFICATION
+=== INPUT INTEGRITY ===
+07_pangenome/final_exports/sequences/Polaribacter_48_all_proteins.faa: OK
+10_puls/WP6_01_02_domains/profiles/PF00884.hmm: OK
+10_puls/WP6_01_02_domains/profiles/PF07980.hmm: OK
+10_puls/WP6_01_02_domains/profiles/PF12741.hmm: OK
+10_puls/WP6_01_02_domains/profiles/PF12771.hmm: OK
+10_puls/WP6_01_02_domains/profiles/PF14322.hmm: OK
+10_puls/WP6_01_02_domains/profiles/TIGR04056.hmm: OK
+Execution seconds: 19
+PASS: WP6.01
+PASS: WP6.02
+PASS: WP6.01-02 COMPLETE

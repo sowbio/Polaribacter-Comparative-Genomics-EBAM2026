@@ -1,0 +1,237 @@
+
+======================================================================
+WP3.10BA - INDEX EXTRACTION
+======================================================================
+data_group                          data_key  rows
+   default                           AAI_avg  9312
+   default                           AAI_max  9312
+   default                           AAI_min  9312
+   default                               SCG  9312
+   default        combined_homogeneity_index  9312
+   default      functional_homogeneity_index  9312
+   default       geometric_homogeneity_index  9312
+   default                  max_num_paralogs  9312
+   default         num_genes_in_gene_cluster  9312
+   default num_genomes_gene_cluster_has_hits  9312
+EXPORT: HOM_database_key_inventory.tsv | 10 rows
+GHI | matched rows: 9312
+FHI | matched rows: 9312
+CHI | matched rows: 9312
+AAI_mean | matched rows: 9312
+AAI_min | matched rows: 9312
+AAI_max | matched rows: 9312
+EXPORT: HOM_index_mapping.tsv | 6 rows
+PASS : WP3.10BA
+
+======================================================================
+WP3.10BB - VALUE VALIDATION
+======================================================================
+EXPORT: HOM_index_validation.tsv | 6 rows
+  metric  total_clusters  original_missing  negative_sentinel  valid_all_clusters  valid_multisequence_clusters  minimum_valid  maximum_valid
+     GHI            9312                 0                  0                9312                          5299       0.492999            1.0
+     FHI            9312                 0                  0                9312                          5299       0.442990            1.0
+     CHI            9312                 0                  0                9312                          5299       0.547990            1.0
+AAI_mean            9312                 0                  0                9312                          5299       0.000000            1.0
+ AAI_min            9312                 0                  0                9312                          5299       0.000000            1.0
+ AAI_max            9312                 0                  0                9312                          5299       0.000000            1.0
+EXPORT: HOM_cluster_details.tsv | 9312 rows
+PASS : WP3.10BB
+
+======================================================================
+WP3.10BC - GLOBAL DISTRIBUTIONS
+======================================================================
+EXPORT: HOM_global_summary.tsv | 12 rows
+           dataset   metric  total_clusters  valid_clusters  missing_clusters   mean     sd  median   q025    q25    q75  q975  minimum  maximum
+      All_clusters      GHI            9312            9312                 0 0.9580 0.0811  1.0000 0.6974 0.9489 1.0000   1.0   0.4930      1.0
+      All_clusters      FHI            9312            9312                 0 0.9335 0.0933  1.0000 0.6939 0.8769 1.0000   1.0   0.4430      1.0
+      All_clusters      CHI            9312            9312                 0 0.9429 0.0779  0.9993 0.7480 0.8948 1.0000   1.0   0.5480      1.0
+      All_clusters AAI_mean            9312            9312                 0 0.4492 0.4087  0.6045 0.0000 0.0000 0.8197   1.0   0.0000      1.0
+      All_clusters  AAI_min            9312            9312                 0 0.3009 0.3691  0.0631 0.0000 0.0000 0.6287   1.0   0.0000      1.0
+      All_clusters  AAI_max            9312            9312                 0 0.5398 0.4802  0.8164 0.0000 0.0000 1.0000   1.0   0.0000      1.0
+Multisequence_only      GHI            5299            5299                 0 0.9261 0.0959  0.9653 0.6576 0.8905 1.0000   1.0   0.4930      1.0
+Multisequence_only      FHI            5299            5299                 0 0.8831 0.0971  0.8948 0.6606 0.8184 0.9701   1.0   0.4430      1.0
+Multisequence_only      CHI            5299            5299                 0 0.8997 0.0796  0.9070 0.7169 0.8508 0.9652   1.0   0.5480      1.0
+Multisequence_only AAI_mean            5299            5299                 0 0.7894 0.1582  0.7934 0.4679 0.6891 0.9205   1.0   0.0456      1.0
+Multisequence_only  AAI_min            5299            5299                 0 0.5287 0.3449  0.5702 0.0170 0.1521 0.8310   1.0   0.0000      1.0
+Multisequence_only  AAI_max            5299            5299                 0 0.9487 0.1314  1.0000 0.5305 1.0000 1.0000   1.0   0.0456      1.0
+PASS : WP3.10BC
+
+======================================================================
+WP3.10BD - PANGENOME CATEGORIES
+======================================================================
+EXPORT: HOM_category_summary.tsv | 30 rows
+       pan_category   metric  valid_clusters   mean  median    q25    q75
+        Core_strict      GHI             270 0.9069  0.9138 0.8705 0.9540
+        Core_strict      FHI             270 0.8580  0.8618 0.8103 0.9089
+        Core_strict      CHI             270 0.8799  0.8879 0.8466 0.9124
+        Core_strict AAI_mean             270 0.7466  0.7499 0.6824 0.8102
+        Core_strict  AAI_min             270 0.2142  0.0998 0.0435 0.3099
+        Core_strict  AAI_max             270 1.0000  1.0000 1.0000 1.0000
+Soft_core_exclusive      GHI             598 0.9128  0.9201 0.8799 0.9576
+Soft_core_exclusive      FHI             598 0.8627  0.8743 0.8177 0.9166
+Soft_core_exclusive      CHI             598 0.8848  0.8875 0.8542 0.9209
+Soft_core_exclusive AAI_mean             598 0.7571  0.7612 0.6956 0.8223
+Soft_core_exclusive  AAI_min             598 0.2374  0.1091 0.0490 0.4066
+Soft_core_exclusive  AAI_max             598 1.0000  1.0000 1.0000 1.0000
+              Shell      GHI            2176 0.9193  0.9444 0.8795 0.9905
+              Shell      FHI            2176 0.8833  0.8901 0.8247 0.9494
+              Shell      CHI            2176 0.8982  0.9035 0.8549 0.9526
+              Shell AAI_mean            2176 0.7920  0.7935 0.7037 0.8911
+              Shell  AAI_min            2176 0.4417  0.4649 0.1138 0.6937
+              Shell  AAI_max            2176 0.9999  1.0000 1.0000 1.0000
+    Cloud_exclusive      GHI            2158 0.9404  0.9968 0.9483 1.0000
+    Cloud_exclusive      FHI            2158 0.8945  0.9348 0.8129 1.0000
+    Cloud_exclusive      CHI            2158 0.9103  0.9324 0.8501 0.9988
+    Cloud_exclusive AAI_mean            2158 0.8058  0.8436 0.6731 0.9969
+    Cloud_exclusive  AAI_min            2158 0.7309  0.7932 0.5701 0.9943
+    Cloud_exclusive  AAI_max            2158 0.8867  1.0000 0.7978 1.0000
+    Genome_specific      GHI              97 0.8983  0.9780 0.8336 1.0000
+    Genome_specific      FHI              97 0.8231  0.8442 0.6808 0.9942
+    Genome_specific      CHI              97 0.8464  0.8236 0.7618 0.9841
+    Genome_specific AAI_mean              97 0.6822  0.5923 0.5272 0.9688
+    Genome_specific  AAI_min              97 0.6541  0.5909 0.5109 0.9688
+    Genome_specific  AAI_max              97 0.7186  0.6952 0.5325 1.0000
+PASS : WP3.10BD
+
+======================================================================
+WP3.10BE - CLADE SPECIFICITY
+======================================================================
+EXPORT: HOM_clade_specific_summary.tsv | 36 rows
+clade   metric  valid_clusters   mean  median
+  1-a      GHI             374 0.9279  0.9941
+  1-a      FHI             374 0.9246  0.9620
+  1-a      CHI             374 0.9214  0.9491
+  1-a AAI_mean             374 0.8320  0.8832
+  1-a  AAI_min             374 0.7040  0.8156
+  1-a  AAI_max             374 0.9392  1.0000
+  1-b      GHI             361 0.9446  1.0000
+  1-b      FHI             361 0.9613  0.9994
+  1-b      CHI             361 0.9490  0.9973
+  1-b AAI_mean             361 0.8919  0.9931
+  1-b  AAI_min             361 0.8153  0.9888
+  1-b  AAI_max             361 0.9745  1.0000
+  2-a      GHI             180 0.9307  1.0000
+  2-a      FHI             180 0.9788  1.0000
+  2-a      CHI             180 0.9508  0.9992
+  2-a AAI_mean             180 0.9060  0.9983
+  2-a  AAI_min             180 0.7782  0.9945
+  2-a  AAI_max             180 0.9787  1.0000
+  2-b      GHI              64 0.9756  1.0000
+  2-b      FHI              64 0.9699  1.0000
+  2-b      CHI              64 0.9720  1.0000
+  2-b AAI_mean              64 0.9387  1.0000
+  2-b  AAI_min              64 0.8978  1.0000
+  2-b  AAI_max              64 0.9942  1.0000
+  3-a      GHI             630 0.9565  0.9971
+  3-a      FHI             630 0.9395  0.9589
+  3-a      CHI             630 0.9450  0.9672
+  3-a AAI_mean             630 0.8845  0.9256
+  3-a  AAI_min             630 0.7107  0.7630
+  3-a  AAI_max             630 0.9753  1.0000
+  3-b      GHI             346 0.9277  1.0000
+  3-b      FHI             346 0.9479  0.9950
+  3-b      CHI             346 0.9329  0.9871
+  3-b AAI_mean             346 0.8564  0.9698
+  3-b  AAI_min             346 0.7521  0.9468
+  3-b  AAI_max             346 0.9651  1.0000
+PASS : WP3.10BE
+
+======================================================================
+WP3.10BF - LOW HOMOGENEITY
+======================================================================
+EXPORT: HOM_threshold_sensitivity.tsv | 108 rows
+EXPORT: HOM_low_homogeneity_candidates.tsv | 469 rows
+Clusters flagged below 0.70: 469
+group_type group metric  threshold  valid_clusters  below_threshold  below_threshold_pct
+    Global   All    GHI        0.5            5299                1               0.0189
+    Global   All    GHI        0.7            5299              247               4.6613
+    Global   All    GHI        0.9            5299             1470              27.7411
+    Global   All    FHI        0.5            5299                2               0.0377
+    Global   All    FHI        0.7            5299              254               4.7934
+    Global   All    FHI        0.9            5299             2751              51.9155
+    Global   All    CHI        0.5            5299                0               0.0000
+    Global   All    CHI        0.7            5299              100               1.8871
+    Global   All    CHI        0.9            5299             2456              46.3484
+PASS : WP3.10BF
+
+======================================================================
+WP3.10BG - CORRELATIONS
+======================================================================
+EXPORT: HOM_spearman_correlations.tsv | 24 rows
+metric          variable  paired_clusters  spearman_rho
+   GHI               FHI             5299        0.3961
+   GHI               CHI             5299        0.7718
+   GHI          AAI_mean             5299        0.7255
+   GHI           AAI_min             5299        0.8094
+   GHI           AAI_max             5299       -0.0473
+   GHI   genomes_present             5299       -0.3898
+   GHI total_gene_copies             5299       -0.4342
+   GHI extra_gene_copies             5299       -0.5507
+   FHI               GHI             5299        0.3961
+   FHI               CHI             5299        0.8207
+   FHI          AAI_mean             5299        0.8126
+   FHI           AAI_min             5299        0.5325
+   FHI           AAI_max             5299        0.3519
+   FHI   genomes_present             5299       -0.1956
+   FHI total_gene_copies             5299       -0.2117
+   FHI extra_gene_copies             5299       -0.2468
+   CHI               GHI             5299        0.7718
+   CHI               FHI             5299        0.8207
+   CHI          AAI_mean             5299        0.9698
+   CHI           AAI_min             5299        0.7356
+   CHI           AAI_max             5299        0.2961
+   CHI   genomes_present             5299       -0.2010
+   CHI total_gene_copies             5299       -0.2396
+   CHI extra_gene_copies             5299       -0.4169
+PASS : WP3.10BG
+
+======================================================================
+WP3.10BH - FIGURES
+======================================================================
+PASS : HOM01_global_distributions
+PASS : HOM02_pangenome_categories
+PASS : HOM03_clade_specific_clusters
+PASS : HOM04_GHI_vs_FHI
+PASS : HOM05_prevalence_relationships
+PASS : HOM06_threshold_sensitivity
+PASS : HOM07_correlation_matrix
+PASS : HOM08_index_availability
+
+======================================================================
+FINAL WP3.10B AUDIT
+======================================================================
+Original PAN.db unchanged: PASS
+PDF: 8/8 | PASS
+SVG: 8/8 | PASS
+PNG: 8/8 | PASS
+
+========== GLOBAL SUMMARY ==========
+           dataset   metric  total_clusters  valid_clusters  missing_clusters   mean     sd  median   q025    q25    q75  q975  minimum  maximum
+Multisequence_only      GHI            5299            5299                 0 0.9261 0.0959  0.9653 0.6576 0.8905 1.0000   1.0   0.4930      1.0
+Multisequence_only      FHI            5299            5299                 0 0.8831 0.0971  0.8948 0.6606 0.8184 0.9701   1.0   0.4430      1.0
+Multisequence_only      CHI            5299            5299                 0 0.8997 0.0796  0.9070 0.7169 0.8508 0.9652   1.0   0.5480      1.0
+Multisequence_only AAI_mean            5299            5299                 0 0.7894 0.1582  0.7934 0.4679 0.6891 0.9205   1.0   0.0456      1.0
+Multisequence_only  AAI_min            5299            5299                 0 0.5287 0.3449  0.5702 0.0170 0.1521 0.8310   1.0   0.0000      1.0
+Multisequence_only  AAI_max            5299            5299                 0 0.9487 0.1314  1.0000 0.5305 1.0000 1.0000   1.0   0.0456      1.0
+
+========== FINAL TOTALS ==========
+Total clusters: 9312
+Multisequence clusters: 5299
+True singletons excluded: 4013
+Available indices: ['GHI', 'FHI', 'CHI', 'AAI_mean', 'AAI_min', 'AAI_max']
+Low homogeneity candidates: 469
+TSV tables: 10
+Scientific figures: 8
+Graphic files: 24
+Database modified: none
+Execution time: 34.85 seconds
+WP3.10BA: PASS
+WP3.10BB: PASS
+WP3.10BC: PASS
+WP3.10BD: PASS
+WP3.10BE: PASS
+WP3.10BF: PASS
+WP3.10BG: PASS
+WP3.10BH: PASS
+
+PASS : WP3.10B COMPLETE

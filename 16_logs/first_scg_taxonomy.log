@@ -1,0 +1,66 @@
+                                                                               Num relevant SCGs in contigs db ..............: 17
+                                                                               Taxonomy .....................................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/SCG_TAXONOMY/GTDB/ACCESSION_TO_TAXONOMY.txt.gz
+                                                                               Database reference ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/SCG_TAXONOMY/GTDB/SCG_SEARCH_DATABASES
+                                                                               Number of SCGs ...............................: 17
+                                                                               
+Parameters for search
+===============================================
+                                                                               Max number of target sequences ...............: 20
+                                                                               Max e-value to report alignments .............: 1e-05
+                                                                               Min percent identity to report alignments ....: 90.0
+                                                                               Num aligment tasks running in parallel .......: 1
+                                                                               Num CPUs per aligment task ...................: 4
+                                                                               Log file path ................................: /tmp/tmplx5f7gme
+                                                                               
+WARNING
+===============================================
+Please take a careful look at the table below. It shows the number of sequences
+found in the contigs database for a given SCG, and how many of them actually was
+annotated based on sequences in GTDB. The discrepancy between these two numbers
+can occur due to multiple reasons. You may have bacterial or archaeal sequences
+in your data that are way too novel to hit anything in the GTDB above the
+percent identity cutoff set by the parameter`--min-percent-identity` to report
+alignments (which is set to 90.0 in the current run). Or, you may have a lot of
+eukaryotic organisms, single-copy core gene sequences of which may have no
+representation in the GTDB, in which case decreasing `--min-percent-identity`
+will only give you erronous results.
+
+                                                                               
+✓ run_scg_taxonomy.py took 0:01:18.701858
++----------------+-----------------+---------------------+----------------------+
+| SCG            |  in_contigs_db  |  in_search_results  |  percent_annotation  |
++================+=================+=====================+======================+
+| Ribosomal_L1   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L13  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L16  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L17  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L19  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L2   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L20  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L21p |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L22  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L27A |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L3   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_L4   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_S11  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_S15  |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_S2   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_S7   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+
+| Ribosomal_S9   |        1        |          1          |         100          |
++----------------+-----------------+---------------------+----------------------+

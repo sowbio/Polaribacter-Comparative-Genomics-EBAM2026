@@ -1,0 +1,18 @@
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmpm4m7upeh
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 

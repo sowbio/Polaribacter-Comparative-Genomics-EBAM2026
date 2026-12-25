@@ -1,0 +1,20 @@
++ set -euo pipefail
++ mkdir -p polaribacter_mags
++ cd polaribacter_mags
++ curl -fLO --connect-timeout 15 --retry 3 http://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ814/ERZ814574/20110509_Bin_30_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100 692.3k 100 692.3k   0      0 467.0k      0   00:01   00:01         491.5k100 692.3k 100 692.3k   0      0 467.0k      0   00:01   00:01         491.5k100 692.3k 100 692.3k   0      0 467.0k      0   00:01   00:01         491.5k
++ curl -fLO --connect-timeout 15 --retry 3 http://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ815/ERZ815136/20110530_Bin_44_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0100 622.8k 100 622.8k   0      0  85111      0   00:07   00:07         114.7k100 622.8k 100 622.8k   0      0  85109      0   00:07   00:07         114.7k100 622.8k 100 622.8k   0      0  85109      0   00:07   00:07         114.7k
++ curl -fLO --connect-timeout 15 --retry 3 http://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ814/ERZ814940/20110523_Bin_54_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0100 510.9k 100 510.9k   0      0  95887      0   00:05   00:05          96646100 510.9k 100 510.9k   0      0  95886      0   00:05   00:05          96646100 510.9k 100 510.9k   0      0  95885      0   00:05   00:05          96646
++ curl -fLO --connect-timeout 15 --retry 3 http://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ814/ERZ814806/20110519_Bin_30_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0
+curl: (52) Empty reply from server

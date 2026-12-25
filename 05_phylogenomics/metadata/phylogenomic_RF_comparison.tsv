@@ -1,0 +1,3 @@
+comparison	splits_32SCG	splits_16SCG	shared_splits	unique_32SCG	unique_16SCG	RF_distance	RF_normalized
+All_internal_splits	45	45	27	18	18	36	0.4
+Branches_longer_than_1e-6	35	33	25	10	8	18	0.264706

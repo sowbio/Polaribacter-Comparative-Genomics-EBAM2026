@@ -1,0 +1,57 @@
+<ANALYSIS_SET>
+<ANALYSIS accession="ERZ815136" alias="webin-genome-20110530_Bin_44_1" broker_name="German Federation for Biological Data (GFBio)" center_name="German Federation for Biological Data">
+  <IDENTIFIERS>
+    <PRIMARY_ID>ERZ815136</PRIMARY_ID>
+    <SUBMITTER_ID namespace="German Federation for Biological Data">webin-genome-20110530_Bin_44_1</SUBMITTER_ID>
+  </IDENTIFIERS>
+  <TITLE>Genome assembly: 20110530_Bin_44_1</TITLE>
+  <STUDY_REF accession="ERP110328">
+    <IDENTIFIERS>
+      <PRIMARY_ID>ERP110328</PRIMARY_ID>
+      <SECONDARY_ID>PRJEB28156</SECONDARY_ID>
+    </IDENTIFIERS>
+  </STUDY_REF>
+  <SAMPLE_REF accession="ERS3210715">
+    <IDENTIFIERS>
+      <PRIMARY_ID>ERS3210715</PRIMARY_ID>
+      <EXTERNAL_ID namespace="BioSample">SAMEA5405401</EXTERNAL_ID>
+    </IDENTIFIERS>
+  </SAMPLE_REF>
+  <ANALYSIS_TYPE>
+    <SEQUENCE_ASSEMBLY>
+      <NAME>20110530_Bin_44_1</NAME>
+      <TYPE>binned metagenome</TYPE>
+      <PARTIAL>false</PARTIAL>
+      <COVERAGE>15.380096894</COVERAGE>
+      <PROGRAM>anvi'o and CONCOCT</PROGRAM>
+      <PLATFORM>Illumina HiSeq 2000</PLATFORM>
+      <MOL_TYPE>genomic DNA</MOL_TYPE>
+    </SEQUENCE_ASSEMBLY>
+  </ANALYSIS_TYPE>
+  <FILES>
+    <FILE checksum="b37fffd79efcac4bf13a24115a6a31a9" checksum_method="MD5" filename="ERZ815/ERZ815136/20110530_Bin_44_1-contigs.fa.gz" filetype="fasta"/>
+  </FILES>
+  <ANALYSIS_LINKS>
+    <ANALYSIS_LINK>
+      <XREF_LINK>
+        <DB>ENA-SUBMISSION</DB>
+        <ID>ERA1765357</ID>
+      </XREF_LINK>
+    </ANALYSIS_LINK>
+  </ANALYSIS_LINKS>
+  <ANALYSIS_ATTRIBUTES>
+    <ANALYSIS_ATTRIBUTE>
+      <TAG>ENA-STATUS</TAG>
+      <VALUE>PUBLIC</VALUE>
+    </ANALYSIS_ATTRIBUTE>
+    <ANALYSIS_ATTRIBUTE>
+      <TAG>ENA-FIRST-PUBLIC</TAG>
+      <VALUE>2019-03-12</VALUE>
+    </ANALYSIS_ATTRIBUTE>
+    <ANALYSIS_ATTRIBUTE>
+      <TAG>ENA-LAST-UPDATE</TAG>
+      <VALUE>2019-03-12</VALUE>
+    </ANALYSIS_ATTRIBUTE>
+  </ANALYSIS_ATTRIBUTES>
+</ANALYSIS>
+</ANALYSIS_SET>

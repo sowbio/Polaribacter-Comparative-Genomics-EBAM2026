@@ -1,0 +1,24 @@
+=== TREE VALIDATION ===
+32SCG : 48 validated tips
+16SCG : 48 validated tips
+
+=== CLADE COMPARISON ===
+  clade  genomes  recovered_32SCG support_32SCG  recovered_16SCG support_16SCG
+    1-a        9             True       100/100             True       100/100
+    1-b        5             True       100/100             True       100/100
+    2-a       11             True       100/100             True       100/100
+    2-b        4             True       100/100             True      99.8/100
+    3-a        9             True       100/100             True       100/100
+    3-b        6             True       100/100             True       100/100
+2-a+2-b       15             True       100/100             True       100/100
+
+=== ROBINSON-FOULDS DISTANCE ===
+               comparison  splits_32SCG  splits_16SCG  shared_splits  unique_32SCG  unique_16SCG  RF_distance  RF_normalized
+      All_internal_splits            45            45             27            18            18           36       0.400000
+Branches_longer_than_1e-6            35            33             25            10             8           18       0.264706
+
+=== SENSITIVITY SUMMARY ===
+Recovered original clades: 6 / 6
+Combined 2-a + 2-b recovered: True
+
+Tree comparison completed.

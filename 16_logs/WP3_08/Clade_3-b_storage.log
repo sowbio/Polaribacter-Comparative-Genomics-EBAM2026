@@ -1,0 +1,49 @@
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'COG24_FUNCTION, KEGG_Module, KOfam, COG24_PATHWAY, KEGG_Class, COG24_CATEGORY,
+KEGG_BRITE'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 6 found.
+
+                                                                               
+* 'G20100430_Bin_65_1' is stored with 2,025 genes (partial genes: 151)
+
+                                                                               
+* 'G20100504_Bin_70_1' is stored with 1,985 genes (partial genes: 215)
+
+                                                                               
+* 'G20100511_Bin_60' is stored with 2,115 genes (partial genes: 296)
+
+                                                                               
+* 'G20100518_Bin_59' is stored with 2,142 genes (partial genes: 439)
+
+                                                                               
+* 'G20110516_Bin_15_1' is stored with 2,142 genes (partial genes: 305)
+
+                                                                               
+* 'G20110519_Bin_54' is stored with 2,204 genes (partial genes: 383)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_3-b/Polaribacter_3_b-GENOMES.db (v7, signature: hashc857a6b4)
+
+                                                                               
+Number of genomes ............................: 6 (internal: 0, external: 6)
+
+                                                                               
+Number of gene calls .........................: 12,613
+
+                                                                               
+Number of partial gene calls .................: 1,789
+
+                                                                               
+Number of non-coding gene calls ..............: 0

@@ -1,0 +1,13 @@
+                                                                               Num genomes ..................................: 48
+                                                                               Taxonomic level of interest ..................: (None specified by the user, so 'all levels')
+                                                                               Output file path .............................: 04_quality_control/genome_taxonomy.tsv
+                                                                               Output raw data ..............................: False
+                                                                               SCG coverages will be computed? ..............: False
+                                                                               * Your (meta)genome file DOES NOT contain profile databases, and you haven't asked
+  anvi'o to work in `--metagenome-mode`. Your contigs databases will be treated
+  as genomes rather than metagenomes.
+
+                                                                               
+Output file ..................................: 04_quality_control/genome_taxonomy.tsv
+                                                                               
+✓ estimate_scg_taxonomy.py took 0:00:02.454783

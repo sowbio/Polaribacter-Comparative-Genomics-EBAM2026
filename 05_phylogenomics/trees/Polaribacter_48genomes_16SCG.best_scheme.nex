@@ -1,0 +1,10 @@
+#nexus
+begin sets;
+  charset ADK_RBFA_RRF_Ribosomal_L17_Ribosomal_L18p_Ribosomal_L27A_Ribosomal_L28_Ribosomal_L32p_Ribosomal_L9_C_Ribosomal_S15_Ribosomal_S16_Ribosomal_S9_SecG_SmpB = 1-372  373-504  505-688  930-1090  1091-1206  1207-1355  1356-1458  1459-1524  1525-1672  1673-1774  1775-1971  2321-2448  2449-2561  2562-2716;
+  charset RecO_C = 689-929;
+  charset Ribosomal_S2 = 1972-2320;
+  charpartition mymodels =
+    Q.PLANT+F+I+G4: ADK_RBFA_RRF_Ribosomal_L17_Ribosomal_L18p_Ribosomal_L27A_Ribosomal_L28_Ribosomal_L32p_Ribosomal_L9_C_Ribosomal_S15_Ribosomal_S16_Ribosomal_S9_SecG_SmpB,
+    Q.YEAST+G4: RecO_C,
+    WAG+F+G4: Ribosomal_S2;
+end;

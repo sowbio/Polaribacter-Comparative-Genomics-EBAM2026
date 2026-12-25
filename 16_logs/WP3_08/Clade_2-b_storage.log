@@ -1,0 +1,43 @@
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Class, KEGG_BRITE, COG24_CATEGORY, COG24_PATHWAY, KEGG_Module, KOfam,
+COG24_FUNCTION'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 4 found.
+
+                                                                               
+* 'G20100430_Bin_64' is stored with 1,961 genes (partial genes: 207)
+
+                                                                               
+* 'G20100504_Bin_100' is stored with 1,939 genes (partial genes: 125)
+
+                                                                               
+* 'G20100511_Bin_62' is stored with 1,951 genes (partial genes: 266)
+
+                                                                               
+* 'G20100518_Bin_111' is stored with 1,902 genes (partial genes: 123)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_2-b/Polaribacter_2_b-GENOMES.db (v7, signature: hash82341a5c)
+
+                                                                               
+Number of genomes ............................: 4 (internal: 0, external: 4)
+
+                                                                               
+Number of gene calls .........................: 7,753
+
+                                                                               
+Number of partial gene calls .................: 721
+
+                                                                               
+Number of non-coding gene calls ..............: 0

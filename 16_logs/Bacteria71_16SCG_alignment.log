@@ -1,0 +1,54 @@
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+                                                                               
+WARNING
+===============================================
+You (or the programmer) requested genome descriptions for your internal and/or
+external genomes to be loaded _without_ a 'full init'. There is nothing for you
+to be concerned. This is just a friendly reminder to make sure you know that if
+something goes terribly wrong later (like your computer sets itself on fire),
+this may be the reason.
+
+                                                                               Sources ......................................: Bacteria_71
+                                                                               Hits .........................................: 3016 HMM hits for 1 source(s)
+                                                                               Genes of interest ............................: ADK, RBFA, RRF, RecO_C, Ribosomal_L17, Ribosomal_L18p, Ribosomal_L27A, Ribosomal_L28, Ribosomal_L32p, Ribosomal_L9_C, Ribosomal_S15, Ribosomal_S16, Ribosomal_S2, Ribosomal_S9, SecG, SmpB
+                                                                               Filtered hits ................................: 727 hits remain after filtering for 16 gene(s)
+                                                                               
+WARNING
+===============================================
+You requested only the best hits to be reported, which means, if, say, there are
+more than one RecA hits in a bin for a given HMM source, only the one with the
+lowest e-value will be kept, and others will be removed from your final results.
+
+                                                                               
+WARNING
+===============================================
+You requested to get only the best hits, but you did not provide a profile
+database. At this point anvi'o just hopes you know what you are doing. Since
+this is like the zone of 'potentially a terrible idea but it may be quite
+relevant when done right'.
+
+                                                                               Filtered hits ................................: 727 hits remain after removing weak hits for multiple genes
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+                                                                               Partition file ...............................: 05_phylogenomics/concatenated/Bacteria71_16SCG_partitions.nex
+                                                                               
+* Your partition file is ready. Please do not forget to replace placeholders for
+  model names ('[MODEL]') in this file with appropriate model names prior to
+  your phylogenomic analysis.
+
+                                                                               Mode .........................................: AA sequences
+                                                                               Genes are concatenated .......................: True
+                                                                               Output .......................................: 05_phylogenomics/concatenated/Bacteria71_16SCG.faa
+                                                                               
+✓ get_sequences_for_hmm_hits.py took 0:00:06.508658

@@ -1,0 +1,6 @@
+pan_category	gene_clusters	multicopy_clusters	gene_copies	extra_copies	multicopy_cluster_pct	extra_copy_pct	share_of_all_extra_copies_pct
+Cloud_exclusive	2158	228	7848	409	10.565338	5.211519	8.565445
+Core_strict	270	194	13824	864	71.851852	6.250000	18.094241
+Genome_specific	4110	97	4257	147	2.360097	3.453136	3.078534
+Shell	2176	851	51658	2230	39.108456	4.316853	46.701571
+Soft_core_exclusive	598	409	28952	1125	68.394649	3.885742	23.560209

@@ -1,0 +1,285 @@
+[DEJA VALIDE] 20110509_Bin_30_1-contigs.fa.gz
+[DEJA VALIDE] 20110530_Bin_44_1-contigs.fa.gz
+[DEJA VALIDE] 20110523_Bin_54_1-contigs.fa.gz
+[TELECHARGEMENT] 20110519_Bin_30_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0100 497.9k 100 497.9k   0      0 102.9k      0   00:04   00:04         103.5k100 497.9k 100 497.9k   0      0 102.9k      0   00:04   00:04         103.5k100 497.9k 100 497.9k   0      0 102.9k      0   00:04   00:04         103.5k
+[OK] 20110519_Bin_30_1-contigs.fa.gz
+[TELECHARGEMENT] 20120503_Bin_35_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0 39 582.7k  39 232.8k   0      0  58966      0   00:10   00:04   00:06  59361100 582.7k 100 582.7k   0      0 135.5k      0   00:04   00:04          59361100 582.7k 100 582.7k   0      0 135.5k      0   00:04   00:04          59361100 582.7k 100 582.7k   0      0 135.5k      0   00:04   00:04          59361
+[OK] 20120503_Bin_35_1-contigs.fa.gz
+[TELECHARGEMENT] 20110512_Bin_84_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100 673.8k 100 673.8k   0      0 376.0k      0   00:01   00:01         389.0k100 673.8k 100 673.8k   0      0 376.0k      0   00:01   00:01         389.0k100 673.8k 100 673.8k   0      0 376.0k      0   00:01   00:01         389.0k
+[OK] 20110512_Bin_84_1-contigs.fa.gz
+[TELECHARGEMENT] 20120426_Bin_74_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 793.1k 100 793.1k   0      0  1.41M      0                              0100 793.1k 100 793.1k   0      0  1.41M      0                              0100 793.1k 100 793.1k   0      0  1.41M      0                              0
+[OK] 20120426_Bin_74_1-contigs.fa.gz
+[TELECHARGEMENT] 20100518_Bin_42_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  1 769.9k   1   8248   0      0   7832      0   01:40   00:01   01:39   8037 12 769.9k  12  97864   0      0  46134      0   00:17   00:02   00:15  46727
+curl: (18) end of response with 690592 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0100 769.9k 100 769.9k   0      0  1.36M      0                              0100 769.9k 100 769.9k   0      0  1.36M      0                              0100 769.9k 100 769.9k   0      0  1.36M      0                              0
+[OK] 20100518_Bin_42_1-contigs.fa.gz
+[TELECHARGEMENT] 20110512_Bin_60-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (18) end of response with 57631 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0100 836.4k 100 836.4k   0      0 111.8k      0   00:07   00:07         153.5k100 836.4k 100 836.4k   0      0 111.8k      0   00:07   00:07         153.5k100 836.4k 100 836.4k   0      0 111.8k      0   00:07   00:07         153.5k
+[OK] 20110512_Bin_60-contigs.fa.gz
+[TELECHARGEMENT] 20110523_Bin_132-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0  0      0   0      0   0      0      0      0           00:14              0  0      0   0      0   0      0      0      0           00:15              0100 637.4k 100 637.4k   0      0  42272      0   00:15   00:15         120.0k100 637.4k 100 637.4k   0      0  42272      0   00:15   00:15         120.0k100 637.4k 100 637.4k   0      0  42272      0   00:15   00:15         120.0k
+[OK] 20110523_Bin_132-contigs.fa.gz
+[TELECHARGEMENT] 20120503_Bin_22_2-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0100 634.1k 100 634.1k   0      0 170.0k      0   00:03   00:03         171.2k100 634.1k 100 634.1k   0      0 170.0k      0   00:03   00:03         171.2k100 634.1k 100 634.1k   0      0 170.0k      0   00:03   00:03         171.2k
+[OK] 20120503_Bin_22_2-contigs.fa.gz
+[TELECHARGEMENT] 20110519_Bin_97-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 644.3k 100 644.3k   0      0 252.9k      0   00:02   00:02         255.3k100 644.3k 100 644.3k   0      0 252.9k      0   00:02   00:02         255.3k100 644.3k 100 644.3k   0      0 252.8k      0   00:02   00:02         255.3k
+[OK] 20110519_Bin_97-contigs.fa.gz
+[TELECHARGEMENT] 20110516_Bin_82-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0100 642.5k 100 642.5k   0      0 122.0k      0   00:05   00:05         122.5k100 642.5k 100 642.5k   0      0 122.0k      0   00:05   00:05         122.5k100 642.5k 100 642.5k   0      0 122.0k      0   00:05   00:05         122.5k
+[OK] 20110516_Bin_82-contigs.fa.gz
+[TELECHARGEMENT] 20120510_Bin_20_2-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 3 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0100 557.1k 100 557.1k   0      0  66971      0   00:08   00:08         101.4k100 557.1k 100 557.1k   0      0  66970      0   00:08   00:08         101.4k100 557.1k 100 557.1k   0      0  66970      0   00:08   00:08         101.4k
+[OK] 20120510_Bin_20_2-contigs.fa.gz
+[TELECHARGEMENT] 20100330_Bin_63-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0100 650.0k 100 650.0k   0      0 111.9k      0   00:05   00:05         112.4k100 650.0k 100 650.0k   0      0 111.9k      0   00:05   00:05         112.4k100 650.0k 100 650.0k   0      0 111.9k      0   00:05   00:05         112.4k
+[OK] 20100330_Bin_63-contigs.fa.gz
+[TELECHARGEMENT] 20100408_Bin_85_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0100 650.7k 100 650.7k   0      0  1.49M      0                              0100 650.7k 100 650.7k   0      0  1.49M      0                              0100 650.7k 100 650.7k   0      0  1.49M      0                              0
+[OK] 20100408_Bin_85_1-contigs.fa.gz
+[TELECHARGEMENT] 20110428_Bin_126_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0100 654.2k 100 654.2k   0      0 169.8k      0   00:03   00:03         171.8k100 654.2k 100 654.2k   0      0 169.8k      0   00:03   00:03         171.8k100 654.2k 100 654.2k   0      0 169.8k      0   00:03   00:03         171.8k
+[OK] 20110428_Bin_126_1-contigs.fa.gz
+[TELECHARGEMENT] 20110512_Bin_48-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0 19 533.2k  19 101.3k   0      0  20429      0   00:26   00:05   00:21  20669100 533.2k 100 533.2k   0      0 102.2k      0   00:05   00:05          20669100 533.2k 100 533.2k   0      0 102.2k      0   00:05   00:05          20669100 533.2k 100 533.2k   0      0 102.2k      0   00:05   00:05          20669
+[OK] 20110512_Bin_48-contigs.fa.gz
+[TELECHARGEMENT] 20110509_Bin_92-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 632.8k 100 632.8k   0      0 214.0k      0   00:02   00:02         217.5k100 632.8k 100 632.8k   0      0 214.0k      0   00:02   00:02         217.5k100 632.8k 100 632.8k   0      0 214.0k      0   00:02   00:02         217.5k
+[OK] 20110509_Bin_92-contigs.fa.gz
+[TELECHARGEMENT] 20120524_Bin_96_2-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:05              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0 18 598.1k  18 111.2k   0      0  11038      0   00:55   00:10   00:45  21558
+curl: (18) end of response with 498532 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0 49 598.1k  49 297.9k   0      0  75406      0   00:08   00:04   00:04  76033100 598.1k 100 598.1k   0      0 146.8k      0   00:04   00:04          76033100 598.1k 100 598.1k   0      0 146.8k      0   00:04   00:04          76033100 598.1k 100 598.1k   0      0 146.8k      0   00:04   00:04          76033
+[OK] 20120524_Bin_96_2-contigs.fa.gz
+[TELECHARGEMENT] 20120607_Bin_88_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:04              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:07              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0 18 567.3k  18 104.2k   0      0  19205      0   00:30   00:05   00:25  19286 18 567.3k  18 104.2k   0      0  16272      0   00:35   00:06   00:29  19287 18 567.3k  18 104.2k   0      0  14117      0   00:41   00:07   00:34  19289 18 567.3k  18 104.2k   0      0  12465      0   00:46   00:08   00:38  19288 34 567.3k  34 193.2k   0      0  20698      0   00:28   00:09   00:19  35777100 567.3k 100 567.3k   0      0  59948      0   00:09   00:09          35777100 567.3k 100 567.3k   0      0  59947      0   00:09   00:09          35777100 567.3k 100 567.3k   0      0  59947      0   00:09   00:09          35777
+[OK] 20120607_Bin_88_1-contigs.fa.gz
+[TELECHARGEMENT] 20100420_Bin_25-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 603.7k 100 603.7k   0      0 259.6k      0   00:02   00:02         262.2k100 603.7k 100 603.7k   0      0 259.6k      0   00:02   00:02         262.2k100 603.7k 100 603.7k   0      0 259.6k      0   00:02   00:02         262.2k
+[OK] 20100420_Bin_25-contigs.fa.gz
+[TELECHARGEMENT] 20100413_Bin_64-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:06              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (18) end of response with 581331 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0100 671.9k 100 671.9k   0      0 99.41k      0   00:06   00:06         117.2k100 671.9k 100 671.9k   0      0 99.41k      0   00:06   00:06         117.2k100 671.9k 100 671.9k   0      0 99.41k      0   00:06   00:06         117.2k
+[OK] 20100413_Bin_64-contigs.fa.gz
+[TELECHARGEMENT] 20110506_Bin_86_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0100 610.5k 100 610.5k   0      0 104.9k      0   00:05   00:05         105.4k100 610.5k 100 610.5k   0      0 104.9k      0   00:05   00:05         105.4k100 610.5k 100 610.5k   0      0 104.9k      0   00:05   00:05         105.4k
+[OK] 20110506_Bin_86_1-contigs.fa.gz
+[TELECHARGEMENT] 20100423_Bin_30-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  2 553.4k   2  14040   0      0   1059      0   08:55   00:13   08:42   2694  2 553.4k   2  14040   0      0    985      0   09:35   00:14   09:21   2694  2 553.4k   2  14040   0      0    920      0   10:16   00:15   10:01   2694  2 553.4k   2  14040   0      0    863      0   10:56   00:16   10:40   2694  2 553.4k   2  14040   0      0    813      0   11:37   00:17   11:20   2694  2 553.4k   2  14040   0      0    769      0   12:16   00:18   11:58      0
+curl: (18) end of response with 309072 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0 34 553.4k  34 193.2k   0      0  35608      0   00:15   00:05   00:10  35773 57 553.4k  57 320.5k   0      0  45554      0   00:12   00:07   00:05  53132 57 553.4k  57 320.5k   0      0  39994      0   00:14   00:08   00:06  53131 57 553.4k  57 320.5k   0      0  35643      0   00:15   00:09   00:06  53131 57 553.4k  57 320.5k   0      0  32147      0   00:17   00:10   00:07  53132 57 553.4k  57 320.5k   0      0  29278      0   00:19   00:11   00:08  23053 57 553.4k  57 320.5k   0      0  26876      0   00:21   00:12   00:09      0 57 553.4k  57 320.5k   0      0  24839      0   00:22   00:13   00:09      0100 553.4k 100 553.4k   0      0  42427      0   00:13   00:13          46304100 553.4k 100 553.4k   0      0  42427      0   00:13   00:13          46304100 553.4k 100 553.4k   0      0  42426      0   00:13   00:13          46304
+[OK] 20100423_Bin_30-contigs.fa.gz
+[TELECHARGEMENT] 20100518_Bin_111-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (18) end of response with 520818 bytes missing
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0 48 609.9k  48 296.5k   0      0  99844      0   00:06   00:03   00:03 98.37k100 609.9k 100 609.9k   0      0 197.6k      0   00:03   00:03         98.37k100 609.9k 100 609.9k   0      0 197.6k      0   00:03   00:03         98.37k100 609.9k 100 609.9k   0      0 197.6k      0   00:03   00:03         98.37k
+[OK] 20100518_Bin_111-contigs.fa.gz
+[TELECHARGEMENT] 20100511_Bin_62-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 608.7k 100 608.7k   0      0 258.1k      0   00:02   00:02         267.6k100 608.7k 100 608.7k   0      0 258.1k      0   00:02   00:02         267.6k100 608.7k 100 608.7k   0      0 258.1k      0   00:02   00:02         267.6k
+[OK] 20100511_Bin_62-contigs.fa.gz
+[TELECHARGEMENT] 20100430_Bin_64-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100 616.7k 100 616.7k   0      0 440.0k      0   00:01   00:01         448.2k100 616.7k 100 616.7k   0      0 439.9k      0   00:01   00:01         448.2k100 616.7k 100 616.7k   0      0 439.9k      0   00:01   00:01         448.2k
+[OK] 20100430_Bin_64-contigs.fa.gz
+[TELECHARGEMENT] 20100504_Bin_100-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0100 623.3k 100 623.3k   0      0 173.1k      0   00:03   00:03         176.4k100 623.3k 100 623.3k   0      0 173.1k      0   00:03   00:03         176.4k100 623.3k 100 623.3k   0      0 173.1k      0   00:03   00:03         176.4k
+[OK] 20100504_Bin_100-contigs.fa.gz
+[TELECHARGEMENT] 20100408_Bin_74-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 846.9k 100 846.9k   0      0 304.2k      0   00:02   00:02         312.5k100 846.9k 100 846.9k   0      0 304.1k      0   00:02   00:02         312.5k100 846.9k 100 846.9k   0      0 304.1k      0   00:02   00:02         312.5k
+[OK] 20100408_Bin_74-contigs.fa.gz
+[TELECHARGEMENT] 20100413_Bin_59-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0
+curl: (22) The requested URL returned error: 403
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 4 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0100 863.6k 100 863.6k   0      0 197.6k      0   00:04   00:04         198.7k100 863.6k 100 863.6k   0      0 197.6k      0   00:04   00:04         198.7k100 863.6k 100 863.6k   0      0 197.6k      0   00:04   00:04         198.7k
+[OK] 20100413_Bin_59-contigs.fa.gz
+[TELECHARGEMENT] 20100423_Bin_63-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0100 868.0k 100 868.0k   0      0 226.4k      0   00:03   00:03         229.6k100 868.0k 100 868.0k   0      0 226.3k      0   00:03   00:03         229.6k100 868.0k 100 868.0k   0      0 226.3k      0   00:03   00:03         229.6k
+[OK] 20100423_Bin_63-contigs.fa.gz
+[TELECHARGEMENT] 20100504_Bin_96-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:04              0
+curl: (52) Empty reply from server
+Warning: Problem (retrying all errors). Retrying in 5 seconds. 5 retries left.
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0  0      0   0      0   0      0      0      0           00:14              0  0      0   0      0   0      0      0      0           00:15              0  0      0   0      0   0      0      0      0           00:16              0  0      0   0      0   0      0      0      0           00:17              0  0      0   0      0   0      0      0      0           00:18              0  0      0   0      0   0      0      0      0           00:19              0  0      0   0      0   0      0      0      0           00:20              0  0      0   0      0   0      0      0      0           00:21              0  0      0   0      0   0      0      0      0           00:22              0  0      0   0      0   0      0      0      0           00:23              0  0      0   0      0   0      0      0      0           00:24              0  0      0   0      0   0      0      0      0           00:25              0  0      0   0      0   0      0      0      0           00:26              0  0      0   0      0   0      0      0      0           00:27              0100 848.0k 100 848.0k   0      0  31443      0   00:27   00:27         152.5k100 848.0k 100 848.0k   0      0  31443      0   00:27   00:27         152.5k100 848.0k 100 848.0k   0      0  31442      0   00:27   00:27         152.5k
+[OK] 20100504_Bin_96-contigs.fa.gz
+[TELECHARGEMENT] 20100430_Bin_66_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 834.6k 100 834.6k   0      0 286.9k      0   00:02   00:02         293.0k100 834.6k 100 834.6k   0      0 286.9k      0   00:02   00:02         293.0k100 834.6k 100 834.6k   0      0 286.9k      0   00:02   00:02         293.0k
+[OK] 20100430_Bin_66_1-contigs.fa.gz
+[TELECHARGEMENT] 20100420_Bin_62_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  7 855.4k   7  69064   0      0  16987      0   00:51   00:04   00:47  17171100 855.4k 100 855.4k   0      0 203.6k      0   00:04   00:04          17171100 855.4k 100 855.4k   0      0 203.6k      0   00:04   00:04          17171100 855.4k 100 855.4k   0      0 203.6k      0   00:04   00:04          17171
+[OK] 20100420_Bin_62_1-contigs.fa.gz
+[TELECHARGEMENT] 20100430_Bin_65_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0100 657.3k 100 657.3k   0      0 285.3k      0   00:02   00:02         292.7k100 657.3k 100 657.3k   0      0 285.3k      0   00:02   00:02         292.7k100 657.3k 100 657.3k   0      0 285.3k      0   00:02   00:02         292.7k
+[OK] 20100430_Bin_65_1-contigs.fa.gz
+[TELECHARGEMENT] 20100504_Bin_70_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 644.5k 100 644.5k   0      0  1.06M      0                              0100 644.5k 100 644.5k   0      0  1.06M      0                              0100 644.5k 100 644.5k   0      0  1.06M      0                              0
+[OK] 20100504_Bin_70_1-contigs.fa.gz
+[TELECHARGEMENT] 20100511_Bin_60-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 682.0k 100 682.0k   0      0 997.6k      0                              0100 682.0k 100 682.0k   0      0 997.3k      0                              0100 682.0k 100 682.0k   0      0 997.1k      0                              0
+[OK] 20100511_Bin_60-contigs.fa.gz
+[TELECHARGEMENT] 20100518_Bin_59-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100 678.4k 100 678.4k   0      0 374.8k      0   00:01   00:01         390.2k100 678.4k 100 678.4k   0      0 374.8k      0   00:01   00:01         390.2k100 678.4k 100 678.4k   0      0 374.8k      0   00:01   00:01         390.2k
+[OK] 20100518_Bin_59-contigs.fa.gz
+[TELECHARGEMENT] 20110516_Bin_15_1-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 688.2k 100 688.2k   0      0  1.09M      0                              0100 688.2k 100 688.2k   0      0  1.09M      0                              0100 688.2k 100 688.2k   0      0  1.09M      0                              0
+[OK] 20110516_Bin_15_1-contigs.fa.gz
+[TELECHARGEMENT] 20110519_Bin_54-contigs.fa.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100 693.0k 100 693.0k   0      0 340.2k      0   00:02   00:02         348.6k100 693.0k 100 693.0k   0      0 340.2k      0   00:02   00:02         348.6k100 693.0k 100 693.0k   0      0 340.2k      0   00:02   00:02         348.6k
+[OK] 20110519_Bin_54-contigs.fa.gz
+Nombre de fichiers valides :
+41

@@ -1,0 +1,199 @@
+=== GENOME NAME CORRESPONDENCE ===
+20100330_Bin_63 -> G20100330_Bin_63
+20100408_Bin_74 -> G20100408_Bin_74
+20100408_Bin_85_1 -> G20100408_Bin_85_1
+20100413_Bin_59 -> G20100413_Bin_59
+20100413_Bin_64 -> G20100413_Bin_64
+20100420_Bin_25 -> G20100420_Bin_25
+20100420_Bin_62_1 -> G20100420_Bin_62_1
+20100423_Bin_30 -> G20100423_Bin_30
+20100423_Bin_63 -> G20100423_Bin_63
+20100430_Bin_64 -> G20100430_Bin_64
+20100430_Bin_65_1 -> G20100430_Bin_65_1
+20100430_Bin_66_1 -> G20100430_Bin_66_1
+20100504_Bin_100 -> G20100504_Bin_100
+20100504_Bin_70_1 -> G20100504_Bin_70_1
+20100504_Bin_96 -> G20100504_Bin_96
+20100511_Bin_60 -> G20100511_Bin_60
+20100511_Bin_62 -> G20100511_Bin_62
+20100518_Bin_111 -> G20100518_Bin_111
+20100518_Bin_42_1 -> G20100518_Bin_42_1
+20100518_Bin_59 -> G20100518_Bin_59
+20110428_Bin_126_1 -> G20110428_Bin_126_1
+20110506_Bin_86_1 -> G20110506_Bin_86_1
+20110509_Bin_30_1 -> G20110509_Bin_30_1
+20110509_Bin_92 -> G20110509_Bin_92
+20110512_Bin_48 -> G20110512_Bin_48
+20110512_Bin_60 -> G20110512_Bin_60
+20110512_Bin_84_1 -> G20110512_Bin_84_1
+20110516_Bin_15_1 -> G20110516_Bin_15_1
+20110516_Bin_82 -> G20110516_Bin_82
+20110519_Bin_30_1 -> G20110519_Bin_30_1
+20110519_Bin_54 -> G20110519_Bin_54
+20110519_Bin_97 -> G20110519_Bin_97
+20110523_Bin_132 -> G20110523_Bin_132
+20110523_Bin_54_1 -> G20110523_Bin_54_1
+20110530_Bin_44_1 -> G20110530_Bin_44_1
+20120426_Bin_74_1 -> G20120426_Bin_74_1
+20120503_Bin_22_2 -> G20120503_Bin_22_2
+20120503_Bin_35_1 -> G20120503_Bin_35_1
+20120510_Bin_20_2 -> G20120510_Bin_20_2
+20120524_Bin_96_2 -> G20120524_Bin_96_2
+20120607_Bin_88_1 -> G20120607_Bin_88_1
+Hel1_33_49 -> GHel1_33_49
+Hel1_33_78 -> GHel1_33_78
+Hel1_33_96 -> GHel1_33_96
+Hel1_85 -> GHel1_85
+Hel1_88 -> GHel1_88
+KT15 -> GKT15
+KT25b -> GKT25b
+PASS: 48 GENOME IDENTIFIERS VERIFIED
+PASS: SCRIPT CORRECTION
+PASS: PYTHON SYNTAX
+============================================================
+WP6.03 - INPUT VALIDATION
+============================================================
+PASS: INPUT VALIDATION
+============================================================
+PROFILE-SPECIFIC GATHERING THRESHOLDS
+============================================================
+EXPORT: PUL_domain_GA_audit.tsv | 1845 rows
+EXPORT: PUL_domain_threshold_sensitivity.tsv | 18 rows
+ coverage  require_GA                role  proteins
+     0.35       False      SusC_candidate       334
+     0.35       False           SusD_like       283
+     0.35       False Sulfatase_candidate       514
+     0.35        True      SusC_candidate       300
+     0.35        True           SusD_like       283
+     0.35        True Sulfatase_candidate       514
+     0.50       False      SusC_candidate       318
+     0.50       False           SusD_like       269
+     0.50       False Sulfatase_candidate       505
+     0.50        True      SusC_candidate       298
+     0.50        True           SusD_like       269
+     0.50        True Sulfatase_candidate       505
+     0.70       False      SusC_candidate       295
+     0.70       False           SusD_like       204
+     0.70       False Sulfatase_candidate       496
+     0.70        True      SusC_candidate       290
+     0.70        True           SusD_like       204
+     0.70        True Sulfatase_candidate       496
+============================================================
+GENOMIC COORDINATE EXTRACTION
+============================================================
+EXPORT: PUL_nonprotein_gene_records.tsv | 25 rows
+EXPORT: PUL_genomic_coordinates.tsv | 106566 rows
+Gene records: 106566
+Protein-coding records: 106541
+Other records: 25
+PASS: COORDINATE EXTRACTION
+EXPORT: PUL_functional_gene_coordinates.tsv | 106566 rows
+============================================================
+SUSC/SUSD PAIR IDENTIFICATION
+============================================================
+EXPORT: PUL_all_SusCD_pairs.tsv | 268 rows
+EXPORT: PUL_primary_adjacent_SusCD_pairs.tsv | 256 rows
+EXPORT: PUL_ambiguous_pair_assignments.tsv | 26 rows
+Pairs with <=2 intervening genes: 268
+Adjacent pairs: 256
+Ambiguous adjacent pairs: 26
+PASS: WP6.03
+============================================================
+WP6.04 - GENOMIC NEIGHBORHOODS
+============================================================
+EXPORT: PUL_primary_neighborhood_summary.tsv | 256 rows
+EXPORT: PUL_primary_neighborhood_genes.tsv | 4274 rows
+Primary neighborhoods: 256
+PASS: WP6.04
+============================================================
+WP6.05 - CANDIDATE LOCUS RECONSTRUCTION
+============================================================
+EXPORT: PUL_primary_candidate_loci.tsv | 144 rows
+EXPORT: PUL_primary_candidate_genes.tsv | 1452 rows
+EXPORT: PUL_high_confidence_candidates.tsv | 137 rows
+============================================================
+RECONSTRUCTION SENSITIVITY
+============================================================
+EXPORT: PUL_reconstruction_sensitivity.tsv | 8 rows
+EXPORT: PUL_sensitivity_genome_profiles.tsv | 384 rows
+       scenario  coverage  require_GA  max_intervening_genes  flank  pairs  candidate_loci  genomes_with_loci
+        Primary      0.50       False                      0     10    256             144                 42
+     Coverage35      0.35       False                      0     10    274             153                 42
+     Coverage70      0.70       False                      0     10    196             108                 40
+    GA_required      0.50        True                      0     10    252             142                 42
+One_intervening      0.50       False                      1     10    261             144                 42
+Two_intervening      0.50       False                      2     10    268             144                 42
+        Window5      0.50       False                      0      5    256             139                 40
+       Window15      0.50       False                      0     15    256             146                 42
+EXPORT: PUL_genome_profiles.tsv | 48 rows
+EXPORT: PUL_clade_summary.tsv | 24 rows
+============================================================
+FIGURES
+============================================================
+FIGURE: WP6_F01_PUL_counts
+FIGURE: WP6_F02_PUL_density
+FIGURE: WP6_F03_sulfatase_density
+FIGURE: WP6_F04_high_confidence_density
+FIGURE: WP6_F05_reconstruction_sensitivity
+EXPORT: PUL_input_manifest.tsv | 61 rows
+EXPORT: PUL_WP6_03_05_audit.tsv | 21 rows
+
+=== PRIMARY MAG CLADE SUMMARY ===
+clade  genomes  total_PULs  mean_PULs  median_PULs  mean_PUL_per_Mbp  high_confidence_PULs  edge_truncated_PULs  mean_sulfatase_per_Mbp dataset
+  1-a        9          43   4.777778          5.0          2.010961                    42                   32                6.095467  MAG_41
+  1-b        5          11   2.200000          3.0          1.022696                    11                   10                4.362924  MAG_41
+  2-a       11           9   0.818182          1.0          0.388091                     4                    4                1.121452  MAG_41
+  2-b        4           7   1.750000          2.0          0.854025                     7                    2                2.809540  MAG_41
+  3-a        6          21   3.500000          3.5          1.211839                    20                    9                2.761471  MAG_41
+  3-b        6          15   2.500000          2.5          1.112778                    15                   13                6.346862  MAG_41
+
+=== FINAL AUDIT ===
+                          metric          value
+                         Genomes             48
+                    Gene_records         106566
+                 Mapped_proteins         106541
+              Nonprotein_records             25
+                    Primary_SusC            318
+                    Primary_SusD            269
+              Primary_sulfatases            505
+                  Adjacent_pairs            256
+        Ambiguous_adjacent_pairs             26
+Pairs_with_up_to_two_intervening            268
+                  Candidate_loci            144
+      High_confidence_candidates            137
+       Edge_truncated_candidates             70
+     Genomes_with_candidate_loci             42
+           Sensitivity_scenarios              8
+                         Figures              5
+                    Figure_files             15
+                 Input_integrity           PASS
+               Visual_inspection        PENDING
+           Biological_boundaries  NOT_VALIDATED
+            Substrate_prediction PENDING_WP6.06
+TSV exports: 19
+Execution seconds: 74.35
+PASS: WP6.05
+PASS: WP6.03-05 COMPLETE
+	Command being timed: "python -u 15_scripts/run_WP6_03_05_complete.py"
+	User time (seconds): 73.52
+	System time (seconds): 9.97
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 539388
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 152
+	Minor (reclaiming a frame) page faults: 262149
+	Voluntary context switches: 618
+	Involuntary context switches: 18262
+	Swaps: 0
+	File system inputs: 663632
+	File system outputs: 95384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

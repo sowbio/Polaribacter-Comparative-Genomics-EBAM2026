@@ -1,0 +1,8 @@
+matrix	genomes	pairs	spearman_rho_descriptive	independent_pairs
+Pangenome_presence	41	820	0.4419382790459702	False
+CAZyme_presence	41	820	0.3760721129242545	False
+CAZyme_density	41	820	0.5310107852013692	False
+CAZyme_concordant_density	41	820	0.5361209806081055	False
+Degradative_density	41	820	0.5576396827715391	False
+PUL_substrate_density	41	820	0.31363461844376084	False
+PUL_expanded_density	41	820	0.4729353417066125	False

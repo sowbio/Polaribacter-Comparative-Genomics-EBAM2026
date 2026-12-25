@@ -1,0 +1,29 @@
+========== PANGENOME MATRIX AUDIT ==========
+Genomes: 48
+Gene clusters: 9312
+Expected matrix cells: 446976
+Gene memberships: 106539
+
+Table: gene_cluster_frequencies
+Rows: 446976
+Unique cells: 446976
+Duplicate cells: 0
+Missing cells: 0
+Unexpected cells: 0
+
+Table: gene_cluster_presence_absence
+Rows: 446976
+Unique cells: 446976
+Duplicate cells: 0
+Missing cells: 0
+Unexpected cells: 0
+
+========== MATRIX CONSISTENCY ==========
+Frequency mismatches: 0
+Presence mismatches: 0
+Cross-matrix mismatches: 0
+Total gene copies: 106539
+Occupied cells: 101764
+Absent cells: 345212
+
+PASS : PANGENOME MATRIX AUDIT

@@ -1,0 +1,21 @@
+{
+  "signature": {
+    "storage_sha256": "a93e77517701d8e8cdc1103e79c077374916d46db5e7dcdc05d418778dc3ca78",
+    "parameters": [
+      "--minbit",
+      "0.5",
+      "--mcl-inflation",
+      "2",
+      "--min-percent-identity",
+      "0",
+      "--min-occurrence",
+      "1",
+      "--align-with",
+      "muscle",
+      "-T",
+      "4"
+    ],
+    "project": "Polaribacter_2_b"
+  },
+  "sha256": "536964474b5b9f6f7bcd5da82d5048f7b08a8b932fc4e422e62cd59ed29bf2de"
+}

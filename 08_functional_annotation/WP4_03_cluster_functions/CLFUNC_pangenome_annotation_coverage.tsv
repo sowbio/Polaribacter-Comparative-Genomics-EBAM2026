@@ -1,0 +1,6 @@
+pan_category	clusters	COG_annotated	KO_annotated	annotated	neither	annotation_pct
+Cloud_exclusive	2158	1176	599	1239	919	57.41427247451344
+Core_strict	270	236	204	240	30	88.88888888888889
+Genome_specific	4110	1767	797	1859	2251	45.23114355231144
+Shell	2176	1508	969	1559	617	71.64522058823529
+Soft_core_exclusive	598	530	446	537	61	89.79933110367892

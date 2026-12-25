@@ -1,0 +1,64 @@
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Module, COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION, KOfam, KEGG_BRITE,
+KEGG_Class'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 11 found.
+
+                                                                               
+* 'G20100330_Bin_63' is stored with 2,026 genes (partial genes: 11)
+
+                                                                               
+* 'G20100408_Bin_85_1' is stored with 2,023 genes (partial genes: 16)
+
+                                                                               
+* 'G20100413_Bin_64' is stored with 2,211 genes (partial genes: 163)
+
+                                                                               
+* 'G20100420_Bin_25' is stored with 2,002 genes (partial genes: 381)
+
+                                                                               
+* 'G20100423_Bin_30' is stored with 1,889 genes (partial genes: 417)
+
+                                                                               
+* 'G20110428_Bin_126_1' is stored with 2,055 genes (partial genes: 44)
+
+                                                                               
+* 'G20110506_Bin_86_1' is stored with 1,943 genes (partial genes: 86)
+
+                                                                               
+* 'G20110509_Bin_92' is stored with 1,972 genes (partial genes: 84)
+
+                                                                               
+* 'G20110512_Bin_48' is stored with 1,839 genes (partial genes: 423)
+
+                                                                               
+* 'G20120524_Bin_96_2' is stored with 1,931 genes (partial genes: 150)
+
+                                                                               
+* 'G20120607_Bin_88_1' is stored with 1,862 genes (partial genes: 247)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_2-a/Polaribacter_2_a-GENOMES.db (v7, signature: hash05d2d516)
+
+                                                                               
+Number of genomes ............................: 11 (internal: 0, external: 11)
+
+                                                                               
+Number of gene calls .........................: 21,753
+
+                                                                               
+Number of partial gene calls .................: 2,022
+
+                                                                               
+Number of non-coding gene calls ..............: 0

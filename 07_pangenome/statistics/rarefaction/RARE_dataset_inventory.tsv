@@ -1,0 +1,14 @@
+dataset	clustering	genomes	pangenome_clusters	core_strict
+Global_48	Global	48	9312	270
+Filtered_43	Global	43	9127	415
+Strict_27	Global	27	8375	916
+MAG_only_41	Global	41	5872	285
+MAG_filtered_36	Global	36	5668	431
+MAG_strict_20	Global	20	4879	950
+Assigned_clades_44	Global	44	6151	285
+Clade_1-a	Independent	9	3134	762
+Clade_1-b	Independent	5	2213	1411
+Clade_2-a	Independent	11	2390	1258
+Clade_2-b	Independent	4	2020	1688
+Clade_3-a	Independent	9	2945	2301
+Clade_3-b	Independent	6	2612	1382

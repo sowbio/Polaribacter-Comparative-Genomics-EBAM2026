@@ -1,0 +1,11 @@
+data_group	data_key	rows
+default	AAI_avg	9312
+default	AAI_max	9312
+default	AAI_min	9312
+default	SCG	9312
+default	combined_homogeneity_index	9312
+default	functional_homogeneity_index	9312
+default	geometric_homogeneity_index	9312
+default	max_num_paralogs	9312
+default	num_genes_in_gene_cluster	9312
+default	num_genomes_gene_cluster_has_hits	9312

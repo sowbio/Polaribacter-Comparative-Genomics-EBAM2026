@@ -1,0 +1,21 @@
+{
+  "signature": {
+    "genomes": [
+      "G20100430_Bin_65_1",
+      "G20100504_Bin_70_1",
+      "G20100511_Bin_60",
+      "G20100518_Bin_59",
+      "G20110516_Bin_15_1",
+      "G20110519_Bin_54"
+    ],
+    "contigs_sha256": {
+      "G20100430_Bin_65_1": "98f81e234bead8597f8e1e8626bc444c20e829644306a0e140a96aab4806414c",
+      "G20100504_Bin_70_1": "4d6240c94d12892c9755c03b412dbe4690f3d9c77c8aff7d33a1cc495ddc124c",
+      "G20100511_Bin_60": "11e3f4b783874e7656efc6647144a86e7efeae54a387ed5ceeaeace475a11f26",
+      "G20100518_Bin_59": "31da92ef20c561fd849f4cf368a78141852fc4ca6a98c267290ef42cb551181f",
+      "G20110516_Bin_15_1": "aaadaf2c154ada3a743dbc8ddf8356d11eef5930823dd120ea71cefbd93ac69e",
+      "G20110519_Bin_54": "e0f2980c92c89d65b4747f7ee928f3c5193faf119bc76c7937a65ffc4a7a7e07"
+    }
+  },
+  "sha256": "c16ddb85e5508c1d49f7ac86b3e3dc7f42c59494b89181f903d8575b9816d3cf"
+}

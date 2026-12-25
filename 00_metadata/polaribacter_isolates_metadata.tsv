@@ -1,0 +1,8 @@
+genome_id	accession	clade	genome_type	filename	source_url
+Hel1_33_49	GCA_000766805.1	3-a	isolate	Hel1_33_49.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/766/805/GCA_000766805.1_ASM76680v1/GCA_000766805.1_ASM76680v1_genomic.fna.gz
+Hel1_33_78	GCA_900106075.1	3-a	isolate	Hel1_33_78.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/106/075/GCA_900106075.1_IMG-taxon_2634166548_annotated_assembly/GCA_900106075.1_IMG-taxon_2634166548_annotated_assembly_genomic.fna.gz
+Hel1_33_96	GCA_002846595.1	3-a	isolate	Hel1_33_96.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/846/595/GCA_002846595.1_ASM284659v1/GCA_002846595.1_ASM284659v1_genomic.fna.gz
+Hel1_85	GCA_000766795.1	unassigned	isolate	Hel1_85.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/766/795/GCA_000766795.1_ASM76679v1/GCA_000766795.1_ASM76679v1_genomic.fna.gz
+Hel1_88	GCA_000687935.1	unassigned	isolate	Hel1_88.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/687/935/GCA_000687935.1_ASM68793v1/GCA_000687935.1_ASM68793v1_genomic.fna.gz
+KT15	GCA_900143115.1	unassigned	isolate	KT15.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/143/115/GCA_900143115.1_IMG-taxon_2698536814_annotated_assembly/GCA_900143115.1_IMG-taxon_2698536814_annotated_assembly_genomic.fna.gz
+KT25b	GCA_900105145.1	unassigned	isolate	KT25b.fna.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/105/145/GCA_900105145.1_IMG-taxon_2667527435_annotated_assembly/GCA_900105145.1_IMG-taxon_2667527435_annotated_assembly_genomic.fna.gz

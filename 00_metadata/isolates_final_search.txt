@@ -1,0 +1,22 @@
+========================================
+Accession : GCF_000687935.1
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:49:42 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi -d retmax=0&usehistory=y&db=assembly&term=GCF_000687935.1%5BAssembly%20Accession%5D&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:49:43 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi -d query_key=1&WebEnv=MCID_6b29044670ec50d47e04ef13&retstart=0&retmax=1&db=assembly&version=2.0&retmode=xml&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+GCF_000687935.1	Polaribacter sp. Hel_I_88 (CFB group bacteria)	ASM68793v1	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/687/935/GCA_000687935.1_ASM68793v1
+========================================
+Accession : GCF_900143115.1
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:49:47 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi -d retmax=0&usehistory=y&db=assembly&term=GCF_900143115.1%5BAssembly%20Accession%5D&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:49:48 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi -d query_key=1&WebEnv=MCID_6b29044b13edbd636c08054a&retstart=0&retmax=1&db=assembly&version=2.0&retmode=xml&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+GCF_900143115.1	Polaribacter sp. KT 15 (CFB group bacteria)	IMG-taxon 2698536814 annotated assembly	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/143/115/GCA_900143115.1_IMG-taxon_2698536814_annotated_assembly

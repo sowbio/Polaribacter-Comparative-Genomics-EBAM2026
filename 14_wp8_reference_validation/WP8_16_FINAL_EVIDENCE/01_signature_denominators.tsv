@@ -1,0 +1,9 @@
+clade	flank	population	n_pairs	n_genomes	n_truncated	pairs_GH92_GH99_sulf	genomes_GH92_GH99_sulf	pairs_GH10_GH3_sulf	genomes_GH10_GH3_sulf	pairs_GH10_sulf	pairs_GH92_sulf
+3-a	10	ALL	44	9	12	5	5	0	0	0	5
+3-a	10	MAG	27	6	12	2	2	0	0	0	2
+3-a	15	ALL	44	9	18	5	5	0	0	0	5
+3-a	15	MAG	27	6	18	2	2	0	0	0	2
+3-b	10	ALL	26	6	23	0	0	2	2	3	0
+3-b	10	MAG	26	6	23	0	0	2	2	3	0
+3-b	15	ALL	26	6	25	0	0	2	2	3	0
+3-b	15	MAG	26	6	25	0	0	2	2	3	0

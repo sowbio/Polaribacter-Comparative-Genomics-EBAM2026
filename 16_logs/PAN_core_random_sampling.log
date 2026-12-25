@@ -1,0 +1,44 @@
+========== LOADING DATA ==========
+Input validation: PASS
+
+========== SAMPLING DESIGN ==========
+
+Filtered_43 | population=48 | sample=43 | observed=415
+Random | mean=305.70 | median=301.00 | min=270 | max=421 | observed=415
+Stratified | mean=314.80 | median=312.00 | min=270 | max=420 | observed=415
+
+Strict_27 | population=48 | sample=27 | observed=916
+Random | mean=479.94 | median=470.00 | min=313 | max=804 | observed=916
+Stratified | mean=619.04 | median=614.00 | min=422 | max=878 | observed=916
+
+MAG_filtered_36 | population=41 | sample=36 | observed=431
+Random | mean=328.29 | median=324.50 | min=285 | max=448 | observed=431
+Stratified | mean=330.96 | median=326.00 | min=285 | max=434 | observed=431
+
+MAG_strict_20 | population=41 | sample=20 | observed=950
+Random | mean=548.49 | median=540.00 | min=366 | max=806 | observed=950
+Stratified | mean=645.22 | median=644.00 | min=447 | max=911 | observed=950
+
+========== SUMMARY ==========
+        dataset sampling_mode  population_size  sample_size  iterations  observed_core  random_mean  random_median  random_sd  random_min  random_max  random_q025  random_q975  observed_minus_mean  observed_to_mean_ratio  exceedances  empirical_upper_tail
+    Filtered_43        Random               48           43        1000            415      305.701          301.0    25.3141         270         421      271.975      368.050              109.299                  1.3575            1                 0.002
+    Filtered_43    Stratified               48           43        1000            415      314.795          312.0    27.3235         270         420      273.000      375.000              100.205                  1.3183            1                 0.002
+      Strict_27        Random               48           27        1000            916      479.935          470.0    77.6934         313         804      357.000      666.100              436.065                  1.9086            0                 0.001
+      Strict_27    Stratified               48           27        1000            916      619.043          614.0    83.3159         422         878      466.000      793.025              296.957                  1.4797            0                 0.001
+MAG_filtered_36        Random               41           36        1000            431      328.286          324.5    27.6569         285         448      288.000      393.000              102.714                  1.3129            4                 0.005
+MAG_filtered_36    Stratified               41           36        1000            431      330.964          326.0    26.4950         285         434      290.000      386.000              100.036                  1.3023            2                 0.003
+  MAG_strict_20        Random               41           20        1000            950      548.488          540.0    83.6995         366         806      408.975      728.050              401.512                  1.7320            0                 0.001
+  MAG_strict_20    Stratified               41           20        1000            950      645.220          644.0    83.4178         447         911      494.950      817.025              304.780                  1.4724            0                 0.001
+
+========== EXPORT ==========
+
+========== FINAL VALIDATION ==========
+Sampling designs: 4
+Sampling modes: 2
+Total iterations: 8000
+Observed core reference: PASS
+Sampling without replacement: PASS
+Random seed: 42
+Exported TSV files: 2
+
+PASS : CORE RANDOM SAMPLING

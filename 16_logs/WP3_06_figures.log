@@ -1,0 +1,26 @@
+========== LOADING FIGURE INPUTS ==========
+Figure input validation: PASS
+PASS : PAN01_global_pangenome_composition
+PASS : PAN02_gene_cluster_prevalence
+PASS : PAN03_individual_genome_composition
+PASS : PAN04_clade_composition_sensitivity
+PASS : PAN05_strict_core_copy_structure
+PASS : PAN06_SCG_annotation_coverage
+PASS : PAN07_SCG_protein_quality
+PASS : PAN08_copy_number_distribution
+PASS : PAN09_multiplicity_by_category
+PASS : PAN10_additional_copies_by_MAG_clade
+PASS : PAN11_core_genome_sensitivity
+PASS : PAN12_core_random_sampling
+PASS : PAN13_core_leave_one_out
+PASS : PAN14_interclade_core_comparison
+
+========== FINAL VALIDATION ==========
+PDF: 14/14 | PASS
+SVG: 14/14 | PASS
+PNG: 14/14 | PASS
+Scientific figures: 14/14
+Graphic files: 42/42
+Database modifications: none
+
+PASS : WP3.06 PANGENOME FIGURES

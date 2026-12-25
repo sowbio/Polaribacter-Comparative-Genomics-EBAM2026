@@ -1,0 +1,48 @@
+========== LOADING DATA ==========
+Input validation: PASS
+
+========== CLADE PANGENOMES ==========
+1-a | n=9 | pan=3128 | core=761
+1-b | n=5 | pan=2209 | core=1409
+2-a | n=11 | pan=2381 | core=1254
+2-b | n=4 | pan=2010 | core=1684
+3-a | n=9 | pan=2937 | core=2302
+3-b | n=6 | pan=2602 | core=1382
+
+========== INTERCLADE CORE ==========
+Global strict core (48): 270
+Assigned strict core (44): 285
+Common to all six clade pangenomes: 1273
+Additional clusters vs strict 48: 1003
+Avci reference: 1275
+Difference vs Avci: -2
+
+========== CLADE-SPECIFIC CLUSTERS ==========
+clade  genomes  pangenome_clusters  core_strict  clade_specific_clusters  clade_specific_core
+  1-a        9                3128          761                      873                   24
+  1-b        5                2209         1409                      482                   93
+  2-a       11                2381         1254                      491                   28
+  2-b        4                2010         1684                      115                   39
+  3-a        9                2937         2302                      882                  456
+  3-b        6                2602         1382                      671                   90
+
+========== CLADE PREVALENCE DISTRIBUTION ==========
+ clades_present  gene_clusters
+              0           3161
+              1           3514
+              2            627
+              3            295
+              4            234
+              5            208
+              6           1273
+
+========== EXPORT ==========
+
+========== FINAL VALIDATION ==========
+Clades analyzed: 6/6
+Assigned genomes: 44
+Global reference: PASS
+Core inclusion consistency: PASS
+Exported TSV files: 4
+
+PASS : INTERCLADE CORE ANALYSIS

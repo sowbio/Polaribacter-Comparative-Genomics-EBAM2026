@@ -1,0 +1,865 @@
+SKIP : 20100511_Bin_60
+SKIP : 20110509_Bin_30_1
+SKIP : 20120524_Bin_96_2
+Genomes restants : 45
+
+=== LOT 1/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100330_Bin_63.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2026 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 10 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100330_Bin_63.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100408_Bin_74.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2571 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 88 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100408_Bin_74.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100408_Bin_85_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2023 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 14 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100408_Bin_85_1.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmp2rgf7lwc
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmp2rgf7lwc/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmp2rgf7lwc/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1195 genes in your database
+that hit 628 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_015480852.1, WP_070238061.1, WP_015481920.1, WP_130539358.1, WP_210758613.1, WP_015480139.1, WP_162880244.1, WP_015481350.1, WP_015481542.1, WP_289195850.1, WP_015481813.1, WP_238675197.1, WP_238673176.1, WP_118502917.1, WP_262507854.1, WP_015480870.1, WP_102754142.1, WP_238675740.1, WP_015480290.1, WP_015481968.1, WP_072984107.1, ALU75391.1, WP_138950648.1, WP_238673212.1, ALU75394.1, WP_093980674.1, WP_041383370.1, WP_015479848.1, WP_015482360.1, WP_015482213.1, WP_015480915.1, WP_014781559.1, ALU73950.1, WP_252158455.1, WP_013870946.1, WP_015481854.1, WP_015480511.1, WP_015479835.1, WP_130540336.1, ALU74025.1, WP_013552104.1, BCG63929.1, WP_015482391.1, WP_015481187.1, WP_205723167.1, WP_015480232.1, WP_015481557.1, WP_015480283.1, WP_067545193.1, WP_070235709.1, WP_015481752.1, ALU75092.1, ALU75926.1, WP_045473041.1, WP_015481523.1, WP_013995691.1, WP_015481509.1, WP_102756554.1, WP_045473501.1, WP_015480292.1, WP_076698271.1, WP_054724566.1, WP_015480597.1, WP_015482045.1, WP_013186143.1, WP_163421298.1, WP_252157388.1, WP_041383323.1, WP_153266667.1, WP_015479873.1, WP_015481679.1, WP_015481913.1, WP_015481324.1, WP_053975984.1, WP_153267658.1, WP_309552485.1, WP_041383354.1, ALU73896.1, WP_015481671.1, WP_015481956.1, WP_205720797.1, WP_102755394.1, WP_228850948.1, WP_015481526.1, WP_015482170.1, WP_142786409.1, WP_015481423.1, WP_015480349.1, WP_249995732.1, ALU75413.1, WP_015480480.1, WP_015481388.1, WP_015479847.1, WP_015482082.1, WP_238673227.1, WP_015481169.1, WP_096427864.1, WP_076698258.1, WP_302045776.1, WP_015482035.1, WP_015482062.1, WP_013686693.1, WP_171817194.1, WP_015481596.1, WP_015481462.1, WP_015480578.1, WP_015480310.1, WP_015480751.1, WP_041383256.1, WP_015479930.1, WP_117883462.1, WP_015481429.1, UXE66106.1, WP_015481092.1, WP_015481393.1, WP_015479844.1, WP_284685480.1, WP_014781867.1, WP_015482354.1, WP_101017119.1, WP_015480316.1, WP_042492505.1, WP_013186352.1, WP_015363331.1, WP_228850490.1, WP_015481403.1, WP_015482207.1, WP_015480959.1, WP_015479940.1, WP_015482373.1, WP_015481283.1, WP_015481977.1, WP_015481459.1, WP_245529660.1, WP_111474646.1, WP_068827812.1, WP_015781217.1, WP_186990459.1, WP_015480097.1, WP_015480176.1, WP_015481067.1, WP_015479867.1, WP_015480291.1, WP_015480385.1, WP_101018229.1, WP_015481371.1, WP_011711334.1, WP_015481988.1, WP_302044700.1, WP_015482388.1, WP_015481313.1, WP_015482190.1, WP_129605334.1, ALU76097.1, WP_114902460.1, WP_015479863.1, WP_015480641.1, ALU74553.1, WP_015481237.1, ALU74828.1, WP_240575171.1, WP_041383244.1, WP_111373551.1, WP_015480357.1, WP_015481181.1, WP_015481832.1, WP_015482128.1, WP_015481300.1, WP_015482145.1, WP_041383787.1, WP_045468839.1, WP_015480478.1, WP_015481833.1, WP_068826832.1, WP_015479934.1, WP_015481176.1, WP_015481533.1, WP_015480111.1, WP_163423584.1, WP_066403141.1, WP_015480041.1, WP_015480962.1, WP_015479951.1, WP_015481855.1, ALU74855.1, WP_015480021.1, WP_015480099.1, WP_013751963.1, WP_015480030.1, WP_015481604.1, WP_102757624.1, WP_015480710.1, WP_045472257.1, WP_015481100.1, WP_015481501.1, WP_249996815.1, WP_163422804.1, ALU75397.1, WP_252157967.1, WP_015481122.1, WP_102757984.1, WP_052471197.1, WP_163423239.1, ALU74379.1, WP_015480773.1, WP_015480422.1, WP_284684296.1, WP_015481661.1, WP_015480651.1, WP_160689818.1, WP_015479836.1, WP_138952151.1, WP_015480278.1, WP_015480809.1, WP_015481004.1, WP_225599839.1, WP_015480997.1, WP_015480591.1, WP_068209761.1, WP_068207767.1, WP_076702200.1, WP_045469605.1, WP_015482201.1, WP_191073016.1, ALU73843.1, WP_076378114.1, WP_015480523.1, WP_015480079.1, WP_015480497.1, ALU75780.1, WP_015481841.1, WP_238673206.1, WP_223107993.1, WP_114902785.1, WP_068824628.1, WP_148284820.1, WP_046310068.1, WP_015481410.1, WP_015479880.1, WP_316982553.1, WP_015481635.1, WP_015481458.1, WP_015480557.1, WP_015480485.1, WP_015480194.1, WP_015481516.1, WP_015481924.1, WP_182411751.1, WP_162447124.1, WP_015480466.1, WP_015480019.1, WP_015481535.1, WP_015481291.1, WP_015481888.1, WP_015480600.1, ALU75028.1, WP_054724569.1, WP_101018757.1, WP_238675375.1, WP_068827286.1, WP_015480760.1, WP_249997409.1, WP_114903651.1, WP_041383352.1, ALU74760.1, WP_015482151.1, WP_178952709.1, WP_289194321.1, WP_015480837.1, WP_015481612.1, WP_015480933.1, WP_137091732.1, WP_015482124.1, WP_013453392.1, WP_015482334.1, WP_210758000.1, WP_015479900.1, WP_015481315.1, WP_015480147.1, WP_068206361.1, WP_015481625.1, WP_015481621.1, WP_068205927.1, ALU75403.1, WP_015480947.1, WP_015482085.1, WP_249996537.1, WP_015479932.1, ALU75384.1, WP_015481110.1, WP_248396342.1, WP_118502942.1, WP_015481976.1, WP_015481107.1, WP_031443484.1, WP_015480457.1, WP_015482339.1, ALU75564.1, WP_015481043.1, WP_015482343.1, ALU75367.1, WP_015480351.1, WP_148284806.1, WP_015481180.1, WP_015482036.1, WP_133590530.1, WP_119048977.1, WP_015024315.1, WP_068824247.1, WP_013995302.1, WP_101020027.1, WP_015480752.1, WP_233029428.1, WP_015480777.1, WP_289193929.1, WP_118501642.1, WP_015482208.1, WP_015481170.1, WP_015479871.1, WP_015481505.1, WP_240575166.1, WP_102757439.1, WP_015479787.1, WP_068827664.1, WP_015481747.1, WP_076701241.1, WP_015481552.1, WP_015482125.1, WP_015481883.1, ALU75605.1, ALU74443.1, WP_316982482.1, WP_129604262.1, WP_015481682.1, WP_153266432.1, WP_249996134.1, WP_015481740.1, ALU75976.1, WP_044637515.1, WP_255592674.1, WP_015482371.1, WP_015479896.1, WP_015480469.1, WP_068207111.1, WP_249995568.1, WP_041383956.1, WP_129601959.1, WP_041383562.1, WP_015482308.1, WP_015481580.1, WP_013751202.1, WP_015479822.1, WP_041383624.1, ALU73923.1, WP_079556196.1, WP_015480727.1, WP_307899945.1, WP_013551734.1, WP_015480812.1, WP_015481424.1, WP_015481483.1, WP_102756877.1, WP_015481357.1, WP_015481808.1, ALU75483.1, WP_015481961.1, WP_197539930.1, WP_015479947.1, WP_015480450.1, WP_015482159.1, WP_249994166.1, WP_013995622.1, WP_015481548.1, WP_013869812.1, WP_015482050.1, WP_014032957.1, WP_015480643.1, WP_015480471.1, WP_015480840.1, WP_015481416.1, WP_238673180.1, WP_146060629.1, ALU75974.1, WP_138948421.1, WP_142786246.1, WP_015481296.1, WP_070237291.1, WP_015481788.1, WP_289195636.1, ALU75661.1, WP_015480370.1, WP_015479849.1, WP_015480599.1, WP_157359342.1, WP_138950870.1, WP_015481993.1, ALU75468.1, WP_238559141.1, WP_015482023.1, WP_015481287.1, WP_015480169.1, WP_015480061.1, WP_015482386.1, WP_072984109.1, WP_143379565.1, WP_015481465.1, WP_051058576.1, WP_062058597.1, ALU74827.1, WP_041383700.1, WP_015481061.1, WP_015480769.1, WP_015481094.1, WP_138949826.1, WP_250722694.1, WP_044638939.1, WP_041383504.1, WP_070238062.1, WP_186992385.1, WP_015480127.1, WP_138948749.1, WP_079556195.1, WP_105216468.1, WP_148232775.1, WP_015479865.1, WP_015480715.1, WP_015481637.1, ALU75901.1, WP_019387616.1, WP_240526659.1, WP_289193889.1, WP_015482316.1, WP_166110580.1, WP_015480312.1, WP_015480705.1, WP_101018819.1, WP_015481017.1, WP_015480961.1, WP_070237248.1, WP_302043108.1, WP_015480350.1, WP_015481491.1, ALU75989.1, WP_015480484.1, WP_238559170.1, WP_228853480.1, WP_052471198.1, WP_148284795.1, WP_015480791.1, WP_041383415.1, WP_068210403.1, WP_068205601.1, WP_015482405.1, WP_228850914.1, WP_015480320.1, WP_015481342.1, WP_068828006.1, WP_015482270.1, WP_015481876.1, WP_015481998.1, WP_066316869.1, WP_307901491.1, WP_114904867.1, WP_179240523.1, WP_015481825.1, WP_041384022.1, WP_015482258.1, WP_015481780.1, WP_013073274.1, WP_013552252.1, WP_014201053.1, WP_015480451.1, WP_015481314.1, WP_015481389.1, WP_143380040.1, WP_015481195.1, WP_117176180.1, WP_138950075.1, WP_015481450.1, WP_317831645.1, WP_015482178.1, WP_102756597.1, WP_142784293.1, WP_015480836.1, WP_015481737.1, WP_145758328.1, WP_084221580.1, WP_231854791.1, ALU74316.1, WP_062545374.1, WP_015480843.1, WP_138851503.1, ALU73925.1, WP_070237201.1, WP_118505880.1, ALU73838.1, WP_101017112.1, WP_045472229.1, WP_015482393.1, ADB38351.1, WP_015480242.1, WP_062055298.1, WP_142786071.1, WP_086931841.1, WP_013926107.1, WP_013994467.1, WP_015480269.1, WP_015480295.1, UXE67225.1, WP_015481320.1, WP_102995596.1, WP_142783957.1, WP_249995584.1, WP_015480017.1, WP_164677997.1, WP_015480455.1, WP_015482263.1, WP_015482083.1, WP_070237233.1, WP_238674478.1, WP_015481036.1, WP_015479831.1, WP_255842523.1, WP_142783955.1, WP_138952201.1, WP_093978846.1, WP_015480146.1, WP_179240162.1, WP_015481430.1, WP_148284802.1, WP_228850939.1, WP_076697730.1, WP_015479795.1, WP_289195545.1, WP_015482297.1, WP_015480692.1, WP_228850957.1, WP_257499171.1, WP_041295796.1, WP_015482021.1, WP_015479877.1, WP_015481297.1, WP_163421103.1, WP_015480159.1, WP_015480576.1, WP_105217316.1, WP_041383647.1, WP_013610489.1, WP_015481944.1, WP_041383890.1, WP_121848166.1, WP_015481428.1, AQS41759.1, WP_041383273.1, WP_106687677.1, WP_015482192.1, ALU75585.1, WP_015479894.1, WP_015481288.1, WP_142785852.1, WP_015481792.1, WP_238673209.1, ALU76120.1, WP_015481294.1, WP_114904709.1, WP_164680080.1, WP_228852917.1, WP_238559151.1, WP_012547956.1, WP_015480009.1, ALU73894.1, WP_015481639.1, WP_129603456.1, WP_052471137.1, WP_045471298.1, WP_015480839.1, WP_015480078.1, WP_044638406.1, WP_066311934.1, ALU73903.1, WP_142785898.1, WP_015482091.1, WP_225574076.1, WP_015480218.1, WP_015482057.1, WP_015480330.1, WP_015481978.1, WP_044638726.1, WP_015481966.1, WP_070236838.1, WP_238559143.1, WP_069797367.1, WP_015480535.1, WP_238559160.1, WP_178952669.1, WP_015480482.1, WP_045474071.1, WP_015480477.1, WP_015481640.1, WP_138949407.1, WP_238559159.1, WP_062052851.1, WP_252158960.1, WP_015481461.1, WP_015753242.1, WP_015480855.1, WP_013552635.1, WP_015480418.1, WP_249995607.1, ALU76006.1, WP_238673163.1, WP_249995618.1, WP_015481611.1, WP_015482206.1, WP_316984198.1, WP_114904868.1, WP_070236343.1, WP_015482286.1, WP_015482202.1, WP_238673193.1, WP_019386523.1, WP_101019075.1, WP_015480371.1, ALU74069.1, WP_015480762.1, WP_015481644.1, WP_067148695.1, WP_223107447.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 0:38:21.736976
+                                                                               Gene functions ...............................: 3,700 function calls from 3 sources (COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY) for 1,560 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,700
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100330_Bin_63_verified.tsv
+PASS : 20100330_Bin_63 | 3700 annotations
+                                                                               Gene functions ...............................: 4,622 function calls from 3 sources (COG24_CATEGORY, COG24_FUNCTION, COG24_PATHWAY) for 1,975 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_FUNCTION, COG24_PATHWAY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,622
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100408_Bin_74_verified.tsv
+PASS : 20100408_Bin_74 | 4622 annotations
+                                                                               Gene functions ...............................: 3,715 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,565 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,715
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100330_Bin_63__20100408_Bin_74__20100408_Bin_85_1/20100408_Bin_85_1_verified.tsv
+PASS : 20100408_Bin_85_1 | 3715 annotations
+LOT TERMINE : 38.05 min
+
+=== LOT 2/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100413_Bin_59.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2568 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 42 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100413_Bin_59.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100413_Bin_64.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2211 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 107 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100413_Bin_64.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100420_Bin_25.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2002 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 254 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100420_Bin_25.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmp4o9w7usf
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmp4o9w7usf/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmp4o9w7usf/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1176 genes in your database
+that hit 639 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_041793374.1, WP_062058597.1, WP_062545374.1, WP_015480791.1, WP_052471137.1, WP_015480290.1, WP_238673206.1, WP_041383890.1, WP_015481924.1, WP_015481644.1, WP_289195636.1, WP_015480009.1, WP_138950075.1, WP_249995568.1, WP_038556647.1, WP_046310068.1, WP_015482207.1, WP_102756877.1, WP_249995618.1, WP_178952729.1, WP_015480947.1, WP_238559170.1, WP_015481542.1, WP_223107447.1, WP_153267658.1, WP_114902460.1, WP_068827664.1, WP_015482354.1, WP_067545193.1, WP_238559141.1, WP_015480484.1, WP_015480915.1, WP_015480535.1, WP_068828006.1, WP_015481977.1, WP_070236343.1, WP_066209648.1, WP_015480350.1, WP_302045776.1, WP_013869812.1, ALU74379.1, WP_105217316.1, WP_238674478.1, WP_102995596.1, WP_015481966.1, WP_015481635.1, WP_076698258.1, WP_015481320.1, WP_014781559.1, WP_019387616.1, WP_228850490.1, WP_101020027.1, WP_205723167.1, WP_138949407.1, WP_015480349.1, WP_178952689.1, WP_102754142.1, WP_118502917.1, WP_068826832.1, WP_015481094.1, WP_070237248.1, WP_148284795.1, WP_233028709.1, WP_015480310.1, WP_062052851.1, WP_012753668.1, WP_015481792.1, WP_015481181.1, WP_249996815.1, WP_228850939.1, WP_015482405.1, WP_015481294.1, ALU75780.1, WP_015480232.1, ALU75092.1, WP_102757439.1, WP_289193929.1, WP_015479836.1, WP_238673212.1, WP_015482036.1, WP_228850965.1, WP_041383956.1, WP_070235968.1, WP_252158455.1, WP_068827286.1, WP_015482339.1, WP_015481465.1, WP_262507854.1, WP_015480959.1, WP_015480269.1, WP_015479787.1, WP_015481371.1, WP_013552252.1, WP_015481288.1, WP_015481523.1, WP_316984198.1, WP_163423239.1, WP_015480418.1, WP_015481459.1, WP_079556195.1, WP_157359342.1, WP_015479795.1, WP_130539358.1, WP_094997009.1, WP_015482050.1, WP_249995607.1, WP_013870946.1, WP_252158960.1, WP_015480600.1, WP_015482286.1, WP_015481612.1, WP_118502942.1, WP_068210403.1, WP_013686693.1, WP_015481976.1, WP_249995584.1, WP_015481461.1, WP_015481833.1, WP_015481637.1, WP_153266667.1, WP_015480469.1, WP_015481993.1, ALU75483.1, WP_072984109.1, WP_186990459.1, WP_015482083.1, WP_101017119.1, WP_015480021.1, ALU74760.1, WP_015481315.1, ALU73923.1, WP_015481458.1, WP_163422804.1, WP_015480385.1, WP_044638495.1, ALU75397.1, WP_015481491.1, WP_015481509.1, WP_015480278.1, WP_041295796.1, WP_317831645.1, WP_068824247.1, WP_255841252.1, WP_102755394.1, WP_015481110.1, WP_015481752.1, WP_015480523.1, WP_015482258.1, WP_015481195.1, WP_015482128.1, WP_015482202.1, WP_041383787.1, WP_015481350.1, ALU76120.1, WP_015480169.1, ALU75394.1, WP_045471298.1, WP_015482371.1, WP_015480097.1, WP_117176180.1, WP_044638939.1, WP_129604262.1, WP_015479864.1, WP_114904868.1, WP_015481237.1, WP_066316869.1, WP_015482035.1, WP_015480450.1, WP_148284802.1, WP_062055298.1, WP_129601959.1, WP_015481913.1, WP_138952151.1, WP_013324090.1, WP_015482297.1, WP_014781867.1, WP_015480843.1, WP_013186352.1, WP_015481961.1, WP_162880244.1, WP_238675197.1, WP_015482082.1, WP_041383647.1, UXE67225.1, WP_015479951.1, WP_142785898.1, WP_015481968.1, WP_101018819.1, WP_015480371.1, WP_015024315.1, WP_015481393.1, WP_114904709.1, WP_031443484.1, WP_015481780.1, WP_013751963.1, WP_015480370.1, WP_015482151.1, WP_015480578.1, WP_015482045.1, WP_114903651.1, ALU75901.1, WP_068209761.1, WP_015481832.1, WP_042492505.1, WP_041383352.1, WP_015480030.1, WP_015753242.1, WP_070238062.1, WP_233029428.1, WP_096427864.1, WP_015482208.1, WP_015480591.1, WP_015480599.1, WP_238559160.1, WP_015481671.1, WP_233783134.1, WP_210758000.1, WP_015480777.1, WP_045468839.1, WP_015738708.1, WP_068206361.1, WP_015480961.1, WP_015482062.1, ALU73894.1, WP_249994166.1, WP_076697730.1, WP_066598451.1, WP_015480159.1, WP_015481747.1, WP_041383624.1, ALU75468.1, WP_101018229.1, WP_142785852.1, WP_015481187.1, WP_138952201.1, WP_130540336.1, WP_015482125.1, WP_015480139.1, WP_015479896.1, WP_137091732.1, WP_076378114.1, WP_015480017.1, WP_015481176.1, WP_015481533.1, WP_225599839.1, WP_223107993.1, WP_015481604.1, WP_015480127.1, WP_015480480.1, WP_015481956.1, WP_015481004.1, WP_015481357.1, WP_228850957.1, WP_015481501.1, WP_045473501.1, WP_240575166.1, WP_015481342.1, WP_015480812.1, ALU74069.1, WP_117883462.1, WP_015480773.1, WP_015481679.1, WP_015482360.1, WP_015480176.1, WP_252157967.1, WP_316982553.1, ALU74443.1, WP_257499171.1, WP_068207767.1, WP_086931841.1, WP_013926107.1, WP_068824628.1, WP_015481639.1, WP_102756597.1, WP_044638406.1, WP_238675740.1, WP_015481740.1, ALU75367.1, WP_302044700.1, ALU75661.1, WP_015481388.1, WP_289194321.1, WP_238673209.1, WP_284684296.1, WP_093978846.1, WP_249996134.1, WP_250722694.1, WP_015479873.1, WP_011711334.1, WP_249996537.1, WP_041383354.1, WP_111373551.1, WP_015481092.1, WP_015481291.1, WP_015482393.1, ALU73925.1, WP_289195545.1, WP_015480466.1, WP_015480451.1, WP_015480692.1, WP_015481621.1, WP_015482190.1, WP_015481920.1, WP_015482213.1, WP_191073016.1, WP_015482308.1, WP_138950870.1, WP_015481036.1, AQS41759.1, WP_015480078.1, WP_015482334.1, WP_015480485.1, WP_066311934.1, WP_013552635.1, WP_041383244.1, WP_015480576.1, WP_178952709.1, WP_164680080.1, ALU74316.1, WP_015482391.1, WP_179240523.1, WP_119048977.1, WP_129605334.1, ALU75197.1, WP_015481516.1, WP_015479865.1, WP_133590530.1, WP_015481107.1, WP_210758613.1, WP_179240162.1, WP_111474646.1, WP_114902785.1, WP_163423584.1, WP_289195850.1, WP_307899945.1, ALU75974.1, WP_015480351.1, WP_138948421.1, WP_068827812.1, WP_143379565.1, WP_015481416.1, WP_013995622.1, WP_084221580.1, WP_138949826.1, WP_015480291.1, WP_013551734.1, WP_015481596.1, WP_052471197.1, WP_015479932.1, WP_015480751.1, WP_302205362.1, WP_238559151.1, WP_015479940.1, WP_069797367.1, WP_138948749.1, WP_238675375.1, WP_041384022.1, WP_015481978.1, WP_015480962.1, WP_015480752.1, WP_015480218.1, WP_015480061.1, WP_015480111.1, WP_015481611.1, WP_178952669.1, WP_015482206.1, ALU75976.1, WP_142786409.1, WP_015480651.1, WP_142786246.1, WP_238673176.1, WP_142783955.1, WP_079556196.1, WP_015481067.1, WP_015480643.1, WP_178952687.1, WP_015481430.1, WP_138950648.1, WP_015481170.1, WP_015481429.1, WP_015480422.1, WP_070238061.1, WP_238559143.1, WP_249995732.1, WP_015481324.1, WP_138851503.1, WP_015480837.1, ALU74820.1, WP_015480771.1, WP_015480855.1, WP_013995302.1, WP_307901491.1, WP_015480357.1, WP_015481944.1, WP_094997702.1, WP_146060629.1, WP_041383562.1, WP_015480839.1, WP_015480482.1, WP_015480292.1, ALU74553.1, ALU76097.1, WP_015480769.1, WP_068205601.1, WP_015482343.1, ALU74025.1, ALU73896.1, WP_015479863.1, WP_015482270.1, WP_015482386.1, WP_041383323.1, WP_015482178.1, WP_015481876.1, WP_015481888.1, WP_153266432.1, WP_015481389.1, ALU75989.1, WP_014032957.1, WP_041383700.1, WP_142784293.1, WP_231854791.1, WP_013994467.1, WP_015481625.1, WP_013751202.1, WP_015480715.1, ALU75605.1, WP_240526659.1, WP_015480705.1, WP_015481100.1, WP_041383256.1, WP_121848166.1, WP_015481180.1, WP_041383273.1, ALU74827.1, WP_015481061.1, WP_015481314.1, BCG63929.1, WP_228451386.1, WP_015479822.1, WP_015482373.1, WP_015480242.1, WP_145758328.1, WP_238673180.1, WP_068205927.1, WP_302044011.1, WP_015480471.1, WP_160689818.1, WP_015781217.1, WP_015481841.1, WP_101018757.1, WP_015480194.1, WP_015481283.1, WP_015481403.1, WP_205720797.1, WP_015480710.1, WP_015479831.1, WP_015480146.1, WP_015480455.1, EHR76594.1, WP_101017112.1, WP_015480295.1, WP_245529660.1, UXE66106.1, WP_164678791.1, WP_015482388.1, WP_143380040.1, WP_015481535.1, WP_015363331.1, WP_076702200.1, WP_015480597.1, WP_015480641.1, WP_118501642.1, WP_015480870.1, WP_148284806.1, WP_238559159.1, WP_015479867.1, WP_015480041.1, WP_015481813.1, ALU75585.1, WP_255592674.1, WP_015481855.1, WP_015481462.1, WP_015479849.1, ALU75391.1, WP_171817194.1, WP_044638726.1, WP_015479844.1, WP_225574076.1, WP_061796014.1, WP_238673193.1, WP_045472229.1, WP_015479900.1, ALU75564.1, WP_015482201.1, WP_309552485.1, WP_015480477.1, ALU73838.1, ALU75926.1, WP_013186143.1, WP_015482057.1, WP_015480147.1, WP_284685480.1, WP_015481682.1, ALU75028.1, WP_015479847.1, WP_015481428.1, WP_015479880.1, WP_051567653.1, WP_070236838.1, WP_015479871.1, WP_041383370.1, WP_015480079.1, WP_015481483.1, WP_015480852.1, WP_015480320.1, WP_070237201.1, WP_015482091.1, WP_114904867.1, ALU76006.1, WP_015482316.1, WP_015481410.1, WP_015479835.1, WP_015481661.1, WP_015481017.1, WP_076701241.1, WP_015480727.1, WP_015482192.1, WP_015481169.1, WP_070237233.1, WP_138950787.1, WP_015480511.1, WP_015480019.1, WP_044637515.1, WP_163421298.1, WP_015479894.1, WP_148284820.1, WP_015479877.1, WP_015482170.1, WP_045469605.1, WP_067148695.1, WP_015482021.1, WP_015480497.1, WP_015479848.1, ALU74855.1, WP_015482145.1, WP_015482263.1, WP_015482159.1, WP_015481505.1, WP_015481854.1, WP_142786071.1, WP_015481988.1, WP_041383504.1, WP_013552104.1, WP_015481788.1, WP_045474071.1, WP_015480762.1, WP_240575171.1, WP_255842523.1, WP_068207111.1, WP_186992385.1, WP_101019075.1, WP_070238024.1, WP_015481043.1, WP_070237291.1, WP_106687677.1, WP_015479947.1, WP_015480478.1, WP_015481296.1, ALU73950.1, WP_015481287.1, WP_238673227.1, WP_015481297.1, WP_015481640.1, WP_015481526.1, WP_015481737.1, WP_015481313.1, WP_015481552.1, ADB38351.1, WP_142783957.1, WP_015482124.1, WP_182411751.1, WP_015481808.1, WP_302043395.1, WP_013995691.1, WP_289193889.1, WP_102756554.1, WP_012499450.1, WP_072984107.1, WP_015481998.1, WP_015480760.1, ALU73843.1, WP_041383415.1, WP_051058576.1, WP_015480557.1, WP_053975984.1, WP_015480836.1, WP_015482085.1, WP_015481450.1, WP_166110580.1, WP_015480316.1, WP_013073274.1, WP_015480283.1, WP_015481548.1, WP_070235709.1, WP_015479930.1, WP_045473041.1, WP_013453392.1, WP_248396342.1, ALU74828.1, WP_015481580.1, WP_015481423.1, WP_302043108.1, ALU75403.1, WP_015481300.1, WP_015481883.1, WP_012547956.1, WP_015482023.1, WP_015480997.1, WP_015479934.1, WP_093980674.1, WP_102757984.1, WP_015481557.1, WP_015480099.1, WP_015480933.1, WP_015480840.1, WP_076698271.1, WP_316982482.1, WP_039885347.1, ALU73903.1, WP_238673163.1, ALU75384.1, WP_019386523.1, WP_015481825.1, WP_015480809.1, WP_015481424.1, WP_102757624.1, WP_015480312.1, WP_015480330.1, WP_015481122.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 0:40:28.843178
+                                                                               Gene functions ...............................: 4,626 function calls from 3 sources (COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY) for 1,981 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,626
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100413_Bin_59_verified.tsv
+PASS : 20100413_Bin_59 | 4626 annotations
+                                                                               Gene functions ...............................: 3,801 function calls from 3 sources (COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY) for 1,600 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,801
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100413_Bin_64_verified.tsv
+PASS : 20100413_Bin_64 | 3801 annotations
+                                                                               Gene functions ...............................: 3,748 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,577 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,748
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100413_Bin_59__20100413_Bin_64__20100420_Bin_25/20100420_Bin_25_verified.tsv
+PASS : 20100420_Bin_25 | 3748 annotations
+LOT TERMINE : 39.98 min
+
+=== LOT 3/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100420_Bin_62_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2520 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 34 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100420_Bin_62_1.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100423_Bin_30.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1889 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 266 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100423_Bin_30.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100423_Bin_63.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2559 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 36 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100423_Bin_63.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmpbfd7uq45
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmpbfd7uq45/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmpbfd7uq45/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1298 genes in your database
+that hit 605 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_015481176.1, WP_138952151.1, WP_015481788.1, WP_142785898.1, WP_015480385.1, WP_250722694.1, WP_044637515.1, WP_015481297.1, WP_309551546.1, WP_045468839.1, WP_015481661.1, WP_186990459.1, WP_015481423.1, WP_015218230.1, WP_302045776.1, WP_015482286.1, WP_148284820.1, WP_013995302.1, WP_238675375.1, WP_015480576.1, WP_015480111.1, WP_015481017.1, WP_133590530.1, WP_052471197.1, ALU75585.1, WP_013870946.1, WP_249995584.1, WP_142785852.1, WP_067545193.1, WP_015479873.1, WP_015480422.1, WP_015480147.1, WP_015481621.1, WP_118502917.1, WP_101018757.1, WP_015482316.1, WP_015480291.1, WP_068828006.1, WP_015480283.1, WP_015480316.1, WP_015479940.1, WP_015482393.1, WP_015480591.1, WP_142784293.1, WP_066316869.1, WP_148284806.1, WP_019386523.1, WP_015480809.1, WP_015482360.1, WP_015480079.1, ALU75983.1, WP_015481944.1, WP_015481393.1, WP_076698258.1, WP_015480292.1, WP_015480752.1, WP_015480290.1, WP_013549828.1, WP_102756877.1, WP_015481036.1, WP_142786409.1, ALU75394.1, WP_015480478.1, WP_102755394.1, WP_093980674.1, WP_249995618.1, WP_015481740.1, WP_015479836.1, WP_249995568.1, WP_015480466.1, WP_238673212.1, WP_316984198.1, WP_015480961.1, WP_015480469.1, WP_022600985.1, WP_015480418.1, WP_015482208.1, ALU74760.1, WP_129601959.1, ALU76120.1, WP_015480146.1, WP_102754142.1, WP_101019075.1, WP_015481313.1, WP_013552252.1, WP_015482297.1, ALU73843.1, WP_015482207.1, WP_015481961.1, WP_162880244.1, WP_130540336.1, ALU74546.1, WP_068207111.1, WP_015480497.1, WP_102756597.1, WP_015479787.1, WP_093978846.1, WP_015481181.1, WP_062052851.1, WP_205720797.1, ALU75468.1, WP_015481825.1, WP_015479795.1, WP_070238061.1, WP_015479947.1, WP_015481410.1, WP_015481833.1, WP_015482371.1, WP_041383323.1, WP_015481461.1, ALU75564.1, WP_070238062.1, WP_015481505.1, WP_238673206.1, WP_015482405.1, WP_015481752.1, WP_015480771.1, WP_015481920.1, WP_015479831.1, WP_014781867.1, WP_015481976.1, WP_114903651.1, WP_153266667.1, WP_066311934.1, WP_153267658.1, WP_015482045.1, WP_015481625.1, ALU73894.1, WP_070235709.1, WP_015480564.1, WP_015480535.1, WP_015753242.1, WP_015480705.1, WP_015481747.1, WP_289196372.1, WP_067147439.1, WP_249996537.1, WP_015480232.1, WP_015481977.1, WP_163422804.1, WP_015481924.1, WP_015480127.1, WP_015480643.1, WP_015481092.1, WP_015481100.1, WP_238673193.1, WP_045471298.1, ALU73838.1, WP_041383244.1, WP_041383562.1, WP_068210403.1, WP_013073274.1, WP_015480176.1, WP_121848166.1, WP_015482035.1, WP_015480557.1, WP_138950870.1, WP_143379565.1, WP_015480477.1, ALU75661.1, WP_015480450.1, ALU74379.1, WP_289193889.1, WP_015480019.1, WP_015480836.1, WP_086931841.1, WP_015482151.1, WP_015479867.1, WP_138851503.1, WP_015481357.1, WP_041383787.1, WP_044637609.1, WP_015481516.1, WP_015482036.1, WP_015481966.1, WP_114904867.1, WP_228852917.1, WP_102757624.1, WP_041383273.1, WP_163423584.1, WP_051058576.1, WP_041384022.1, WP_015479847.1, WP_013751963.1, WP_015480777.1, WP_228122726.1, WP_062055298.1, WP_015480310.1, WP_015479932.1, WP_015481170.1, WP_068827812.1, WP_015482128.1, WP_015481635.1, WP_015482308.1, WP_114902460.1, WP_015482334.1, WP_076698271.1, ALU75028.1, WP_015481350.1, WP_015481637.1, WP_068206363.1, WP_015481067.1, WP_015482085.1, WP_052471137.1, WP_238559170.1, WP_013686693.1, WP_041383504.1, WP_013188045.1, WP_015480482.1, WP_138950648.1, WP_015479880.1, WP_015481459.1, WP_045469605.1, WP_015480169.1, ALU74553.1, WP_248396342.1, WP_015480471.1, WP_252158455.1, ALU74828.1, WP_143381962.1, ALU75974.1, WP_015482373.1, WP_238673227.1, WP_255592674.1, WP_252158960.1, WP_240575166.1, ALU76006.1, ALU75092.1, WP_015481535.1, WP_015480312.1, WP_070237233.1, WP_072984107.1, WP_041383256.1, WP_015482062.1, ALU74443.1, WP_079556196.1, WP_015480097.1, WP_238559141.1, WP_119048977.1, WP_015480159.1, WP_148284802.1, ALU73903.1, WP_111474646.1, WP_012547956.1, WP_015481580.1, WP_197539930.1, WP_015481998.1, WP_014781789.1, WP_015481389.1, WP_015480769.1, WP_062058597.1, WP_015482192.1, WP_015481548.1, WP_015480751.1, WP_015480371.1, WP_101020027.1, WP_015481813.1, WP_031443484.1, WP_062057334.1, WP_105217316.1, WP_210758613.1, WP_068824247.1, WP_102757439.1, WP_015479849.1, WP_240526659.1, WP_015480837.1, WP_015480773.1, WP_114902785.1, WP_015480370.1, WP_238674478.1, WP_068824628.1, WP_013751202.1, WP_178952687.1, WP_015480597.1, WP_138952201.1, WP_041383352.1, WP_015479871.1, WP_262507854.1, WP_013552104.1, WP_015480870.1, WP_015479865.1, WP_044638726.1, WP_175418955.1, WP_015482082.1, WP_015480041.1, WP_015481180.1, WP_015481792.1, WP_164680080.1, WP_160689818.1, WP_163423239.1, WP_015481956.1, WP_316983885.1, WP_015481671.1, WP_015480350.1, WP_015480727.1, WP_289195850.1, WP_045474071.1, WP_011711334.1, WP_015481737.1, WP_015481682.1, WP_015480078.1, WP_249996134.1, ALU74855.1, WP_015481428.1, WP_015479864.1, WP_015481841.1, WP_179240162.1, WP_138949407.1, WP_238559159.1, WP_238559160.1, WP_015482023.1, WP_013186143.1, WP_015481237.1, WP_178952669.1, WP_015481465.1, WP_015481596.1, WP_015481679.1, WP_015482270.1, WP_238559151.1, WP_015481913.1, WP_070236838.1, WP_101017119.1, WP_014032957.1, WP_015481542.1, WP_068827664.1, WP_238559143.1, WP_015480061.1, WP_015480017.1, WP_015481832.1, WP_178952689.1, WP_316984109.1, WP_015480915.1, WP_072984109.1, WP_142786246.1, WP_171817194.1, WP_182411751.1, WP_015481388.1, WP_015482391.1, WP_015481403.1, WP_284684296.1, ALU73950.1, WP_015480843.1, WP_044638406.1, WP_015481195.1, WP_191073016.1, WP_302043395.1, WP_102757984.1, WP_015480710.1, WP_015480351.1, WP_015481780.1, WP_015481557.1, WP_015481458.1, WP_238675197.1, WP_015480762.1, WP_015481526.1, WP_178952729.1, WP_015481122.1, WP_015480455.1, WP_240575171.1, WP_012499450.1, WP_129604262.1, WP_146060629.1, WP_041383956.1, WP_015480715.1, ALU75976.1, WP_238673180.1, WP_015481094.1, WP_015479863.1, WP_076697730.1, WP_015482202.1, WP_015480578.1, WP_015481371.1, WP_015480600.1, ALU74827.1, ALU75926.1, WP_289195636.1, WP_076701241.1, WP_044638939.1, WP_015480349.1, WP_045473501.1, ALU73925.1, WP_015482354.1, WP_015480947.1, WP_015480099.1, WP_015481430.1, WP_015479951.1, WP_015481324.1, WP_096427864.1, WP_015481491.1, WP_015481187.1, WP_070237201.1, WP_068827286.1, WP_169792337.1, WP_178952709.1, WP_289195545.1, WP_238675740.1, WP_245529660.1, WP_114904868.1, WP_015481968.1, WP_142785012.1, WP_068205927.1, WP_015481644.1, WP_015480139.1, WP_015479835.1, WP_041383700.1, WP_015481107.1, WP_015480030.1, WP_015479844.1, WP_015481855.1, WP_015481416.1, WP_249995607.1, WP_015481287.1, WP_045471116.1, WP_015481294.1, WP_205723167.1, WP_233029428.1, ALU75367.1, WP_233028709.1, WP_015482145.1, WP_013926107.1, WP_015479877.1, WP_076378114.1, WP_068209769.1, WP_255841553.1, WP_015480485.1, WP_062545374.1, WP_015479822.1, WP_015481639.1, WP_015481300.1, WP_042492505.1, WP_015480357.1, WP_015480840.1, WP_015480320.1, WP_015482190.1, WP_015480962.1, WP_041383624.1, WP_137091732.1, WP_015480959.1, WP_015482091.1, WP_186992385.1, WP_015480451.1, ALU75605.1, WP_015480855.1, WP_015482125.1, WP_053975984.1, WP_129605334.1, WP_015480760.1, WP_015479934.1, WP_015480218.1, WP_015482339.1, WP_138949826.1, ALU75397.1, WP_015481993.1, WP_015481320.1, WP_252157967.1, WP_013551734.1, WP_015481501.1, WP_070237291.1, WP_252158235.1, WP_068206361.1, WP_130539358.1, WP_015482263.1, WP_228850490.1, WP_138948421.1, ALU75483.1, WP_068205601.1, WP_019387616.1, WP_015481314.1, ALU73923.1, WP_015481342.1, ALU75901.1, WP_307900115.1, WP_015480641.1, WP_079556195.1, WP_070235968.1, WP_015480997.1, WP_015480194.1, WP_015480278.1, WP_041363876.1, WP_070236060.1, WP_015480812.1, WP_015481283.1, WP_015480480.1, WP_015481004.1, WP_013186352.1, WP_013995622.1, WP_117883462.1, WP_157359342.1, WP_015480651.1, WP_015481640.1, WP_068207767.1, WP_015482201.1, WP_015481315.1, WP_015480852.1, WP_228850957.1, WP_015482021.1, WP_249994166.1, WP_289194321.1, WP_070237248.1, WP_015480599.1, WP_015481876.1, WP_015481978.1, WP_307901491.1, WP_317831645.1, WP_225599839.1, WP_015480242.1, WP_255842523.1, WP_238673176.1, ALU74025.1, ALU75989.1, WP_015481888.1, WP_015482388.1, ALU74069.1, WP_148284795.1, WP_015481611.1, WP_102756554.1, UXE66106.1, WP_255841554.1, WP_015480692.1, WP_015481291.1, WP_015481424.1, WP_015480839.1, ALU75403.1, WP_015481552.1, WP_015482386.1, WP_041383370.1, WP_015482170.1, WP_015481533.1, WP_045473041.1, WP_015480009.1, WP_015481523.1, WP_138948749.1, WP_015481462.1, WP_015480269.1, WP_015480021.1, WP_015482124.1, WP_045470511.1, WP_015482178.1, WP_142783955.1, ALU73896.1, WP_015479848.1, WP_102995596.1, WP_257499171.1, WP_015479900.1, WP_307899945.1, WP_015480295.1, WP_015479930.1, WP_179240523.1, WP_238673163.1, WP_041383890.1, WP_153267601.1, WP_015481808.1, WP_013995691.1, WP_041383647.1, WP_015481988.1, ALU75384.1, WP_289193929.1, WP_066787861.1, WP_015480511.1, WP_084221580.1, WP_015481604.1, WP_015482258.1, WP_015481854.1, WP_015480523.1, WP_015481110.1, WP_015479894.1, WP_015481296.1, WP_015482159.1, WP_015481429.1, WP_013453392.1, WP_223107447.1, WP_302043108.1, WP_015481883.1, WP_015482057.1, WP_309552485.1, WP_015482343.1, WP_068209761.1, WP_015481509.1, WP_045472229.1, WP_015481483.1, WP_015481612.1, ALU75780.1, WP_015481288.1, WP_013552635.1, WP_013869812.1, WP_142783957.1, WP_101018819.1, WP_015482050.1, WP_118502942.1, WP_076702200.1, WP_015480791.1, WP_163421298.1, WP_015481169.1, WP_101017112.1, WP_015482083.1, ALU76097.1, WP_015481043.1, WP_238673209.1, WP_015480330.1, WP_015479896.1, WP_015482206.1, WP_015480933.1, WP_101018229.1, WP_015481061.1, WP_153266432.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 0:16:21.197710
+                                                                               Gene functions ...............................: 4,566 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,954 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,566
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100420_Bin_62_1_verified.tsv
+PASS : 20100420_Bin_62_1 | 4566 annotations
+                                                                               Gene functions ...............................: 3,537 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,492 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,537
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100423_Bin_30_verified.tsv
+PASS : 20100423_Bin_30 | 3537 annotations
+                                                                               Gene functions ...............................: 4,610 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,974 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,610
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100420_Bin_62_1__20100423_Bin_30__20100423_Bin_63/20100423_Bin_63_verified.tsv
+PASS : 20100423_Bin_63 | 4610 annotations
+LOT TERMINE : 16.26 min
+
+=== LOT 4/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_64.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1961 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 135 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_64.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_65_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2025 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 104 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_65_1.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100430_Bin_66_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2487 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 50 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_66_1.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmpvbf8c_wo
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmpvbf8c_wo/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmpvbf8c_wo/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1178 genes in your database
+that hit 731 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_163423584.1, WP_015481737.1, WP_068206098.1, WP_076702200.1, WP_289194321.1, WP_101019189.1, WP_070235709.1, WP_015479835.1, WP_228852516.1, WP_062052753.1, WP_015481988.1, WP_316983885.1, WP_068207767.1, WP_317831645.1, WP_011921599.1, WP_015479871.1, WP_238673193.1, WP_238673163.1, WP_238673176.1, WP_015482316.1, WP_015480021.1, WP_015479787.1, WP_015482085.1, WP_015479947.1, WP_015480840.1, WP_316984706.1, WP_045474404.1, WP_015480511.1, WP_163421319.1, ALU74069.1, WP_045473501.1, WP_015480478.1, WP_227807470.1, WP_015480769.1, WP_062545374.1, WP_015481523.1, WP_041383244.1, WP_015482373.1, WP_041383504.1, WP_015481428.1, WP_070235630.1, WP_096687157.1, WP_289196360.1, WP_153268675.1, WP_233031609.1, WP_185956514.1, WP_070238062.1, WP_142786246.1, ALU75397.1, WP_015481291.1, ALU75713.1, WP_070236838.1, WP_015482405.1, WP_015481977.1, WP_015482386.1, WP_015481122.1, WP_041383370.1, ALU74635.1, WP_015481611.1, WP_146060629.1, WP_044638508.1, WP_070238061.1, WP_015481110.1, ALU75367.1, WP_228850957.1, WP_015479940.1, WP_138851503.1, WP_118502942.1, WP_015481740.1, WP_015482270.1, WP_117174323.1, WP_015481876.1, WP_072984109.1, WP_015480482.1, WP_169792337.1, WP_015482353.1, WP_302043614.1, WP_015480745.1, WP_302044700.1, ALU75989.1, WP_015480146.1, WP_015481533.1, WP_015482213.1, WP_019387616.1, WP_015479865.1, WP_015023937.1, ALU75384.1, ALU73838.1, ALU75926.1, WP_249995584.1, WP_015480760.1, WP_041383282.1, WP_015482388.1, WP_138950868.1, WP_249996537.1, WP_015480269.1, WP_044638939.1, WP_015481094.1, WP_215626892.1, WP_015481176.1, WP_138950870.1, WP_015481393.1, WP_062056791.1, WP_015481548.1, WP_015481621.1, WP_053975984.1, ALU75483.1, WP_015480641.1, WP_013549089.1, WP_015480477.1, WP_307901491.1, WP_289195878.1, WP_072984107.1, WP_156772409.1, WP_117178127.1, WP_015480597.1, WP_015482334.1, WP_015481920.1, WP_118502917.1, WP_068205601.1, WP_015481612.1, ALU75092.1, WP_148284795.1, WP_228853590.1, WP_102994853.1, WP_076697789.1, WP_015479951.1, WP_067147439.1, WP_114903651.1, WP_015480371.1, WP_138948421.1, WP_008767188.1, WP_015481976.1, WP_101018757.1, WP_015481635.1, WP_068210403.1, ALU73923.1, WP_070236943.1, WP_015480837.1, WP_070236869.1, WP_070235968.1, WP_191073016.1, WP_015481423.1, WP_102757984.1, WP_311937728.1, WP_015480250.1, WP_015481100.1, WP_015479877.1, WP_166110580.1, WP_015479848.1, WP_015481300.1, WP_015479873.1, WP_111373551.1, WP_015481580.1, WP_121847414.1, WP_015482308.1, WP_015482125.1, WP_015481602.1, WP_015480218.1, WP_252158455.1, WP_045469605.1, WP_015481357.1, WP_062058597.1, ALU73894.1, WP_249995618.1, WP_015480159.1, WP_015480418.1, WP_015480349.1, WP_045468839.1, WP_015481187.1, WP_015479900.1, WP_138950112.1, WP_015482206.1, WP_051058599.1, WP_252158825.1, WP_019386523.1, WP_044001203.1, WP_015480961.1, WP_238673209.1, WP_015481287.1, WP_015480727.1, WP_084221580.1, WP_171817163.1, ALU75976.1, WP_101017119.1, WP_015753251.1, WP_238559170.1, WP_015479847.1, WP_015482208.1, WP_041383700.1, WP_015480855.1, ALU75512.1, WP_102995596.1, WP_015481808.1, WP_158651333.1, ALU75394.1, WP_248396342.1, WP_015481043.1, WP_015480385.1, WP_015480480.1, WP_015480578.1, WP_013686693.1, WP_255842523.1, WP_015481314.1, WP_015480805.1, WP_013551734.1, WP_014032957.1, WP_252158582.1, WP_015480450.1, WP_142783955.1, WP_162628245.1, WP_015481833.1, WP_041579781.1, WP_082832265.1, WP_015480801.1, WP_015482393.1, WP_015481516.1, ALU74443.1, WP_052316218.1, WP_015481708.1, WP_015481944.1, WP_068824628.1, WP_076698258.1, WP_015479934.1, WP_015480061.1, WP_015480422.1, WP_013186352.1, WP_015481841.1, WP_015482289.1, WP_015481956.1, WP_238559143.1, WP_144439129.1, WP_013995691.1, WP_015481640.1, WP_101018819.1, WP_015479836.1, WP_070237291.1, WP_015479930.1, WP_179240523.1, WP_015024315.1, WP_138947934.1, WP_164679593.1, WP_015481315.1, WP_008240522.1, WP_013552635.1, WP_015480099.1, WP_142785852.1, WP_015480019.1, WP_015481092.1, WP_289195545.1, WP_249996134.1, WP_015480870.1, WP_052471137.1, WP_045471011.1, WP_015480751.1, WP_054731229.1, WP_316984707.1, WP_238675375.1, WP_148284806.1, WP_015482263.1, WP_012023900.1, WP_138949730.1, WP_250629703.1, WP_070236060.1, WP_015479831.1, WP_148284820.1, WP_015480350.1, WP_148550739.1, WP_160223665.1, WP_013869812.1, WP_153266667.1, WP_240575166.1, WP_041383354.1, WP_015480351.1, WP_013995622.1, WP_015481671.1, WP_015481195.1, WP_142784293.1, WP_015481679.1, WP_015480242.1, WP_015482297.1, WP_068827332.1, WP_238673252.1, ALU75901.1, WP_015479795.1, WP_015481350.1, WP_197505833.1, WP_015481296.1, WP_252158715.1, WP_015479822.1, WP_015480357.1, WP_102756554.1, WP_070237820.1, WP_015480194.1, WP_143380366.1, WP_062055298.1, WP_015481458.1, WP_240575171.1, WP_015480852.1, WP_015480097.1, WP_316982482.1, WP_147405038.1, ALU75974.1, WP_013549088.1, WP_302045391.1, ALU74828.1, WP_041383323.1, WP_101017112.1, WP_224931983.1, WP_163422804.1, WP_238675197.1, UXE67313.1, WP_255845380.1, WP_138949826.1, WP_049784059.1, WP_013552104.1, WP_015482151.1, WP_248396939.1, WP_182411751.1, WP_138948749.1, WP_015481424.1, WP_013868719.1, WP_289193889.1, WP_163423239.1, WP_015480292.1, ALU75088.1, WP_102756597.1, WP_013552292.1, WP_142785898.1, WP_015480312.1, WP_015481526.1, WP_094997036.1, WP_015480839.1, WP_070236343.1, WP_015360917.1, WP_045471298.1, WP_129605264.1, WP_129605334.1, ALU75403.1, WP_138952201.1, WP_015479849.1, WP_117176180.1, WP_015482391.1, WP_015482343.1, WP_302044476.1, WP_015479932.1, WP_015482057.1, WP_316982682.1, WP_013453392.1, WP_015480169.1, WP_164678768.1, ALU73843.1, WP_015023345.1, WP_015482360.1, WP_138950648.1, WP_114904868.1, WP_015481313.1, WP_162880244.1, WP_015480599.1, WP_015480330.1, WP_013186143.1, WP_015481501.1, WP_015481639.1, ALU75468.1, WP_031443484.1, WP_249995895.1, WP_111474646.1, WP_068207111.1, WP_015480469.1, WP_163421298.1, WP_111371970.1, WP_015481342.1, WP_015480773.1, ALU74827.1, WP_252158960.1, WP_015482258.1, WP_015481061.1, WP_076698271.1, WP_068827664.1, WP_093978846.1, WP_169816799.1, WP_015482128.1, WP_015482159.1, WP_015482050.1, ALU75585.1, WP_015482035.1, WP_171817194.1, WP_066401318.1, WP_240526659.1, WP_015482339.1, WP_289193929.1, WP_014033939.1, WP_101018229.1, WP_070237248.1, WP_233027808.1, WP_015481961.1, WP_128149609.1, WP_129604262.1, WP_015480710.1, WP_015481913.1, WP_015480079.1, WP_307900922.1, WP_052598864.1, ALU75028.1, WP_015480451.1, WP_015480111.1, WP_015481416.1, WP_045474071.1, WP_041383647.1, WP_015481993.1, WP_238673212.1, WP_138950825.1, ALU75619.1, WP_102756877.1, WP_015480485.1, WP_096427864.1, WP_238673180.1, WP_015481825.1, WP_015480576.1, WP_015481854.1, WP_015481410.1, WP_015479863.1, WP_143379565.1, WP_015482082.1, WP_015480283.1, WP_070238024.1, WP_067545193.1, WP_015481294.1, WP_041301480.1, WP_015479867.1, WP_015480127.1, WP_015482354.1, WP_015481181.1, WP_233027806.1, WP_015480471.1, WP_133590530.1, WP_015481237.1, WP_014783306.1, ALU75682.1, WP_041383624.1, WP_052471197.1, WP_102755394.1, WP_015481682.1, WP_015481637.1, WP_045472229.1, WP_015482286.1, WP_101017258.1, WP_015480828.1, WP_121848166.1, WP_015481483.1, WP_015481389.1, WP_015480232.1, WP_015480466.1, WP_015482178.1, WP_106689075.1, WP_015481752.1, ALU75302.1, ALU75564.1, WP_015481557.1, WP_015482192.1, ALU74379.1, WP_160690383.1, WP_153267658.1, WP_102754142.1, WP_070238039.1, WP_013868717.1, WP_225599839.1, WP_307900968.1, WP_238559151.1, WP_178952709.1, WP_015481004.1, WP_143380040.1, ALU74855.1, ALU73903.1, WP_130536611.1, WP_252158094.1, WP_076378114.1, WP_015481552.1, WP_070236657.1, ALU76006.1, WP_015482083.1, WP_015481462.1, WP_302043108.1, WP_015481461.1, WP_102755650.1, WP_118503140.1, WP_015481371.1, WP_015480523.1, WP_015481535.1, WP_041383273.1, WP_302044768.1, WP_045470511.1, WP_079556195.1, WP_015482124.1, WP_015481297.1, WP_015481180.1, WP_252157388.1, WP_015480030.1, WP_015481542.1, WP_068211618.1, WP_015165811.1, WP_106687677.1, WP_015479880.1, WP_011711334.1, WP_013552252.1, WP_015480798.1, WP_015481509.1, WP_015480651.1, WP_051058576.1, WP_015480290.1, WP_249995607.1, WP_015480591.1, WP_015481883.1, WP_015480947.1, WP_015482207.1, WP_044638726.1, ALU74546.1, WP_015482045.1, ALU76097.1, WP_114904867.1, WP_083769111.1, WP_246067781.1, WP_157730755.1, WP_015481855.1, WP_160689818.1, WP_015481324.1, WP_015480843.1, WP_015481067.1, WP_015481978.1, ALU75605.1, WP_015481924.1, WP_015482202.1, WP_015480078.1, WP_015480791.1, WP_015482021.1, WP_238673227.1, WP_138952151.1, WP_015479894.1, WP_015481409.1, WP_153266432.1, WP_197705649.1, WP_008767186.1, WP_041383787.1, WP_014782260.1, ALU74760.1, ALU73950.1, WP_238673206.1, WP_237714671.1, WP_068827286.1, WP_015480455.1, WP_118501642.1, WP_015480497.1, ALU75661.1, WP_015480484.1, WP_015481792.1, WP_262507854.1, WP_015479903.1, WP_238559159.1, WP_164680080.1, WP_238675630.1, WP_043023749.1, WP_013992109.1, WP_240526851.1, WP_015481604.1, WP_015480370.1, WP_015482023.1, WP_289195850.1, WP_307899963.1, WP_015482145.1, WP_015480147.1, WP_015481465.1, WP_079556196.1, WP_015480792.1, WP_102757439.1, WP_015753242.1, WP_015481288.1, WP_015480009.1, WP_038562364.1, WP_015480809.1, WP_255592674.1, WP_015480535.1, WP_148284802.1, WP_041383890.1, WP_015480692.1, WP_015480041.1, WP_238674649.1, WP_015481459.1, URQ62680.1, WP_015480836.1, WP_249994166.1, WP_015482036.1, WP_045473041.1, WP_015480643.1, WP_015481429.1, WP_015480310.1, WP_041383256.1, WP_015480777.1, WP_137091732.1, WP_008240751.1, WP_041384022.1, WP_249995568.1, WP_186990459.1, WP_068207967.1, WP_137089706.1, WP_015481491.1, WP_015480291.1, WP_015479864.1, WP_238559141.1, WP_015481966.1, WP_015480705.1, WP_041383562.1, WP_149568791.1, WP_309552485.1, WP_015481888.1, WP_015481905.1, WP_041383956.1, WP_129601820.1, WP_070237860.1, WP_070237201.1, WP_249993291.1, ALU76120.1, WP_015481596.1, WP_015480915.1, WP_013870374.1, WP_015480557.1, WP_094998095.1, WP_066317749.1, WP_015481832.1, WP_117883942.1, WP_015482062.1, WP_041383352.1, WP_014032692.1, WP_070393193.1, WP_015480997.1, WP_129601959.1, WP_044638406.1, WP_117883462.1, WP_015480962.1, WP_013454431.1, WP_250722694.1, WP_015480959.1, WP_102757624.1, WP_015481780.1, WP_015479844.1, WP_015482371.1, WP_015480295.1, WP_316983796.1, ALU74025.1, WP_015481107.1, WP_157359342.1, WP_015482170.1, WP_015480017.1, WP_015482091.1, WP_015481320.1, WP_015480812.1, WP_302044887.1, WP_163421324.1, WP_307899149.1, WP_015481747.1, WP_289195636.1, ALU73896.1, WP_011708104.1, WP_238674478.1, WP_175402770.1, WP_015481661.1, WP_158651281.1, WP_013995302.1, ALU74928.1, WP_015481998.1, WP_070236927.1, WP_015480933.1, WP_015480139.1, WP_041384047.1, WP_013751202.1, WP_148232775.1, WP_015481644.1, WP_015480564.1, WP_015481505.1, WP_142783957.1, WP_015481322.1, WP_054726277.1, WP_307899945.1, WP_068826832.1, WP_316984198.1, WP_068824247.1, WP_015481403.1, WP_228850490.1, WP_042492505.1, WP_015480762.1, WP_068209761.1, WP_249996815.1, WP_015481968.1, WP_069796983.1, WP_210758613.1, WP_068828006.1, WP_015481170.1, WP_245529660.1, WP_015482201.1, WP_152662357.1, WP_238675740.1, WP_238559160.1, WP_015480320.1, WP_024099277.1, WP_289196359.1, WP_015480715.1, WP_015481813.1, WP_015479896.1, WP_015481788.1, WP_093980674.1, WP_086931841.1, WP_015481283.1, WP_015480752.1, WP_119048977.1, WP_249992689.1, WP_114902785.1, WP_093980179.1, WP_302045776.1, WP_068205927.1, WP_015480793.1, WP_076697730.1, WP_015480316.1, WP_015480249.1, WP_284684296.1, WP_015480600.1, WP_015480176.1, WP_015480278.1, WP_015481430.1, WP_076701241.1, WP_015481017.1, WP_015481169.1, WP_015481625.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 1:00:54.304994
+                                                                               Gene functions ...............................: 3,713 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,560 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,713
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_64_verified.tsv
+PASS : 20100430_Bin_64 | 3713 annotations
+                                                                               Gene functions ...............................: 3,752 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,576 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,752
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_65_1_verified.tsv
+PASS : 20100430_Bin_65_1 | 3752 annotations
+                                                                               Gene functions ...............................: 4,468 function calls from 3 sources (COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY) for 1,915 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_FUNCTION, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,468
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100430_Bin_64__20100430_Bin_65_1__20100430_Bin_66_1/20100430_Bin_66_1_verified.tsv
+PASS : 20100430_Bin_66_1 | 4468 annotations
+LOT TERMINE : 59.69 min
+
+=== LOT 5/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_100.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1939 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 86 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_100.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_70_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1985 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 149 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_70_1.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100504_Bin_96.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2542 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 76 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_96.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmphd95du9d
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmphd95du9d/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmphd95du9d/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1161 genes in your database
+that hit 724 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_233029216.1, WP_249995607.1, WP_015479848.1, WP_169816799.1, WP_015480836.1, WP_015479877.1, WP_062055298.1, WP_015480295.1, WP_015481100.1, WP_041383504.1, WP_052471197.1, WP_143379565.1, WP_015023749.1, WP_015481491.1, WP_015480523.1, WP_101017119.1, WP_225599839.1, WP_118501642.1, WP_111373551.1, WP_013995622.1, WP_015480727.1, WP_068207967.1, WP_015481430.1, WP_138851503.1, ALU75367.1, WP_015481122.1, WP_252158582.1, WP_015481888.1, WP_015480870.1, ALU74827.1, WP_289195545.1, ALU75989.1, WP_015481635.1, WP_096427864.1, ALU75585.1, WP_013549088.1, WP_076698258.1, WP_011711334.1, WP_238675740.1, WP_015753242.1, WP_117174323.1, WP_015481501.1, ALU76120.1, URQ62680.1, WP_015482360.1, WP_015480643.1, WP_240526659.1, WP_316984198.1, WP_070238024.1, WP_015479847.1, WP_015481671.1, ALU75564.1, WP_101018757.1, WP_015481296.1, WP_102754142.1, WP_041579781.1, WP_249996815.1, WP_015480041.1, WP_238559141.1, WP_041383956.1, WP_238559159.1, WP_197705649.1, WP_015481176.1, WP_038562364.1, WP_045469605.1, WP_289196360.1, WP_015481287.1, WP_015481661.1, WP_015480485.1, WP_168191336.1, WP_262507854.1, WP_015480030.1, WP_179243306.1, WP_101018229.1, WP_015479947.1, ALU73838.1, WP_070236838.1, WP_015481612.1, WP_015480451.1, ALU75512.1, WP_015480855.1, WP_238559143.1, WP_015481854.1, WP_015482388.1, WP_302044768.1, WP_015480312.1, WP_153267658.1, WP_102755650.1, WP_015481832.1, WP_307899963.1, WP_041383624.1, ALU74379.1, WP_015481557.1, WP_224931983.1, WP_101019189.1, WP_302043614.1, WP_164680080.1, WP_015481639.1, WP_070238039.1, WP_013552104.1, ALU73896.1, WP_015482206.1, ALU73903.1, WP_228850490.1, WP_013453392.1, WP_015481342.1, WP_163423239.1, WP_238673206.1, WP_015482021.1, WP_015480578.1, WP_015481389.1, WP_015480357.1, WP_015480777.1, WP_015481324.1, WP_066317749.1, WP_015482057.1, WP_068210403.1, WP_015482213.1, WP_015481976.1, WP_249993291.1, WP_015482354.1, WP_015480997.1, WP_015479867.1, WP_041383562.1, WP_070236343.1, ALU74069.1, WP_015480159.1, WP_013186352.1, WP_054731229.1, WP_015480791.1, WP_158651333.1, WP_015480760.1, WP_044001203.1, WP_015482124.1, WP_015023345.1, WP_041383370.1, WP_015480564.1, WP_317831645.1, WP_072984109.1, WP_015481644.1, WP_015481808.1, WP_015479940.1, WP_015481740.1, WP_015481961.1, WP_163421319.1, WP_015481679.1, WP_015480310.1, WP_015480745.1, WP_069796983.1, WP_015480242.1, WP_015481195.1, WP_015482085.1, WP_068206098.1, WP_015480651.1, WP_015481708.1, WP_101018819.1, WP_015480480.1, WP_129601959.1, ALU75483.1, WP_015480535.1, WP_067545193.1, ALU75901.1, WP_302044700.1, WP_015481294.1, WP_238674649.1, WP_015481747.1, WP_015479795.1, WP_114903651.1, WP_076702200.1, WP_015481092.1, WP_015480320.1, WP_171817169.1, WP_015479835.1, WP_289193929.1, WP_015481459.1, WP_015482091.1, WP_051058599.1, WP_015481322.1, WP_076701241.1, WP_015481067.1, WP_015481913.1, WP_044638726.1, WP_153266667.1, WP_240321148.1, WP_014032957.1, WP_015480250.1, WP_238675375.1, WP_015753251.1, WP_142786246.1, ALU75403.1, WP_041384022.1, WP_015479836.1, WP_015480370.1, WP_118502942.1, WP_015479871.1, WP_250629703.1, WP_042492505.1, WP_015481458.1, WP_015481465.1, ALU75974.1, WP_015480478.1, WP_015479934.1, WP_015480169.1, WP_015482170.1, WP_015481403.1, WP_101017112.1, WP_015482201.1, WP_015481320.1, WP_316983953.1, WP_049784059.1, WP_015481393.1, WP_138948749.1, WP_147405038.1, WP_248396939.1, ALU73894.1, WP_316983796.1, WP_169792337.1, WP_238673252.1, WP_070236657.1, ALU76006.1, WP_249995568.1, WP_137091732.1, ALU75397.1, WP_015480061.1, WP_015480511.1, WP_015481315.1, ALU74760.1, WP_015480962.1, WP_015479863.1, WP_015481596.1, WP_067147439.1, WP_015480021.1, WP_015482270.1, WP_015481409.1, WP_231850177.1, WP_015481682.1, WP_068211618.1, WP_015481094.1, WP_015479894.1, WP_102756346.1, WP_015480422.1, WP_015481978.1, WP_015360917.1, WP_138950825.1, WP_015479831.1, ALU74025.1, WP_146060629.1, ALU75088.1, WP_148284806.1, WP_015480316.1, WP_015481300.1, WP_015481509.1, WP_249995895.1, WP_015480840.1, WP_148232775.1, WP_102755394.1, WP_053975984.1, WP_015481855.1, WP_015481410.1, WP_163832192.1, WP_015482286.1, WP_015480915.1, WP_015481813.1, WP_252157388.1, WP_316984707.1, ALU74635.1, WP_148284820.1, WP_015481752.1, WP_013186143.1, WP_255592674.1, WP_015482263.1, WP_015480292.1, WP_255845380.1, WP_015481737.1, WP_015482145.1, WP_015482050.1, WP_015481357.1, WP_093980674.1, WP_015482289.1, WP_015480232.1, WP_013869812.1, WP_015481169.1, WP_138950868.1, WP_015482192.1, WP_015481988.1, WP_015480127.1, WP_041383273.1, WP_015480837.1, WP_015479865.1, WP_076378114.1, WP_302043108.1, WP_015481388.1, WP_041383244.1, WP_015480477.1, WP_015480078.1, WP_240575166.1, WP_240575171.1, WP_228853590.1, WP_015482082.1, WP_015480351.1, WP_246067781.1, WP_238559170.1, WP_015481107.1, WP_070237291.1, WP_019387616.1, WP_015482297.1, WP_228850957.1, WP_041383256.1, WP_238673176.1, WP_101017258.1, WP_316982482.1, WP_013552252.1, WP_178952729.1, WP_015482308.1, WP_117883462.1, WP_015482045.1, WP_015479932.1, WP_008767186.1, WP_015480290.1, WP_015480793.1, WP_014033939.1, WP_015481043.1, WP_015480762.1, WP_076932100.1, WP_015480852.1, WP_015481780.1, WP_013992109.1, WP_015481841.1, WP_070237940.1, WP_093978846.1, WP_307900968.1, WP_031443484.1, WP_238559160.1, WP_015480715.1, WP_013552292.1, WP_068826832.1, WP_238674478.1, WP_117176180.1, WP_015479873.1, WP_252158960.1, WP_160690383.1, WP_311937728.1, WP_143380366.1, WP_015480599.1, WP_015481924.1, WP_015482062.1, WP_015479844.1, WP_011921599.1, WP_015481237.1, WP_015480597.1, WP_144439129.1, WP_102994853.1, WP_008240522.1, WP_114902785.1, WP_138950648.1, WP_008240751.1, WP_233027808.1, WP_070235630.1, WP_249995584.1, WP_114904868.1, WP_148550739.1, WP_138950870.1, WP_102756877.1, WP_015480843.1, WP_309552485.1, WP_093980179.1, WP_015481944.1, WP_015480482.1, WP_015481637.1, WP_015481017.1, WP_015481423.1, WP_013995302.1, ALU73843.1, WP_015481483.1, WP_015480484.1, WP_015481416.1, WP_070237860.1, WP_015481993.1, WP_015480466.1, WP_015481625.1, WP_138952201.1, WP_245529660.1, WP_171817194.1, WP_015481533.1, WP_015482128.1, WP_015480692.1, WP_129604262.1, WP_045474071.1, ALU75926.1, ALU76097.1, WP_045468839.1, WP_015482036.1, WP_015480349.1, WP_062058597.1, WP_014032692.1, WP_015480769.1, WP_175402770.1, ALU74546.1, WP_289196359.1, WP_015480591.1, WP_148284795.1, ALU74855.1, WP_015481542.1, WP_106689075.1, WP_052647424.1, WP_238675197.1, WP_160223665.1, WP_015480418.1, WP_015479864.1, WP_015481956.1, WP_118503140.1, WP_138949730.1, WP_015480497.1, WP_015481526.1, WP_210758613.1, WP_015480017.1, WP_015480099.1, WP_051058576.1, WP_307899945.1, WP_043023749.1, WP_070235968.1, WP_015482159.1, WP_015480961.1, WP_015481604.1, WP_015481288.1, WP_015482405.1, WP_041384047.1, WP_068209769.1, WP_015480947.1, WP_015481350.1, WP_233031609.1, WP_045470511.1, WP_289195850.1, WP_015482373.1, WP_015480705.1, WP_186990459.1, WP_015481461.1, WP_015481297.1, WP_289195636.1, WP_015480710.1, WP_102757984.1, WP_307899149.1, WP_015480557.1, ALU75028.1, WP_015481170.1, WP_156772409.1, WP_079556196.1, ALU75661.1, WP_062545374.1, WP_252158094.1, WP_250722694.1, WP_015481788.1, WP_015481920.1, WP_045471298.1, WP_015480147.1, WP_142783957.1, WP_289193889.1, WP_114902137.1, WP_178952689.1, WP_015481291.1, WP_015481833.1, WP_179240523.1, WP_302043395.1, WP_041383787.1, WP_185956514.1, WP_138949826.1, WP_070238062.1, WP_015481313.1, WP_015481180.1, WP_249996537.1, WP_015479880.1, WP_068828006.1, WP_188223307.1, WP_242938038.1, WP_138948421.1, WP_015481611.1, WP_015482393.1, WP_070393193.1, WP_068827664.1, WP_015480291.1, WP_013868717.1, WP_238673227.1, WP_015480959.1, WP_066401318.1, WP_070238061.1, WP_015480455.1, WP_015480176.1, WP_015481966.1, WP_114904867.1, WP_102756554.1, WP_129605334.1, WP_015481792.1, WP_015482334.1, WP_013454431.1, WP_013868719.1, WP_015481505.1, WP_289194321.1, WP_015480079.1, WP_015481977.1, WP_240526851.1, WP_178952687.1, WP_121848166.1, WP_015481883.1, WP_052598864.1, WP_015482208.1, WP_157359342.1, WP_015481181.1, WP_015480773.1, WP_015481998.1, WP_013751202.1, WP_148284802.1, WP_015480283.1, WP_302044476.1, WP_041383700.1, ALU75302.1, WP_044638939.1, ALU75605.1, WP_015480019.1, WP_182411751.1, WP_163421324.1, WP_015481552.1, WP_138947934.1, WP_015480828.1, WP_111474646.1, WP_015480600.1, WP_191073016.1, WP_015480751.1, WP_070237233.1, ALU73923.1, WP_015481876.1, WP_015481428.1, WP_249996134.1, ALU75384.1, WP_084221580.1, WP_015479822.1, WP_070237820.1, WP_138952151.1, WP_102757439.1, WP_164678768.1, WP_015481580.1, WP_015481535.1, WP_068207111.1, WP_238559151.1, WP_015480801.1, WP_068827286.1, WP_015480576.1, WP_015482371.1, WP_102995596.1, WP_041383890.1, WP_015480194.1, WP_015481424.1, WP_178952709.1, WP_015480350.1, WP_015482202.1, WP_015480752.1, WP_015481061.1, WP_137089706.1, WP_015482083.1, WP_013870374.1, WP_015482125.1, WP_265165012.1, WP_163422804.1, UYP43812.1, WP_252158825.1, WP_163421298.1, WP_162447124.1, ALU75092.1, WP_068207767.1, WP_162880244.1, WP_086931841.1, WP_024099277.1, WP_013552635.1, WP_015482023.1, WP_289195878.1, WP_238673163.1, WP_015479787.1, WP_015480469.1, ALU75619.1, WP_316984706.1, WP_142785898.1, WP_041383352.1, WP_015481640.1, WP_255842523.1, WP_070237201.1, WP_015482151.1, ALU75468.1, WP_153268675.1, WP_119048977.1, WP_238673193.1, WP_197505833.1, WP_164679593.1, WP_014782260.1, WP_015481283.1, WP_045473501.1, WP_015480805.1, WP_041383354.1, WP_015481523.1, ALU74744.1, WP_117178127.1, WP_316983885.1, WP_052471137.1, WP_076698271.1, WP_015482035.1, WP_015480839.1, WP_015479900.1, WP_072984107.1, WP_015481004.1, WP_153266432.1, WP_015480641.1, WP_013686693.1, WP_015481602.1, WP_248396342.1, WP_068827332.1, WP_015480249.1, WP_015479903.1, WP_015480238.1, ALU75394.1, WP_076697730.1, WP_070236943.1, WP_130536611.1, WP_015479930.1, ALU73950.1, WP_013549089.1, WP_015481429.1, WP_015482316.1, WP_015479896.1, WP_015480111.1, WP_233027806.1, WP_015480009.1, WP_008767188.1, WP_014783306.1, WP_231961657.1, WP_138950112.1, WP_142783955.1, WP_121847414.1, ALU74372.1, WP_015481825.1, WP_158657110.1, WP_238673209.1, WP_015479849.1, WP_015480933.1, WP_015481968.1, WP_015482386.1, WP_041383323.1, WP_160689818.1, WP_015482207.1, WP_238675630.1, WP_015481905.1, WP_015481548.1, WP_079556195.1, WP_102757624.1, WP_015480218.1, WP_044638508.1, WP_068824628.1, WP_044638406.1, WP_163423584.1, ALU75020.1, WP_083769111.1, WP_302045776.1, WP_249994166.1, UXE67313.1, WP_142784293.1, WP_307901491.1, WP_015480371.1, WP_068205601.1, WP_178952669.1, ALU74928.1, WP_082832265.1, WP_249995618.1, WP_015481187.1, WP_068824247.1, WP_013995691.1, WP_015480809.1, WP_015481516.1, WP_015480798.1, WP_158865197.1, WP_237714671.1, WP_045473041.1, ALU74828.1, WP_068209761.1, WP_015482339.1, WP_102756597.1, WP_015480450.1, WP_070235709.1, WP_015480471.1, WP_106687677.1, WP_238673180.1, ALU75413.1, WP_117883942.1, WP_015481314.1, WP_015480812.1, WP_307900922.1, WP_015482258.1, WP_068205927.1, WP_070236869.1, WP_019386523.1, WP_284684296.1, WP_013551734.1, WP_015479951.1, WP_240526891.1, WP_015481462.1, WP_012499450.1, WP_015480792.1, WP_015480139.1, WP_070236927.1, WP_105216468.1, WP_262311174.1, WP_015482391.1, WP_015480146.1, WP_015480269.1, WP_015480097.1, WP_015481110.1, WP_118505880.1, ALU74443.1, WP_015480278.1, WP_015481371.1, WP_238673212.1, WP_015480385.1, WP_015482178.1, WP_070237248.1, WP_041383647.1, ALU75682.1, WP_015481621.1, WP_133590530.1
+
+                                                                               
+WARNING
+===============================================
+This is important. 1 hits for your genes that appeared in the proteins FASTA
+file from the NCBI had protein IDs that were not described in the CSV file from
+the NCBI that associates each protein ID with a COG function. That's OK if you
+don't care. But if you would like to take a look, anvi'o stored a report file
+for you at /tmp/tmpfk3_xgrm
+
+                                                                               
+✓ run_ncbi_cogs.py took 1:01:17.070827
+                                                                               Gene functions ...............................: 3,649 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,535 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,649
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_100_verified.tsv
+PASS : 20100504_Bin_100 | 3649 annotations
+                                                                               Gene functions ...............................: 3,714 function calls from 3 sources (COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY) for 1,560 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,714
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_70_1_verified.tsv
+PASS : 20100504_Bin_70_1 | 3714 annotations
+                                                                               Gene functions ...............................: 4,546 function calls from 3 sources (COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY) for 1,949 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_FUNCTION, COG24_PATHWAY, COG24_CATEGORY.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,546
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100504_Bin_100__20100504_Bin_70_1__20100504_Bin_96/20100504_Bin_96_verified.tsv
+PASS : 20100504_Bin_96 | 4546 annotations
+LOT TERMINE : 60.21 min
+
+=== LOT 6/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100511_Bin_62.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1951 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 174 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100511_Bin_62.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_111.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1902 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 86 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100518_Bin_111.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_42_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2318 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 131 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100518_Bin_42_1.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmp0mk1f0mn
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmp0mk1f0mn/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmp0mk1f0mn/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1064 genes in your database
+that hit 540 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_015481431.1, WP_015481813.1, WP_066401318.1, WP_015480798.1, WP_015481322.1, ALU75605.1, WP_228850948.1, WP_015480176.1, WP_311937728.1, WP_015481357.1, WP_015481416.1, WP_015480330.1, WP_238559159.1, WP_070238030.1, WP_101015296.1, WP_118501317.1, WP_015480320.1, WP_015480839.1, WP_068206418.1, WP_015482057.1, WP_015481621.1, WP_015480564.1, WP_252158320.1, WP_289195545.1, ALU75384.1, WP_068826832.1, WP_012407219.1, WP_015482128.1, WP_015481315.1, WP_015481966.1, WP_015480232.1, WP_015481808.1, WP_015480482.1, WP_015481509.1, ALU75682.1, WP_070237233.1, WP_015482192.1, WP_130536611.1, WP_101015289.1, WP_210758797.1, ALU74044.1, WP_015481523.1, WP_249993043.1, WP_008767188.1, WP_153268680.1, WP_249993291.1, WP_068210403.1, WP_015481978.1, WP_015129428.1, WP_101019075.1, WP_015481195.1, WP_015480111.1, WP_015480385.1, WP_015480805.1, WP_015480242.1, WP_231961657.1, WP_129605334.1, WP_179240162.1, WP_015479880.1, ALU73894.1, ALU75428.1, WP_160628598.1, WP_262507854.1, WP_142784653.1, WP_015481855.1, WP_015481428.1, ALU74069.1, WP_015480021.1, WP_011711334.1, WP_102756877.1, WP_249996815.1, WP_015480310.1, WP_015481924.1, WP_106687677.1, WP_105216363.1, WP_015479951.1, WP_316984109.1, WP_121847414.1, WP_142786409.1, WP_015482178.1, WP_248399577.1, WP_015479822.1, WP_051058599.1, WP_015480837.1, WP_015481832.1, WP_084221580.1, WP_249992950.1, WP_015481661.1, ALU75092.1, WP_015480278.1, WP_106688989.1, WP_015481004.1, WP_038562364.1, WP_013552292.1, WP_015480466.1, WP_101016918.1, WP_138952201.1, WP_015480350.1, WP_197705649.1, WP_041383354.1, WP_015481458.1, WP_045474747.1, WP_015481061.1, WP_015480760.1, WP_138949730.1, WP_015480751.1, WP_014679003.1, WP_102995202.1, WP_015481883.1, WP_238559151.1, WP_015481535.1, WP_015480947.1, WP_307900403.1, WP_014031869.1, WP_191073016.1, WP_041383323.1, WP_015480762.1, WP_015480777.1, ALU76120.1, WP_289196360.1, WP_070235709.1, WP_096431149.1, WP_015480097.1, WP_093979432.1, WP_041383273.1, WP_044001203.1, WP_070238024.1, WP_015479847.1, WP_015482297.1, WP_015481393.1, WP_015481297.1, WP_015482082.1, WP_237714671.1, ALU75020.1, WP_041383562.1, WP_015481328.1, WP_142784745.1, WP_015480269.1, WP_076702200.1, WP_289196359.1, WP_015482371.1, WP_015481920.1, WP_013869812.1, WP_166110580.1, WP_101016420.1, WP_245546018.1, WP_249995895.1, WP_014220402.1, WP_015479836.1, WP_138952334.1, WP_182308581.1, WP_015480484.1, WP_138950112.1, WP_162331286.1, WP_014032719.1, WP_015481708.1, WP_015481644.1, WP_015479831.1, WP_013751202.1, WP_015482286.1, WP_015480451.1, WP_015481604.1, WP_205722990.1, WP_015480643.1, WP_015481752.1, WP_144439149.1, WP_111474646.1, WP_162330809.1, WP_129604262.1, ALU74553.1, WP_012299894.1, WP_015481067.1, WP_041383352.1, WP_015481976.1, WP_015481718.1, WP_015480295.1, WP_015480238.1, WP_015480290.1, WP_118501642.1, WP_014031874.1, WP_062057334.1, WP_248396939.1, WP_015480041.1, WP_015480959.1, WP_015480578.1, WP_015479871.1, WP_249995886.1, WP_015480933.1, WP_153268681.1, WP_138950935.1, WP_041383956.1, WP_015481977.1, ALU74760.1, WP_197705597.1, WP_015482316.1, WP_015480591.1, WP_015481314.1, WP_093980179.1, ALU75926.1, WP_015480915.1, WP_015480792.1, WP_015479835.1, WP_015481829.1, WP_015481542.1, WP_238673770.1, WP_255842991.1, WP_316983796.1, WP_015481679.1, ALU74855.1, WP_015482213.1, WP_015480710.1, WP_302043395.1, WP_139067331.1, WP_070237522.1, WP_015481552.1, WP_015480017.1, WP_013992109.1, WP_015480146.1, WP_163421651.1, WP_070237248.1, WP_013552635.1, WP_015479844.1, WP_015480480.1, ALU74379.1, WP_246067781.1, WP_015480127.1, ALU73925.1, WP_242937567.1, WP_169792337.1, WP_106689075.1, WP_015481100.1, WP_102995596.1, WP_041383309.1, WP_142786377.1, WP_015482170.1, WP_171817194.1, WP_111373551.1, WP_011709470.1, WP_015481548.1, WP_015481640.1, WP_148284795.1, WP_015481432.1, WP_015480218.1, WP_223107993.1, WP_015482083.1, WP_114904867.1, WP_045470679.1, WP_228850939.1, WP_145957659.1, WP_114904868.1, WP_015482145.1, WP_302044700.1, WP_101019430.1, ALU75028.1, WP_015480312.1, WP_015481403.1, WP_041384022.1, WP_015480840.1, WP_015481557.1, WP_240526891.1, WP_015481602.1, WP_118502942.1, ALU73903.1, WP_015480836.1, WP_015481788.1, WP_067547704.1, WP_070237860.1, WP_015481187.1, WP_252158936.1, WP_015482339.1, WP_015481110.1, WP_289193929.1, WP_015481516.1, WP_015482289.1, WP_079556195.1, WP_015479873.1, WP_015482201.1, WP_302043614.1, WP_015481320.1, WP_068827664.1, WP_101017749.1, WP_143380567.1, ALU74635.1, WP_163832192.1, WP_015481747.1, WP_015481461.1, WP_255844092.1, WP_015480870.1, WP_067147439.1, WP_249992689.1, WP_238675237.1, WP_096431151.1, WP_015481313.1, WP_015481998.1, WP_015481956.1, WP_164678768.1, WP_252157967.1, WP_015480793.1, WP_015480469.1, WP_015481491.1, WP_041383256.1, WP_015482263.1, WP_015480692.1, WP_015480349.1, WP_045473041.1, WP_011921599.1, WP_015480030.1, WP_045469582.1, WP_015481294.1, WP_241420845.1, WP_015479896.1, WP_015480283.1, ALU73950.1, WP_114902785.1, WP_015481961.1, WP_015481905.1, WP_015481612.1, WP_171817169.1, WP_307900968.1, WP_015480019.1, WP_118504774.1, WP_252158960.1, WP_015481287.1, WP_160223665.1, WP_044638726.1, WP_015481483.1, WP_143380040.1, WP_138851503.1, WP_015480809.1, WP_015481682.1, WP_238559160.1, WP_015480471.1, WP_233782162.1, WP_015024373.1, WP_013552104.1, WP_240571862.1, WP_015480791.1, WP_008586465.1, ALU75302.1, WP_013454431.1, WP_015481968.1, WP_015480727.1, WP_240571861.1, WP_015482045.1, WP_249997409.1, WP_015481388.1, WP_015481429.1, ALU76097.1, WP_015481462.1, WP_041383624.1, WP_013453392.1, WP_015480147.1, WP_015481854.1, WP_102757770.1, WP_093978846.1, WP_316982482.1, WP_148284820.1, WP_015479894.1, WP_068827332.1, WP_041579781.1, WP_252158527.1, WP_101017692.1, WP_284688379.1, WP_015482393.1, ALU75974.1, WP_302044028.1, WP_015482405.1, WP_015482125.1, WP_015479947.1, WP_129603627.1, WP_015479930.1, ALU74928.1, WP_015481737.1, WP_015481740.1, WP_015481181.1, WP_015479865.1, WP_302206581.1, WP_015481094.1, WP_015479863.1, WP_014783306.1, WP_129603209.1, ALU75817.1, WP_223107447.1, WP_252157388.1, WP_261450138.1, WP_238674649.1, WP_138948749.1, WP_015482353.1, WP_015479900.1, ALU74443.1, WP_232001396.1, WP_015480641.1, WP_015481825.1, WP_015482202.1, WP_101016756.1, WP_011710456.1, WP_041383500.1, WP_053975984.1, WP_015482258.1, WP_015479934.1, WP_015360917.1, WP_015482354.1, WP_015482334.1, WP_015480422.1, WP_015481580.1, WP_015481505.1, WP_015480079.1, WP_015481780.1, ALU75901.1, ALU73843.1, WP_068547714.1, WP_015023937.1, WP_238559143.1, WP_307901062.1, WP_015480078.1, WP_015480843.1, WP_070236343.1, WP_007017305.1, WP_179240503.1, WP_249995892.1, WP_114903651.1, WP_015480169.1, ALU75367.1, WP_157359342.1, WP_068824628.1, WP_014032692.1, WP_015481459.1, WP_015480529.1, WP_015481841.1, WP_068824564.1, WP_015480523.1, WP_015480961.1, WP_015481092.1, WP_012845274.1, WP_044637609.1, WP_015482308.1, WP_015481423.1, WP_015482343.1, ALU75585.1, WP_015481888.1, WP_015482411.1, WP_014031872.1, ALU74025.1, WP_015480099.1, WP_240575166.1, WP_015480773.1, WP_015481283.1, WP_068206098.1, WP_015480455.1, WP_101017983.1, WP_015480061.1, WP_015481792.1, WP_015481300.1, WP_015481533.1, WP_248400306.1, WP_252158715.1, WP_015481017.1, WP_015480962.1, WP_015480316.1, WP_015480351.1, WP_118503140.1, ALU75299.1, WP_015480801.1, WP_013870374.1, WP_302045191.1, WP_148550739.1, ALU73896.1, WP_153268675.1, WP_289195181.1, WP_015482159.1, WP_015481671.1, WP_015480139.1, WP_015481324.1, WP_015481107.1, WP_070235573.1, WP_015480752.1, WP_015481291.1, WP_015480511.1, WP_139067277.1, WP_238559170.1, WP_015480812.1, WP_129601818.1, WP_015479877.1, WP_015479864.1, WP_015480250.1, WP_019386523.1, WP_015481833.1, ALU75636.1, WP_289195878.1, WP_015481288.1, WP_015480769.1, WP_012022939.1, WP_015482207.1, WP_302044768.1, WP_015482270.1, WP_015480997.1, WP_316983953.1, WP_231850177.1, ALU73838.1, WP_011043882.1, WP_117176180.1, WP_015481176.1, WP_041383504.1, WP_238675630.1, WP_008767186.1, WP_015482373.1, WP_062055298.1, WP_238559141.1, WP_015481993.1, ALU75394.1, WP_015482021.1, WP_015481122.1, WP_015481389.1, UXE67313.1, WP_014782260.1, WP_015481611.1, WP_158297925.1, WP_101018757.1, WP_252157581.1, WP_015481180.1, WP_015479940.1, WP_015481625.1, WP_082832265.1, WP_015481424.1, ALU76006.1, WP_160689818.1, WP_316982133.1, WP_015481465.1, WP_013552911.1, WP_041383787.1, WP_015481876.1, WP_068207111.1, WP_015481169.1, WP_117883942.1, WP_015481944.1, WP_163421341.1, WP_015480249.1, WP_079556196.1, WP_015480371.1, WP_052471270.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 0:29:50.229521
+                                                                               Gene functions ...............................: 3,689 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,548 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,689
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100511_Bin_62_verified.tsv
+PASS : 20100511_Bin_62 | 3689 annotations
+                                                                               Gene functions ...............................: 3,571 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,501 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,571
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100518_Bin_111_verified.tsv
+PASS : 20100518_Bin_111 | 3571 annotations
+                                                                               Gene functions ...............................: 4,278 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,823 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 4,278
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100511_Bin_62__20100518_Bin_111__20100518_Bin_42_1/20100518_Bin_42_1_verified.tsv
+PASS : 20100518_Bin_42_1 | 4278 annotations
+LOT TERMINE : 29.90 min
+
+=== LOT 7/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20100518_Bin_59.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2142 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 285 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20100518_Bin_59.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20110428_Bin_126_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2055 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 33 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20110428_Bin_126_1.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20110506_Bin_86_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1943 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 67 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20110506_Bin_86_1.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmp827irfbc
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 
+                                                                               Search results ...............................: /tmp/tmp827irfbc/diamond-search-results.txt
+                                                                               
+DIAMOND VIEW
+===============================================
+                                                                               Diamond  tabular output file .................: /tmp/tmp827irfbc/diamond-search-results.txt
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+WARNING
+===============================================
+Well. Your COGs were successfully added to the database, but there were some
+things anvi'o brushed off under the rug. There were 1028 genes in your database
+that hit 525 protein IDs in NCBIs COGs database, but those protein IDs were not
+described in the table that associates protein IDs to COG IDs. Our manual
+inspections before suggested that these hits are usually matching to very poorly
+described functions that are not mature enough to warrant a new COG id, or to be
+associated with an existing one. While that is our interpretation, we may be
+totally wrong, and we welcome you to double-check these. Here are the offending
+protein IDs if you would like to dig deeper:
+
+                                                                               WP_015481924.1, WP_015481679.1, WP_041295796.1, WP_015481625.1, WP_138851503.1, WP_015481357.1, WP_015363331.1, WP_067543137.1, WP_148284820.1, WP_015480218.1, WP_015481313.1, WP_045473041.1, WP_015480320.1, ALU74025.1, WP_262507854.1, WP_070238039.1, WP_015481644.1, WP_015481602.1, WP_015480843.1, WP_015481661.1, WP_228853590.1, WP_041383624.1, WP_044637515.1, WP_011708345.1, WP_041383700.1, WP_015481388.1, WP_015482128.1, WP_015481978.1, WP_012547956.1, WP_015480809.1, WP_143380040.1, WP_013868719.1, WP_148284795.1, WP_015482021.1, WP_013536813.1, WP_015480643.1, WP_250629703.1, WP_302043395.1, WP_316984707.1, WP_046310068.1, WP_015480828.1, WP_015480471.1, WP_015481429.1, WP_013073274.1, WP_041383956.1, WP_015482263.1, WP_015479848.1, WP_015482207.1, WP_012023900.1, WP_015479947.1, ALU74760.1, ALU75028.1, WP_238559151.1, WP_015480097.1, WP_015481288.1, WP_015481944.1, ALU74546.1, WP_008240751.1, WP_238673252.1, WP_015481403.1, WP_194269470.1, WP_008240522.1, WP_015482170.1, WP_015481187.1, WP_015481036.1, WP_233027806.1, ALU76120.1, WP_015482371.1, WP_144439129.1, WP_106687677.1, WP_015481409.1, URQ62680.1, WP_015481291.1, ALU75384.1, WP_068827812.1, WP_068207967.1, ALU75976.1, WP_148550739.1, WP_257499171.1, WP_015481389.1, WP_015480242.1, WP_041579781.1, WP_015480961.1, ALU75780.1, WP_252157491.1, WP_015480947.1, WP_015480295.1, WP_015479880.1, WP_130539358.1, WP_238559143.1, WP_015480591.1, WP_015481788.1, WP_138949407.1, WP_015481061.1, WP_015481180.1, WP_015480915.1, WP_015480523.1, WP_015482353.1, WP_015480385.1, WP_076702200.1, WP_015481920.1, WP_015482082.1, WP_307899963.1, WP_101015349.1, WP_041383504.1, WP_015479831.1, ALU74553.1, WP_068207111.1, WP_138947934.1, WP_015482083.1, WP_015480451.1, WP_015482343.1, ALU73843.1, WP_070237860.1, WP_187340032.1, WP_070237940.1, WP_289195878.1, WP_163421324.1, WP_284685480.1, WP_015481961.1, WP_015480959.1, ALU75483.1, WP_015481535.1, WP_015480837.1, WP_233029428.1, ALU74316.1, WP_105217316.1, WP_096432664.1, WP_015482202.1, WP_197505833.1, WP_015480745.1, WP_142786071.1, WP_015480269.1, WP_231854791.1, WP_015481107.1, WP_013610489.1, WP_015479836.1, WP_015480316.1, WP_041383352.1, WP_179240162.1, WP_015480578.1, WP_013549089.1, WP_015480836.1, ALU75092.1, WP_015481423.1, WP_252157967.1, WP_015480278.1, WP_316982482.1, WP_015480777.1, WP_015481320.1, WP_015481491.1, WP_015481956.1, WP_129605334.1, WP_118502942.1, WP_066317749.1, WP_045469605.1, WP_068211618.1, WP_062055298.1, WP_248395753.1, WP_015481780.1, WP_102757439.1, WP_228850939.1, WP_070236343.1, WP_015479863.1, WP_015480030.1, WP_015481483.1, WP_096429402.1, WP_013994467.1, WP_015481297.1, WP_052598864.1, WP_070237820.1, WP_015480357.1, WP_316982682.1, ALU73925.1, WP_252158582.1, WP_015481092.1, WP_129601820.1, WP_015481993.1, WP_101019075.1, WP_015481459.1, WP_068206363.1, WP_015481428.1, WP_070236943.1, WP_015479930.1, WP_015481542.1, WP_008767186.1, ALU75585.1, WP_045470511.1, WP_015481671.1, WP_015482035.1, WP_083769111.1, WP_316983885.1, WP_015480791.1, WP_015480641.1, WP_015480310.1, WP_070237233.1, WP_015479835.1, WP_316984706.1, WP_013453392.1, WP_069797367.1, WP_084221580.1, WP_142785518.1, ALU75605.1, WP_015481283.1, WP_163423373.1, WP_053975984.1, WP_233029216.1, WP_015481792.1, AQS41759.1, WP_068206361.1, WP_013995691.1, WP_015481883.1, WP_015481966.1, WP_316982553.1, WP_015481998.1, WP_015480933.1, WP_302043614.1, ALU75619.1, WP_070237590.1, WP_197505858.1, WP_015481976.1, WP_015481740.1, WP_015481841.1, WP_101017258.1, WP_015481808.1, WP_015482213.1, WP_015480485.1, WP_015480484.1, WP_015481621.1, WP_152662357.1, WP_015481324.1, ALU76124.1, WP_163422220.1, WP_015482057.1, WP_042492505.1, ALU74372.1, WP_015480349.1, WP_015481122.1, WP_138950868.1, WP_015481557.1, WP_012022939.1, WP_145758328.1, WP_148232775.1, WP_015781217.1, WP_015481968.1, WP_015482145.1, WP_015479865.1, WP_070236869.1, WP_066401318.1, WP_015481300.1, WP_171817194.1, WP_240526891.1, ALU74928.1, WP_117178127.1, WP_138852393.1, WP_129602359.1, WP_138948749.1, WP_015480330.1, WP_015481533.1, WP_015481169.1, WP_221930758.1, WP_255845380.1, WP_102756321.1, WP_015482316.1, WP_205723167.1, WP_015481004.1, WP_289195545.1, WP_008767188.1, WP_274150952.1, WP_249995732.1, WP_015481458.1, WP_015481017.1, WP_015481314.1, WP_041384022.1, WP_166110580.1, WP_015481322.1, WP_015480312.1, WP_252158825.1, WP_024099277.1, WP_015481833.1, ADB38351.1, WP_070235630.1, WP_013687431.1, WP_160689818.1, UXE66106.1, WP_015480751.1, ALU73838.1, WP_015481505.1, WP_114904709.1, WP_015481176.1, WP_012420228.1, ALU75302.1, WP_158651333.1, ALU75974.1, WP_255843689.1, WP_015480139.1, WP_015481195.1, WP_015481067.1, WP_160690383.1, WP_015482270.1, WP_015480597.1, WP_101019189.1, ALU73896.1, WP_013995655.1, WP_140222269.1, WP_015480169.1, WP_049784059.1, WP_302044700.1, WP_289194370.1, WP_015753397.1, WP_015480469.1, WP_186990459.1, ALU74069.1, WP_093978846.1, WP_015482354.1, WP_245529660.1, WP_013869812.1, WP_015482286.1, WP_015481100.1, WP_013279049.1, WP_015753230.1, WP_015479934.1, WP_015481752.1, WP_223107993.1, WP_013751963.1, ALU74855.1, WP_015481416.1, WP_114904867.1, WP_111373551.1, WP_014033939.1, WP_015481287.1, WP_041383282.1, WP_015674306.1, WP_164679593.1, WP_079556195.1, WP_041383415.1, WP_045468839.1, WP_015482178.1, WP_316982552.1, WP_118501642.1, WP_045474404.1, WP_041383562.1, WP_252158715.1, WP_252158235.1, WP_013552635.1, WP_015481855.1, WP_223107447.1, WP_114903651.1, WP_054731229.1, WP_015480760.1, WP_015481509.1, WP_015482201.1, WP_015480962.1, WP_068827664.1, WP_156772409.1, WP_070393193.1, WP_015481393.1, WP_015480159.1, WP_015480839.1, ALU73903.1, WP_070237248.1, WP_142785012.1, WP_015480078.1, WP_015481611.1, WP_015481682.1, WP_252158960.1, WP_015481094.1, WP_066316869.1, WP_015481888.1, WP_070236657.1, WP_014781559.1, WP_015482405.1, WP_147405038.1, WP_015481580.1, WP_015481516.1, WP_249992689.1, WP_102754142.1, WP_015481604.1, WP_015480232.1, WP_015479849.1, WP_015480769.1, WP_289195636.1, WP_015480147.1, WP_289196366.1, WP_070236927.1, WP_015480466.1, WP_015480710.1, WP_117174323.1, WP_013552104.1, WP_130540336.1, WP_117174164.1, ALU73894.1, WP_015481181.1, WP_101020027.1, WP_015481462.1, WP_013549088.1, WP_101018757.1, WP_142786409.1, WP_015481876.1, WP_041383323.1, WP_041383273.1, WP_252157388.1, WP_066311934.1, WP_015481854.1, WP_015479951.1, WP_015480422.1, WP_307900132.1, WP_068826832.1, ALU76006.1, WP_041383354.1, WP_307900401.1, WP_015480482.1, WP_015481465.1, WP_015480773.1, WP_111371970.1, WP_015479822.1, WP_015480812.1, ALU75926.1, WP_015479894.1, ALU74379.1, WP_041383787.1, WP_015482190.1, WP_015481825.1, WP_015480727.1, WP_015480283.1, WP_015481635.1, WP_015479900.1, WP_013868717.1, UXE67225.1, WP_191073016.1, WP_013926107.1, WP_238559160.1, WP_015481612.1, WP_117176180.1, ALU75901.1, WP_015480350.1, WP_067148695.1, WP_015481832.1, WP_015480480.1, WP_015481813.1, WP_163421319.1, WP_238559141.1, WP_015482373.1, WP_015481294.1, WP_015479873.1, WP_015480840.1, WP_014781867.1, WP_015480019.1, ALU76097.1, WP_233031609.1, BCG63929.1, WP_012023084.1, WP_015481110.1, WP_015479903.1, WP_041383244.1, WP_015480061.1, WP_114904868.1, WP_015481977.1, WP_015480111.1, WP_044001203.1, WP_238559159.1, WP_013751202.1, WP_015480041.1, WP_210758000.1, WP_015360917.1, WP_240526659.1, WP_138950075.1, WP_015482393.1, WP_015482125.1, WP_130536611.1, WP_015480752.1, WP_043023749.1, WP_045472229.1, WP_233027808.1, WP_068546847.1, WP_015482339.1, WP_163423823.1, WP_015480351.1, WP_013870946.1, WP_107036494.1, ALU73950.1, WP_015479871.1, WP_079556196.1, WP_015482192.1, WP_114902460.1, WP_249996815.1, ALU75367.1, WP_011711334.1, WP_015480021.1, WP_015480099.1, WP_015480870.1, WP_015481548.1, WP_070235709.1, WP_015481461.1, WP_015480127.1, WP_015482258.1, WP_041383256.1, WP_185956514.1, WP_240575166.1, WP_015482297.1, WP_302044476.1, WP_114902785.1, WP_205720797.1, WP_138950825.1, WP_015481640.1, WP_015480371.1, WP_062052851.1, WP_158657110.1, WP_138952201.1, ALU75391.1, WP_015482045.1, WP_015479877.1, WP_252158094.1, WP_044638726.1, WP_015481315.1, WP_015481737.1, WP_015480146.1, WP_171817163.1, ALU75088.1, ALU74443.1, WP_015481747.1, WP_015479896.1, WP_015481424.1, WP_015479844.1, WP_240573297.1
+
+                                                                               
+✓ run_ncbi_cogs.py took 0:16:04.876804
+                                                                               Gene functions ...............................: 3,900 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,648 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,900
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20100518_Bin_59_verified.tsv
+PASS : 20100518_Bin_59 | 3900 annotations
+                                                                               Gene functions ...............................: 3,723 function calls from 3 sources (COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION) for 1,567 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,723
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20110428_Bin_126_1_verified.tsv
+PASS : 20110428_Bin_126_1 | 3723 annotations
+                                                                               Gene functions ...............................: 3,622 function calls from 3 sources (COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION) for 1,524 unique gene calls have been added to the contigs database.
+                                                                               Annotation sources ...........................: COG24_PATHWAY, COG24_CATEGORY, COG24_FUNCTION.
+                                                                               Requested sources ............................: COG24_FUNCTION, COG24_CATEGORY, COG24_PATHWAY.
+                                                                               Number of functions reported .................: 3,622
+                                                                               Output file ..................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20100518_Bin_59__20110428_Bin_126_1__20110506_Bin_86_1/20110506_Bin_86_1_verified.tsv
+PASS : 20110506_Bin_86_1 | 3622 annotations
+LOT TERMINE : 16.51 min
+
+=== LOT 8/15 ===
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20110509_Bin_92.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1972 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 61 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20110509_Bin_92__20110512_Bin_48__20110512_Bin_60/20110509_Bin_92.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20110512_Bin_48.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 1839 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 267 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20110509_Bin_92__20110512_Bin_48__20110512_Bin_60/20110512_Bin_48.faa
+                                                                               Contigs DB ...................................: Initialized: /root/polaribacter-pangenome/03_contigs_db/20110512_Bin_60.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2475 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 173 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /root/polaribacter-pangenome/08_functional_annotation/COG/global_batches/batch_20110509_Bin_92__20110512_Bin_48__20110512_Bin_60/20110512_Bin_60.faa
+                                                                               COG version ..................................: COG24
+                                                                               COG data source ..............................: The anvi'o default.
+                                                                               COG base directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the COG24 version of NCBI COGs. We
+recommend citing the following reference for this database when you publish your
+findings : Galperin et al. 2025 (https://doi.org/10.1093/nar/gkae983)
+
+                                                                               COG data directory ...........................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/COG/COG24
+                                                                               Searching with ...............................: diamond
+                                                                               Directory to store temporary files ...........: /tmp/tmpfu0j4v_k
+                                                                               Directory will be removed after the run ......: True
+                                                                               
+DIAMOND BLASTP
+===============================================
+                                                                               Additional params for blastp .................: 

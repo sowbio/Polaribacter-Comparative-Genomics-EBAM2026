@@ -1,0 +1,27 @@
+==================================================
+WP5.02A - INPUT VALIDATION
+==================================================
+Proteins: 106541
+Genomes: 48
+FASTA and protein mapping: identical IDs
+WP5.02A: PASS
+Database validated: CAZy.dmnd
+Database validated: dbCAN.hmm
+Database validated: dbCAN-sub.hmm
+==================================================
+WP5.02B - SOFTWARE AND MEMORY VALIDATION
+==================================================
+5.2.9
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       2.3Gi       209Mi       3.1Mi       3.5Gi       3.5Gi
+Swap:          4.0Gi       3.8Mi       4.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   91G  865G  10% /
+WP5.02B: PASS
+==================================================
+WP5.02C - DBCAN ANNOTATION
+==================================================
+Start: Wed Dec 23 17:07:53 CET 2026
+Threads: 4
+Methods: diamond,hmm,dbCANsub
+Memory mode: large

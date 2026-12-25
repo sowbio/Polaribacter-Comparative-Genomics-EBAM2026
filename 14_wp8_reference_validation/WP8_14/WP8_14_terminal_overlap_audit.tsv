@@ -1,0 +1,4 @@
+genome	contig_A	contig_B	reference_gap_bp	reference_projected_overlap_bp	exact_terminal_overlap_bp	near_terminal_overlap_bp	near_terminal_mismatches	near_terminal_identity_pct	candidate_junction_supported
+G20100413_Bin_64	NODE_707_length_31405_cov_3.54696	NODE_1443_length_18362_cov_3.33461	-38	38	42	0			False
+G20100413_Bin_64	NODE_1443_length_18362_cov_3.33461	NODE_5027_length_7294_cov_3.33996	-130	130	0	0			False
+G20110506_Bin_86_1	NODE_467_length_41404_cov_7.51437	NODE_234_length_59158_cov_7.54297	-444	444	0	0			False

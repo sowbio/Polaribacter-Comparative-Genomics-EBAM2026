@@ -1,0 +1,63 @@
+20100330_Bin_63           |  1560/ 2026 |  77.00% |  3700 annotations | PASS
+20100408_Bin_74           |  1975/ 2571 |  76.82% |  4622 annotations | PASS
+20100408_Bin_85_1         |  1565/ 2023 |  77.36% |  3715 annotations | PASS
+20100413_Bin_59           |  1981/ 2568 |  77.14% |  4626 annotations | PASS
+20100413_Bin_64           |  1600/ 2211 |  72.37% |  3801 annotations | PASS
+20100420_Bin_25           |  1577/ 2002 |  78.77% |  3748 annotations | PASS
+20100420_Bin_62_1         |  1954/ 2520 |  77.54% |  4566 annotations | PASS
+20100423_Bin_30           |  1492/ 1889 |  78.98% |  3537 annotations | PASS
+20100423_Bin_63           |  1974/ 2559 |  77.14% |  4610 annotations | PASS
+20100430_Bin_64           |  1560/ 1961 |  79.55% |  3713 annotations | PASS
+20100430_Bin_65_1         |  1576/ 2025 |  77.83% |  3752 annotations | PASS
+20100430_Bin_66_1         |  1915/ 2487 |  77.00% |  4468 annotations | PASS
+20100504_Bin_100          |  1535/ 1939 |  79.16% |  3649 annotations | PASS
+20100504_Bin_70_1         |  1560/ 1985 |  78.59% |  3714 annotations | PASS
+20100504_Bin_96           |  1949/ 2542 |  76.67% |  4546 annotations | PASS
+20100511_Bin_60           |  1630/ 2115 |  77.07% |  3867 annotations | PASS
+20100511_Bin_62           |  1548/ 1951 |  79.34% |  3689 annotations | PASS
+20100518_Bin_111          |  1501/ 1902 |  78.92% |  3571 annotations | PASS
+20100518_Bin_42_1         |  1823/ 2318 |  78.65% |  4278 annotations | PASS
+20100518_Bin_59           |  1648/ 2142 |  76.94% |  3900 annotations | PASS
+20110428_Bin_126_1        |  1567/ 2055 |  76.25% |  3723 annotations | PASS
+20110506_Bin_86_1         |  1524/ 1943 |  78.44% |  3622 annotations | PASS
+20110509_Bin_30_1         |  1702/ 2145 |  79.35% |  4031 annotations | PASS
+20110509_Bin_92           |  1524/ 1972 |  77.28% |  3607 annotations | PASS
+20110512_Bin_48           |  1437/ 1839 |  78.14% |  3399 annotations | PASS
+20110512_Bin_60           |  1958/ 2475 |  79.11% |  4596 annotations | PASS
+20110512_Bin_84_1         |  1533/ 1998 |  76.73% |  3592 annotations | PASS
+20110516_Bin_15_1         |  1628/ 2142 |  76.00% |  3856 annotations | PASS
+20110516_Bin_82           |  1529/ 1939 |  78.86% |  3634 annotations | PASS
+20110519_Bin_30_1         |  1291/ 1586 |  81.40% |  3083 annotations | PASS
+20110519_Bin_54           |  1699/ 2204 |  77.09% |  4008 annotations | PASS
+20110519_Bin_97           |  1512/ 1942 |  77.86% |  3601 annotations | PASS
+20110523_Bin_132          |  1506/ 1923 |  78.32% |  3588 annotations | PASS
+20110523_Bin_54_1         |  1292/ 1618 |  79.85% |  3072 annotations | PASS
+20110530_Bin_44_1         |  1595/ 1993 |  80.03% |  3806 annotations | PASS
+20120426_Bin_74_1         |  1800/ 2345 |  76.76% |  4223 annotations | PASS
+20120503_Bin_22_2         |  1542/ 1963 |  78.55% |  3649 annotations | PASS
+20120503_Bin_35_1         |  1559/ 1971 |  79.10% |  3707 annotations | PASS
+20120510_Bin_20_2         |  1467/ 1821 |  80.56% |  3439 annotations | PASS
+20120524_Bin_96_2         |  1524/ 1931 |  78.92% |  3622 annotations | PASS
+20120607_Bin_88_1         |  1488/ 1862 |  79.91% |  3549 annotations | PASS
+Hel1_33_49                |  2006/ 2608 |  76.92% |  4681 annotations | PASS
+Hel1_33_78                |  2101/ 2804 |  74.93% |  4871 annotations | PASS
+Hel1_33_96                |  2031/ 2672 |  76.01% |  4725 annotations | PASS
+Hel1_85                   |  2428/ 3428 |  70.83% |  5598 annotations | PASS
+Hel1_88                   |  2416/ 3428 |  70.48% |  5548 annotations | PASS
+KT15                      |  2076/ 2797 |  74.22% |  4821 annotations | PASS
+KT25b                     |  2473/ 3401 |  72.71% |  5662 annotations | PASS
+
+========== BILAN GLOBAL COG24 ==========
+Genomes verifies       : 48
+Genomes PASS           : 48/48
+Proteines totales      : 106541
+Genes annotes          : 82131
+Genes non annotes      : 24410
+Annotations totales    : 193385
+Couverture globale     : 77.09%
+COG24_FUNCTION         : 82131
+COG24_CATEGORY         : 82131
+COG24_PATHWAY          : 29123
+Fichier                : /root/polaribacter-pangenome/08_functional_annotation/COG/COG24_global_audit.tsv
+
+PASS : COG24 GLOBAL AUDIT

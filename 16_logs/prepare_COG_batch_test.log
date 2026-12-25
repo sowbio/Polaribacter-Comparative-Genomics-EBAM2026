@@ -1,0 +1,12 @@
+20110509_Bin_30_1: 2145 proteins | IDs 0-2144 | PASS
+20120524_Bin_96_2: 1931 proteins | IDs 2145-4075 | PASS
+20100511_Bin_60: 2115 proteins | IDs 4076-6190 | PASS
+
+=== VALIDATION ===
+Genomes : 3
+Proteines : 6191
+Identifiants uniques : 6191
+Correspondances : 6191
+FASTA : 08_functional_annotation/COG/batch_test/batch_3_genomes.faa
+Mapping : 08_functional_annotation/COG/batch_test/gene_id_mapping.tsv
+PASS : BATCH FASTA PREPARED

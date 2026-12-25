@@ -1,0 +1,18 @@
+========== INPUT VALIDATION ==========
+Input genomes: 48/48
+Genome identifiers: UNIQUE
+GENOMES.db identifiers: IDENTICAL
+
+Original clade labels:
+2-a           11
+1-a            9
+3-a            9
+3-b            6
+1-b            5
+2-b            4
+unassigned     4
+Name: clade, dtype: int64
+Traceback (most recent call last):
+  File "/root/polaribacter-pangenome/15_scripts/prepare_pan_metadata.py", line 201, in <module>
+    assert data["Genome_type"].value_counts().to_dict() == {
+AssertionError

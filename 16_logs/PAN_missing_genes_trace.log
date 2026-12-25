@@ -1,0 +1,57 @@
+========== FASTA AUDIT ==========
+
+File: combined-aas.fa
+hash6c94e1d4_1742 : 1
+hash6c94e1d4_1746 : 1
+
+File: combined-aas.fa.unique
+hash6c94e1d4_1742 : 1
+hash6c94e1d4_1746 : 1
+
+========== DEDUPLICATION AUDIT ==========
+Target: hash6c94e1d4_1742
+Representative: hash6c94e1d4_1742
+Members: hash6c94e1d4_1742
+Target: hash6c94e1d4_1746
+Representative: hash6c94e1d4_1746
+Members: hash6c94e1d4_1746
+
+========== DIAMOND AUDIT ==========
+
+File: diamond-search-results.txt.unique
+Target: hash6c94e1d4_1742
+Search ID: hash6c94e1d4_1742
+Total hits: 0
+Self hits: 0
+Example: NONE
+Target: hash6c94e1d4_1746
+Search ID: hash6c94e1d4_1746
+Total hits: 0
+Self hits: 0
+Example: NONE
+
+File: diamond-search-results.txt
+Target: hash6c94e1d4_1742
+Search ID: hash6c94e1d4_1742
+Total hits: 0
+Self hits: 0
+Example: NONE
+Target: hash6c94e1d4_1746
+Search ID: hash6c94e1d4_1746
+Total hits: 0
+Self hits: 0
+Example: NONE
+
+========== MINBIT / MCL INPUT ==========
+hash6c94e1d4_1742 | Edges: 0
+hash6c94e1d4_1746 | Edges: 0
+
+========== MCL CLUSTERS ==========
+hash6c94e1d4_1742 | Memberships: 0
+hash6c94e1d4_1746 | Memberships: 0
+
+========== FINAL SUMMARY ==========
+hash6c94e1d4_1742 | Representative: hash6c94e1d4_1742 | MCL edges: 0 | MCL memberships: 0
+hash6c94e1d4_1746 | Representative: hash6c94e1d4_1746 | MCL edges: 0 | MCL memberships: 0
+
+TRACE AUDIT COMPLETED

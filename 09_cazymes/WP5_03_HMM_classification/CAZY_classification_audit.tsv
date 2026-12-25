@@ -1,0 +1,11 @@
+metric	value
+Input_proteins	106541
+Input_genomes	48
+Primary_HMM_proteins	3688
+Primary_HMM_families	138
+Concordant_proteins	3291
+Concordant_families	127
+All_candidate_proteins	4261
+Degradative_GH_PL_CE_proteins	2156
+DIAMOND	NOT_PERFORMED
+Unparsed_annotations	0

@@ -1,0 +1,229 @@
+gene_cluster_id	source	total_proteins	annotated_proteins	annotation_coverage_pct	distinct_accessions	consensus_accession	consensus_function	consensus_support	agreement_annotated_pct	support_all_proteins_pct	consensus_status
+GC_00000434	COG24_FUNCTION	48	48	100.000000	1	COG2151	Metal-sulfur cluster biosynthetic enzyme, includes PaaD subunit of phenylacetate degradation complex (PaaD) (PDB:1UWD) (PUBMED:16997993;9748275)	48	100.000000	100.000000	Unanimous
+GC_00000434	COG24_CATEGORY	48	48	100.000000	1	O	Posttranslational modification, protein turnover, chaperones	48	100.000000	100.000000	Unanimous
+GC_00000434	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000436	COG24_FUNCTION	48	48	100.000000	1	COG0385	Predicted Na+-dependent transporter YfeH (YfeH) (PDB:4N7X) (PUBMED:21175741)	48	100.000000	100.000000	Unanimous
+GC_00000436	COG24_CATEGORY	48	48	100.000000	1	R	General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000436	KOfam	48	48	100.000000	1	K03453	bile acid:Na+ symporter, BASS family	48	100.000000	100.000000	Unanimous
+GC_00000437	COG24_FUNCTION	48	48	100.000000	1	COG1051	ADP-ribose pyrophosphatase YjhB, NUDIX family (YjhB) (PDB:3GZ5)	48	100.000000	100.000000	Unanimous
+GC_00000437	COG24_CATEGORY	48	48	100.000000	1	F	Nucleotide transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000437	KOfam	48	1	2.083333	1	K03574	8-oxo-dGTP diphosphatase [EC:3.6.1.55]	1	100.000000	2.083333	Unanimous
+GC_00000438	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000438	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000438	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000439	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000439	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000439	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000440	COG24_FUNCTION	48	48	100.000000	1	COG0858	Ribosome-binding factor RbfA (RbfA) (PDB:1JOS)	48	100.000000	100.000000	Unanimous
+GC_00000440	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000440	KOfam	48	48	100.000000	1	K02834	ribosome-binding factor A	48	100.000000	100.000000	Unanimous
+GC_00000441	COG24_FUNCTION	48	48	100.000000	1	COG2065	Pyrimidine operon attenuation protein PyrR/uracil phosphoribosyltransferase (PyrR) (PDB:1A3C)	48	100.000000	100.000000	Unanimous
+GC_00000441	COG24_CATEGORY	48	48	100.000000	1	F	Nucleotide transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000441	KOfam	48	48	100.000000	1	K02825	pyrimidine operon attenuation protein / uracil phosphoribosyltransferase [EC:2.4.2.9]	48	100.000000	100.000000	Unanimous
+GC_00000442	COG24_FUNCTION	48	48	100.000000	1	COG1024	Enoyl-CoA hydratase/carnithine racemase (CaiD) (PDB:1DCI)	48	100.000000	100.000000	Unanimous
+GC_00000442	COG24_CATEGORY	48	48	100.000000	1	I	Lipid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000442	KOfam	48	47	97.916667	1	K01715	enoyl-CoA hydratase [EC:4.2.1.17]	47	100.000000	97.916667	Unanimous
+GC_00000444	COG24_FUNCTION	48	48	100.000000	1	COG0596	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase MenH/undecaprenyl monophosphate-sugar esterase UshA/YqjL (MenH) (PDB:4MYS) (PUBMED:12732651;20693992;39878533)	48	100.000000	100.000000	Unanimous
+GC_00000444	COG24_CATEGORY	48	48	100.000000	1	H!!!R	Coenzyme transport and metabolism!!!General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000444	KOfam	48	38	79.166667	1	K05714	2-hydroxy-6-oxonona-2,4-dienedioate hydrolase [EC:3.7.1.14]	38	100.000000	79.166667	Unanimous
+GC_00000446	COG24_FUNCTION	48	48	100.000000	1	COG1120	ABC-type cobalamin/Fe3+-siderophores transport system, ATPase component (FepC) (PDB:2NQ2)	48	100.000000	100.000000	Unanimous
+GC_00000446	COG24_CATEGORY	48	48	100.000000	1	P!!!H	Inorganic ion transport and metabolism!!!Coenzyme transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000446	KOfam	48	46	95.833333	1	K02013	iron complex transport system ATP-binding protein [EC:7.2.2.-]	46	100.000000	95.833333	Unanimous
+GC_00000449	COG24_FUNCTION	48	48	100.000000	1	COG2062	Phosphohistidine phosphatase SixA (SixA) (PDB:1UJB)	48	100.000000	100.000000	Unanimous
+GC_00000449	COG24_CATEGORY	48	48	100.000000	1	T	Signal transduction mechanisms	48	100.000000	100.000000	Unanimous
+GC_00000449	KOfam	48	48	100.000000	1	K08296	phosphohistidine phosphatase [EC:3.1.3.-]	48	100.000000	100.000000	Unanimous
+GC_00000450	COG24_FUNCTION	48	48	100.000000	1	COG4445	tRNA A37 isopentenyl-2-thiomethyl-A-37 hydroxylase MiaE (MiaE) (PDB:2ITB) (PUBMED:17910062;32785618)	48	100.000000	100.000000	Unanimous
+GC_00000450	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000450	KOfam	48	48	100.000000	1	K06169	tRNA 2-(methylsulfanyl)-N6-isopentenyladenosine37 hydroxylase [EC:1.14.99.69]	48	100.000000	100.000000	Unanimous
+GC_00000453	COG24_FUNCTION	48	48	100.000000	1	COG0009	tRNA A37 threonylcarbamoyladenosine synthetase subunit TsaC/SUA5/YrdC (TsaC) (PDB:1HRU) (PUBMED:19287007;21775474;36362385;38187591)	48	100.000000	100.000000	Unanimous
+GC_00000453	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000453	KOfam	48	48	100.000000	1	K07566	L-threonylcarbamoyladenylate synthase [EC:2.7.7.87]	48	100.000000	100.000000	Unanimous
+GC_00000454	COG24_FUNCTION	48	48	100.000000	1	COG0629	Single-stranded DNA-binding protein (Ssb) (PDB:1EQQ)	48	100.000000	100.000000	Unanimous
+GC_00000454	COG24_CATEGORY	48	48	100.000000	1	L	Replication, recombination and repair	48	100.000000	100.000000	Unanimous
+GC_00000454	KOfam	48	48	100.000000	1	K03111	single-strand DNA-binding protein	48	100.000000	100.000000	Unanimous
+GC_00000456	COG24_FUNCTION	48	48	100.000000	1	COG0659	Sulfate permease or related transporter, MFS superfamily, contains STAS domain (SUL1) (PDB:3NY7)	48	100.000000	100.000000	Unanimous
+GC_00000456	COG24_CATEGORY	48	48	100.000000	1	P	Inorganic ion transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000456	KOfam	48	48	100.000000	1	K03321	sulfate permease, SulP family	48	100.000000	100.000000	Unanimous
+GC_00000457	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000457	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000457	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000458	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000458	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000458	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000460	COG24_FUNCTION	48	48	100.000000	1	COG1238	Membrane protein YqaA involved in indium extrusion, DedA family, contains VTT domain (YgaA) (PUBMED:34925279)	48	100.000000	100.000000	Unanimous
+GC_00000460	COG24_CATEGORY	48	48	100.000000	1	P!!!V	Inorganic ion transport and metabolism!!!Defense mechanisms	48	100.000000	100.000000	Unanimous
+GC_00000460	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000462	COG24_FUNCTION	48	48	100.000000	1	COG1664	Cytoskeletal protein CcmA, bactofilin family (CcmA) (PDB:2N3D)	48	100.000000	100.000000	Unanimous
+GC_00000462	COG24_CATEGORY	48	48	100.000000	1	Z	Cytoskeleton	48	100.000000	100.000000	Unanimous
+GC_00000462	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000465	COG24_FUNCTION	48	48	100.000000	1	COG1788	Acyl CoA:acetate/3-ketoacid CoA transferase, alpha subunit (AtoD) (PDB:1K6D)	48	100.000000	100.000000	Unanimous
+GC_00000465	COG24_CATEGORY	48	48	100.000000	1	I	Lipid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000465	KOfam	48	48	100.000000	1	K01028	3-oxoacid CoA-transferase subunit A [EC:2.8.3.5]	48	100.000000	100.000000	Unanimous
+GC_00000467	COG24_FUNCTION	48	48	100.000000	1	COG5608	Dessication stress tolerance protein, LEA/WHy domain (LEA) (PUBMED:15598830;29802195)	48	100.000000	100.000000	Unanimous
+GC_00000467	COG24_CATEGORY	48	48	100.000000	1	V	Defense mechanisms	48	100.000000	100.000000	Unanimous
+GC_00000467	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000468	COG24_FUNCTION	48	48	100.000000	1	COG0607	Rhodanese-related sulfurtransferase (PspE) (PDB:1TQ1)	48	100.000000	100.000000	Unanimous
+GC_00000468	COG24_CATEGORY	48	48	100.000000	1	P	Inorganic ion transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000468	KOfam	48	48	100.000000	1	K03972	phage shock protein E	48	100.000000	100.000000	Unanimous
+GC_00000469	COG24_FUNCTION	48	48	100.000000	1	COG3491	Isopenicillin N synthase and related dioxygenases (PcbC) (PDB:1BK0)	48	100.000000	100.000000	Unanimous
+GC_00000469	COG24_CATEGORY	48	48	100.000000	1	Q	Secondary metabolites biosynthesis, transport and catabolism	48	100.000000	100.000000	Unanimous
+GC_00000469	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000470	COG24_FUNCTION	48	48	100.000000	1	COG0599	Uncharacterized conserved protein YurZ, alkylhydroperoxidase/carboxymuconolactone decarboxylase family (YurZ) (PDB:3BEY)	48	100.000000	100.000000	Unanimous
+GC_00000470	COG24_CATEGORY	48	48	100.000000	1	R	General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000470	KOfam	48	46	95.833333	1	K01607	4-carboxymuconolactone decarboxylase [EC:4.1.1.44]	46	100.000000	95.833333	Unanimous
+GC_00000473	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000473	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000473	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000474	COG24_FUNCTION	48	48	100.000000	1	COG1393	Arsenate reductase or related protein, glutaredoxin family (ArsC) (PDB:1I9D)	48	100.000000	100.000000	Unanimous
+GC_00000474	COG24_CATEGORY	48	48	100.000000	1	P	Inorganic ion transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000474	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000475	COG24_FUNCTION	48	48	100.000000	1	COG2824	Uncharacterized Zn-ribbon-containing protein (PhnA) (PDB:2AKK)	48	100.000000	100.000000	Unanimous
+GC_00000475	COG24_CATEGORY	48	48	100.000000	1	R	General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000475	KOfam	48	48	100.000000	1	K06193	protein PhnA	48	100.000000	100.000000	Unanimous
+GC_00000476	COG24_FUNCTION	48	47	97.916667	1	COG1519	3-deoxy-D-manno-octulosonic-acid transferase (KdtA) (PDB:2XCI)	47	100.000000	97.916667	Unanimous
+GC_00000476	COG24_CATEGORY	48	47	97.916667	1	M	Cell wall/membrane/envelope biogenesis	47	100.000000	97.916667	Unanimous
+GC_00000476	KOfam	48	47	97.916667	1	K02527	3-deoxy-D-manno-octulosonic-acid transferase [EC:2.4.99.12 2.4.99.13 2.4.99.14 2.4.99.15]	47	100.000000	97.916667	Unanimous
+GC_00000477	COG24_FUNCTION	48	48	100.000000	1	COG0745	DNA-binding response regulator, OmpR family, contains REC and winged-helix (wHTH) domain (OmpR) (PDB:1XHF)	48	100.000000	100.000000	Unanimous
+GC_00000477	COG24_CATEGORY	48	48	100.000000	1	T!!!K	Signal transduction mechanisms!!!Transcription	48	100.000000	100.000000	Unanimous
+GC_00000477	KOfam	48	26	54.166667	1	K03413	two-component system, chemotaxis family, chemotaxis protein CheY	26	100.000000	54.166667	Unanimous
+GC_00000484	COG24_FUNCTION	48	48	100.000000	1	COG3117	Lipopolysaccharide export system protein LptC (LptC) (PDB:3MY2) (PUBMED:29672978)	48	100.000000	100.000000	Unanimous
+GC_00000484	COG24_CATEGORY	48	48	100.000000	1	M	Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000484	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000488	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000488	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000488	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000492	COG24_FUNCTION	48	48	100.000000	1	COG1607	Acyl-CoA hydrolase (YciA) (PDB:5DM5)	48	100.000000	100.000000	Unanimous
+GC_00000492	COG24_CATEGORY	48	48	100.000000	1	I	Lipid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000492	KOfam	48	47	97.916667	1	K10806	acyl-CoA thioesterase YciA [EC:3.1.2.-]	47	100.000000	97.916667	Unanimous
+GC_00000494	COG24_FUNCTION	48	48	100.000000	1	COG2967	Uncharacterized conserved protein ApaG affecting Mg2+/Co2+ transport (ApaG) (PDB:1TZA)	48	100.000000	100.000000	Unanimous
+GC_00000494	COG24_CATEGORY	48	48	100.000000	1	P	Inorganic ion transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000494	KOfam	48	48	100.000000	1	K06195	ApaG protein	48	100.000000	100.000000	Unanimous
+GC_00000499	COG24_FUNCTION	48	48	100.000000	1	COG2091	Phosphopantetheinyl transferase (Sfp) (PDB:1QR0)	48	100.000000	100.000000	Unanimous
+GC_00000499	COG24_CATEGORY	48	48	100.000000	1	H	Coenzyme transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000499	KOfam	48	47	97.916667	1	K06133	4'-phosphopantetheinyl transferase [EC:2.7.8.-]	47	100.000000	97.916667	Unanimous
+GC_00000500	COG24_FUNCTION	48	48	100.000000	1	COG2919	Cell division protein FtsB (FtsB) (PDB:4IFF)	48	100.000000	100.000000	Unanimous
+GC_00000500	COG24_CATEGORY	48	48	100.000000	1	D	Cell cycle control, cell division, chromosome partitioning	48	100.000000	100.000000	Unanimous
+GC_00000500	KOfam	48	47	97.916667	1	K13052	cell division protein DivIC	47	100.000000	97.916667	Unanimous
+GC_00000501	COG24_FUNCTION	48	48	100.000000	1	COG0229	Peptide methionine sulfoxide reductase MsrB (MsrB) (PDB:1L1D)	48	100.000000	100.000000	Unanimous
+GC_00000501	COG24_CATEGORY	48	48	100.000000	1	O	Posttranslational modification, protein turnover, chaperones	48	100.000000	100.000000	Unanimous
+GC_00000501	KOfam	48	48	100.000000	1	K07305	peptide-methionine (R)-S-oxide reductase [EC:1.8.4.12]	48	100.000000	100.000000	Unanimous
+GC_00000504	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000504	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000504	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000507	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000507	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000507	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000509	COG24_FUNCTION	48	48	100.000000	1	COG0849	Cell division ATPase FtsA (FtsA) (PDB:3WT0)	48	100.000000	100.000000	Unanimous
+GC_00000509	COG24_CATEGORY	48	48	100.000000	1	D	Cell cycle control, cell division, chromosome partitioning	48	100.000000	100.000000	Unanimous
+GC_00000509	KOfam	48	48	100.000000	1	K03590	cell division protein FtsA	48	100.000000	100.000000	Unanimous
+GC_00000514	COG24_FUNCTION	48	48	100.000000	1	COG1272	Progestin and AdipoQ receptors (PAQRs) homolog, hemolysin III family (YqfA) (PDB:6KS0) (PUBMED:35285724)	48	100.000000	100.000000	Unanimous
+GC_00000514	COG24_CATEGORY	48	48	100.000000	1	U	Intracellular trafficking, secretion, and vesicular transport	48	100.000000	100.000000	Unanimous
+GC_00000514	KOfam	48	48	100.000000	1	K11068	hemolysin III	48	100.000000	100.000000	Unanimous
+GC_00000523	COG24_FUNCTION	48	48	100.000000	1	COG4105	Outer membrane protein assembly factor BamD, BamD/ComL family (BamD) (PDB:2YHC)	48	100.000000	100.000000	Unanimous
+GC_00000523	COG24_CATEGORY	48	48	100.000000	1	M	Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000523	KOfam	48	48	100.000000	1	K05807	outer membrane protein assembly factor BamD	48	100.000000	100.000000	Unanimous
+GC_00000528	COG24_FUNCTION	48	48	100.000000	1	COG0218	GTP-binding protein EngB required for normal cell division (EngB) (PDB:5UCV)	48	100.000000	100.000000	Unanimous
+GC_00000528	COG24_CATEGORY	48	48	100.000000	1	D	Cell cycle control, cell division, chromosome partitioning	48	100.000000	100.000000	Unanimous
+GC_00000528	KOfam	48	48	100.000000	1	K03978	GTP-binding protein	48	100.000000	100.000000	Unanimous
+GC_00000530	COG24_FUNCTION	48	48	100.000000	1	COG1240	vWFA (von Willebrand factor type A) domain of Mg and Co chelatases (ChlD)	48	100.000000	100.000000	Unanimous
+GC_00000530	COG24_CATEGORY	48	48	100.000000	1	P	Inorganic ion transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000530	KOfam	48	48	100.000000	1	K07114	Ca-activated chloride channel homolog	48	100.000000	100.000000	Unanimous
+GC_00000531	COG24_FUNCTION	48	48	100.000000	1	COG3911	Predicted ATPase	48	100.000000	100.000000	Unanimous
+GC_00000531	COG24_CATEGORY	48	48	100.000000	1	R	General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000531	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000534	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000534	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000534	KOfam	48	48	100.000000	1	K03075	preprotein translocase subunit SecG	48	100.000000	100.000000	Unanimous
+GC_00000538	COG24_FUNCTION	48	48	100.000000	1	COG0624	Acetylornithine deacetylase/Succinyl-diaminopimelate desuccinylase or related deacylase (ArgE) (PDB:1CG2)	48	100.000000	100.000000	Unanimous
+GC_00000538	COG24_CATEGORY	48	48	100.000000	1	E	Amino acid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000538	KOfam	48	44	91.666667	1	K01438	acetylornithine deacetylase [EC:3.5.1.16]	44	100.000000	91.666667	Unanimous
+GC_00000539	COG24_FUNCTION	48	48	100.000000	1	COG0564	Pseudouridine synthase RluA, 23S rRNA- or tRNA-specific (RluA) (PDB:2I82)	48	100.000000	100.000000	Unanimous
+GC_00000539	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000539	KOfam	48	48	100.000000	1	K06180	23S rRNA pseudouridine1911/1915/1917 synthase [EC:5.4.99.23]	48	100.000000	100.000000	Unanimous
+GC_00000540	COG24_FUNCTION	48	48	100.000000	1	COG3201	Nicotinamide riboside transporter PnuC (PnuC) (PDB:4QTN)	48	100.000000	100.000000	Unanimous
+GC_00000540	COG24_CATEGORY	48	48	100.000000	1	H	Coenzyme transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000540	KOfam	48	48	100.000000	1	K03811	nicotinamide mononucleotide transporter	48	100.000000	100.000000	Unanimous
+GC_00000545	COG24_FUNCTION	48	48	100.000000	1	COG0259	Pyridoxine/pyridoxamine 5'-phosphate oxidase (PdxH) (PDB:1CI0)	48	100.000000	100.000000	Unanimous
+GC_00000545	COG24_CATEGORY	48	48	100.000000	1	H	Coenzyme transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000545	KOfam	48	48	100.000000	1	K00275	pyridoxamine 5'-phosphate oxidase [EC:1.4.3.5]	48	100.000000	100.000000	Unanimous
+GC_00000549	COG24_FUNCTION	48	48	100.000000	1	COG1975	Molybdoenzyme maturation factor PaoD (Mo cofactor insertion), XdhC/CoxF family (XdhC) (PDB:2WE7) (PUBMED:24498065)	48	100.000000	100.000000	Unanimous
+GC_00000549	COG24_CATEGORY	48	48	100.000000	1	O	Posttranslational modification, protein turnover, chaperones	48	100.000000	100.000000	Unanimous
+GC_00000549	KOfam	48	48	100.000000	1	K07402	xanthine dehydrogenase accessory factor	48	100.000000	100.000000	Unanimous
+GC_00000550	COG24_FUNCTION	48	48	100.000000	1	COG0180	Tryptophanyl-tRNA synthetase (TrpS) (PDB:3N9I)	48	100.000000	100.000000	Unanimous
+GC_00000550	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000550	KOfam	48	48	100.000000	1	K01867	tryptophanyl-tRNA synthetase [EC:6.1.1.2]	48	100.000000	100.000000	Unanimous
+GC_00000553	COG24_FUNCTION	48	48	100.000000	1	COG0703	Shikimate kinase (AroK) (PDB:1E6C)	48	100.000000	100.000000	Unanimous
+GC_00000553	COG24_CATEGORY	48	48	100.000000	1	E	Amino acid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000553	KOfam	48	48	100.000000	1	K00891	shikimate kinase [EC:2.7.1.71]	48	100.000000	100.000000	Unanimous
+GC_00000554	COG24_FUNCTION	48	48	100.000000	1	COG5000	Signal transduction histidine kinase NtrY involved in nitrogen fixation and metabolism regulation (NtrY)	48	100.000000	100.000000	Unanimous
+GC_00000554	COG24_CATEGORY	48	48	100.000000	1	T	Signal transduction mechanisms	48	100.000000	100.000000	Unanimous
+GC_00000554	KOfam	48	48	100.000000	1	K13598	two-component system, NtrC family, nitrogen regulation sensor histidine kinase NtrY [EC:2.7.13.3]	48	100.000000	100.000000	Unanimous
+GC_00000558	COG24_FUNCTION	48	48	100.000000	1	COG0327!!!COG3323	Putative GTP cyclohydrolase 1 type 2, NIF3 family (NIF3) (PDB:3SY1) (PUBMED:24435797;26385509)!!!PII-like insert in the global regulator YqfO, YbgI/NIF3 family (YqfO) (PDB:2GX8) (PUBMED:17187687;34906218)	48	100.000000	100.000000	Unanimous
+GC_00000558	COG24_CATEGORY	48	48	100.000000	1	H!!!R	Coenzyme transport and metabolism!!!General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000558	KOfam	48	44	91.666667	1	K22391	GTP cyclohydrolase I [EC:3.5.4.16]	44	100.000000	91.666667	Unanimous
+GC_00000565	COG24_FUNCTION	48	48	100.000000	1	COG0566	tRNA G18 (ribose-2'-O)-methylase SpoU (SpoU) (PDB:1GZ0)	48	100.000000	100.000000	Unanimous
+GC_00000565	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000565	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000568	COG24_FUNCTION	48	48	100.000000	1	COG1186	Protein chain release factor PrfB (PrfB) (PDB:1GQE)	48	100.000000	100.000000	Unanimous
+GC_00000568	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000568	KOfam	48	48	100.000000	1	K15034	ribosome-associated protein	48	100.000000	100.000000	Unanimous
+GC_00000576	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000576	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000576	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000577	COG24_FUNCTION	48	48	100.000000	1	COG0023	Translation initiation factor 1 (eIF-1/SUI1) (SUI1) (PDB:1D1R)	48	100.000000	100.000000	Unanimous
+GC_00000577	COG24_CATEGORY	48	48	100.000000	1	J	Translation, ribosomal structure and biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000577	KOfam	48	45	93.750000	1	K03113	translation initiation factor 1	45	100.000000	93.750000	Unanimous
+GC_00000578	COG24_FUNCTION	48	48	100.000000	1	COG0739	Murein endopeptidase or hydrolase activator MepM/NlpD, contains LysM domain (NlpD) (PDB:2GU1)	48	100.000000	100.000000	Unanimous
+GC_00000578	COG24_CATEGORY	48	48	100.000000	1	M	Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000578	KOfam	48	46	95.833333	1	K19304	murein DD-endopeptidase [EC:3.4.24.-]	46	100.000000	95.833333	Unanimous
+GC_00000579	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000579	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000579	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000582	COG24_FUNCTION	48	48	100.000000	1	COG0329	4-hydroxy-tetrahydrodipicolinate synthase/N-acetylneuraminate lyase (DapA) (PDB:2R91) (PUBMED:27574185)	48	100.000000	100.000000	Unanimous
+GC_00000582	COG24_CATEGORY	48	48	100.000000	1	E!!!M	Amino acid transport and metabolism!!!Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000582	KOfam	48	48	100.000000	1	K01714	4-hydroxy-tetrahydrodipicolinate synthase [EC:4.3.3.7]	48	100.000000	100.000000	Unanimous
+GC_00000585	COG24_FUNCTION	48	48	100.000000	1	COG0463	Glycosyltransferase involved in cell wall bisynthesis (WcaA) (PDB:5MLZ)	48	100.000000	100.000000	Unanimous
+GC_00000585	COG24_CATEGORY	48	48	100.000000	1	M	Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000585	KOfam	48	48	100.000000	1	K00721	dolichol-phosphate mannosyltransferase [EC:2.4.1.83]	48	100.000000	100.000000	Unanimous
+GC_00000593	COG24_FUNCTION	48	48	100.000000	1	COG3358	Uncharacterized conserved protein, DUF1684 family (PDB:2LNU)	48	100.000000	100.000000	Unanimous
+GC_00000593	COG24_CATEGORY	48	48	100.000000	1	S	Function unknown	48	100.000000	100.000000	Unanimous
+GC_00000593	KOfam	48	48	100.000000	1	K09164	uncharacterized protein	48	100.000000	100.000000	Unanimous
+GC_00000597	COG24_FUNCTION	48	48	100.000000	1	COG1480	Cyclic di-AMP-specific phosphodiesterase PgpH, HD superfamily (PgpH) (PUBMED:25583510)	48	100.000000	100.000000	Unanimous
+GC_00000597	COG24_CATEGORY	48	48	100.000000	1	T	Signal transduction mechanisms	48	100.000000	100.000000	Unanimous
+GC_00000597	KOfam	48	46	95.833333	1	K07037	cyclic-di-AMP phosphodiesterase PgpH [EC:3.1.4.-]	46	100.000000	95.833333	Unanimous
+GC_00000598	COG24_FUNCTION	48	48	100.000000	1	COG0322	Excinuclease UvrABC, nuclease subunit (UvrC) (PDB:2NRT) (PUBMED:24513124)	48	100.000000	100.000000	Unanimous
+GC_00000598	COG24_CATEGORY	48	48	100.000000	1	L	Replication, recombination and repair	48	100.000000	100.000000	Unanimous
+GC_00000598	KOfam	48	48	100.000000	1	K03703	excinuclease ABC subunit C	48	100.000000	100.000000	Unanimous
+GC_00000603	COG24_FUNCTION	48	48	100.000000	1	COG0204	1-acyl-sn-glycerol-3-phosphate acyltransferase (PlsC) (PDB:1IUQ)	48	100.000000	100.000000	Unanimous
+GC_00000603	COG24_CATEGORY	48	48	100.000000	1	I	Lipid transport and metabolism	48	100.000000	100.000000	Unanimous
+GC_00000603	KOfam	48	48	100.000000	1	K00655	1-acyl-sn-glycerol-3-phosphate acyltransferase [EC:2.3.1.51]	48	100.000000	100.000000	Unanimous
+GC_00000604	COG24_FUNCTION	48	48	100.000000	1	COG0537	Purine nucleoside phosphoramidase/Ap4A hydrolase, histidine triade (HIT) family (HinT) (PDB:1AV5) (PUBMED:20934431)	48	100.000000	100.000000	Unanimous
+GC_00000604	COG24_CATEGORY	48	48	100.000000	1	F!!!R	Nucleotide transport and metabolism!!!General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000604	KOfam	48	48	100.000000	1	K02503	histidine triad (HIT) family protein [EC:3.9.1.-]	48	100.000000	100.000000	Unanimous
+GC_00000606	COG24_FUNCTION	48	48	100.000000	1	COG0714	MoxR-like ATPase, includes components of a predicted archaeal secretion system (MMP0363) (PDB:2R44) (PUBMED:22491058;25583072)	48	100.000000	100.000000	Unanimous
+GC_00000606	COG24_CATEGORY	48	48	100.000000	1	R	General function prediction only	48	100.000000	100.000000	Unanimous
+GC_00000606	KOfam	48	48	100.000000	1	K03924	MoxR-like ATPase [EC:3.6.3.-]	48	100.000000	100.000000	Unanimous
+GC_00000608	COG24_FUNCTION	48	48	100.000000	1	COG2366	Acyl-homoserine lactone (AHL) acylase PvdQ (PvdQ) (PDB:4HST)	48	100.000000	100.000000	Unanimous
+GC_00000608	COG24_CATEGORY	48	48	100.000000	1	Q	Secondary metabolites biosynthesis, transport and catabolism	48	100.000000	100.000000	Unanimous
+GC_00000608	KOfam	48	48	100.000000	1	K01434	penicillin G amidase [EC:3.5.1.11]	48	100.000000	100.000000	Unanimous
+GC_00000609	COG24_FUNCTION	48	48	100.000000	1	COG0451	Nucleoside-diphosphate-sugar epimerase (WcaG) (PDB:2X4G)	48	100.000000	100.000000	Unanimous
+GC_00000609	COG24_CATEGORY	48	48	100.000000	1	M	Cell wall/membrane/envelope biogenesis	48	100.000000	100.000000	Unanimous
+GC_00000609	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000610	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000610	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000610	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000613	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000613	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000613	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000617	COG24_FUNCTION	48	48	100.000000	1	COG0708	Exonuclease III (XthA) (PDB:1AKO)	48	100.000000	100.000000	Unanimous
+GC_00000617	COG24_CATEGORY	48	48	100.000000	1	L	Replication, recombination and repair	48	100.000000	100.000000	Unanimous
+GC_00000617	KOfam	48	48	100.000000	1	K01142	exodeoxyribonuclease III [EC:3.1.11.2]	48	100.000000	100.000000	Unanimous
+GC_00000619	COG24_FUNCTION	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000619	COG24_CATEGORY	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000619	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000623	COG24_FUNCTION	48	48	100.000000	1	COG0457!!!COG5010	Tetratricopeptide (TPR) repeat (TPR) (PDB:3AS4)!!!Flp/Tad pilus assembly pilotin TadD, contains TPR repeats (TadD) (PDB:3WXX) (PUBMED:12010986)	48	100.000000	100.000000	Unanimous
+GC_00000623	COG24_CATEGORY	48	48	100.000000	1	R!!!W	General function prediction only!!!Extracellular structures	48	100.000000	100.000000	Unanimous
+GC_00000623	KOfam	48	0	0.000000	0			0		0.000000	Unannotated
+GC_00000637	COG24_FUNCTION	48	48	100.000000	1	COG4365	Putative cysteine ligase BshC/YllA (bacillithiol biosynthesis) (BshC) (PDB:4WBD) (PUBMED:20308541;25496067)	48	100.000000	100.000000	Unanimous
+GC_00000637	COG24_CATEGORY	48	48	100.000000	1	Q	Secondary metabolites biosynthesis, transport and catabolism	48	100.000000	100.000000	Unanimous
+GC_00000637	KOfam	48	48	100.000000	1	K22136	bacillithiol synthase	48	100.000000	100.000000	Unanimous

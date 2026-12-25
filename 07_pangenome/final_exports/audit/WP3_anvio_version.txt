@@ -1,0 +1,14 @@
+                                                                               Anvi'o .......................................: eunice (v9)
+                                                                               Python .......................................: 3.10.18
+
+                                                                               Profile database .............................: 40
+                                                                               Contigs database .............................: 24
+                                                                               Pan database .................................: 21
+                                                                               Genome data storage ..........................: 7
+                                                                               Structure database ...........................: 2
+                                                                               Metabolic modules database ...................: 4
+                                                                               tRNA-seq database ............................: 2
+                                                                               Genes database ...............................: 6
+                                                                               Auxiliary data storage .......................: 2
+                                                                               Workflow configurations ......................: 4
+

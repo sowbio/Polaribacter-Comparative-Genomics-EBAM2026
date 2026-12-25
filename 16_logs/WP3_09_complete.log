@@ -1,0 +1,176 @@
+
+======================================================================
+WP3.09A - INPUT VALIDATION
+======================================================================
+           dataset  clustering  genomes  pangenome_clusters  core_strict
+         Global_48      Global       48                9312          270
+       Filtered_43      Global       43                9127          415
+         Strict_27      Global       27                8375          916
+       MAG_only_41      Global       41                5872          285
+   MAG_filtered_36      Global       36                5668          431
+     MAG_strict_20      Global       20                4879          950
+Assigned_clades_44      Global       44                6151          285
+         Clade_1-a Independent        9                3134          762
+         Clade_1-b Independent        5                2213         1411
+         Clade_2-a Independent       11                2390         1258
+         Clade_2-b Independent        4                2020         1688
+         Clade_3-a Independent        9                2945         2301
+         Clade_3-b Independent        6                2612         1382
+EXPORT: RARE_dataset_inventory.tsv | 13 rows
+PASS : WP3.09A
+
+======================================================================
+WP3.09B/C/D - RAREFACTION
+======================================================================
+Global_48: 48 genomes | 9312 clusters | 1000 permutations | PASS
+Filtered_43: 43 genomes | 9127 clusters | 1000 permutations | PASS
+Strict_27: 27 genomes | 8375 clusters | 1000 permutations | PASS
+MAG_only_41: 41 genomes | 5872 clusters | 1000 permutations | PASS
+MAG_filtered_36: 36 genomes | 5668 clusters | 1000 permutations | PASS
+MAG_strict_20: 20 genomes | 4879 clusters | 1000 permutations | PASS
+Assigned_clades_44: 44 genomes | 6151 clusters | 1000 permutations | PASS
+Clade_1-a: 9 genomes | 3134 clusters | 1000 permutations | PASS
+Clade_1-b: 5 genomes | 2213 clusters | 1000 permutations | PASS
+Clade_2-a: 11 genomes | 2390 clusters | 1000 permutations | PASS
+Clade_2-b: 4 genomes | 2020 clusters | 1000 permutations | PASS
+Clade_3-a: 9 genomes | 2945 clusters | 1000 permutations | PASS
+Clade_3-b: 6 genomes | 2612 clusters | 1000 permutations | PASS
+EXPORT: RARE_curve_summary.tsv | 909 rows
+EXPORT: RARE_permutation_results.tsv | 303000 rows
+PASS : WP3.09B
+PASS : WP3.09C
+PASS : WP3.09D
+
+======================================================================
+WP3.09E - HEAPS LAW
+======================================================================
+EXPORT: RARE_heaps_model_fits.tsv | 52 rows
+EXPORT: RARE_model_predictions.tsv | 593 rows
+EXPORT: RARE_growth_summary.tsv | 13 rows
+           dataset  coefficient  alpha  r2_log  points          interpretation
+         Global_48     774.1921 0.5850  0.9891      47   Open_model_compatible
+       Filtered_43     802.6817 0.5879  0.9894      42   Open_model_compatible
+         Strict_27     914.4876 0.5880  0.9963      26   Open_model_compatible
+       MAG_only_41     985.0103 0.9175  0.9968      40   Open_model_compatible
+   MAG_filtered_36    1035.1842 0.9490  0.9960      35   Open_model_compatible
+     MAG_strict_20    1168.5080 1.0400  0.9943      19 Closed_model_compatible
+Assigned_clades_44     891.5514 0.8616  0.9936      43   Open_model_compatible
+         Clade_1-a     579.7333 0.9222  0.9252       8   Open_model_compatible
+         Clade_1-b     693.4161 1.8485  0.9980       4 Closed_model_compatible
+         Clade_2-a     166.4740 0.7518  0.8399      10   Open_model_compatible
+         Clade_2-b     272.7708 1.7159  0.9662       3 Closed_model_compatible
+         Clade_3-a     114.8400 0.5006  0.9202       8   Open_model_compatible
+         Clade_3-b     519.5731 1.1598  0.9692       5 Closed_model_compatible
+PASS : WP3.09E
+
+======================================================================
+WP3.09F - QUALITY SENSITIVITY
+======================================================================
+EXPORT: RARE_quality_sensitivity.tsv | 7 rows
+EXPORT: RARE_equal_sampling_depth.tsv | 28 rows
+           dataset  genomes  first_genome_mean_clusters  final_pangenome  final_core  last_genome_expected_new_clusters  mean_last_three_increments  last_increment_pct_of_pangenome  core_retention_pct  alpha  r2_log          interpretation
+         Global_48       48                   2120.0833           9312.0       270.0                            85.6250                     86.4137                           0.9195             12.7353 0.5850  0.9891   Open_model_compatible
+       Filtered_43       43                   2159.7209           9127.0       415.0                            93.8837                     94.8043                           1.0286             19.2154 0.5879  0.9894   Open_model_compatible
+         Strict_27       27                   2294.8889           8375.0       916.0                           134.6667                    137.5900                           1.6080             39.9148 0.5880  0.9963   Open_model_compatible
+       MAG_only_41       41                   1984.4146           5872.0       285.0                            35.4390                     35.9285                           0.6035             14.3619 0.9175  0.9968   Open_model_compatible
+   MAG_filtered_36       36                   2012.9167           5668.0       431.0                            37.9167                     38.4563                           0.6690             21.4117 0.9490  0.9960   Open_model_compatible
+     MAG_strict_20       20                   2077.9500           4879.0       950.0                            49.2500                     52.2725                           1.0094             45.7181 1.0400  0.9943 Closed_model_compatible
+Assigned_clades_44       44                   2026.8182           6151.0       285.0                            37.8864                     38.3266                           0.6159             14.0614 0.8616  0.9936   Open_model_compatible
+PASS : WP3.09F
+
+======================================================================
+WP3.09G - VALIDATION
+======================================================================
+Global_48: analytical endpoints PASS
+Filtered_43: analytical endpoints PASS
+Strict_27: analytical endpoints PASS
+MAG_only_41: analytical endpoints PASS
+MAG_filtered_36: analytical endpoints PASS
+MAG_strict_20: analytical endpoints PASS
+Assigned_clades_44: analytical endpoints PASS
+Clade_1-a: analytical endpoints PASS
+Clade_1-b: analytical endpoints PASS
+Clade_2-a: analytical endpoints PASS
+Clade_2-b: analytical endpoints PASS
+Clade_3-a: analytical endpoints PASS
+Clade_3-b: analytical endpoints PASS
+Database unchanged: 07_pangenome/global/Polaribacter_48/Polaribacter_48-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_1-a/PAN/Polaribacter_1_a-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_1-b/PAN/Polaribacter_1_b-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_2-a/PAN/Polaribacter_2_a-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_2-b/PAN/Polaribacter_2_b-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_3-a/PAN/Polaribacter_3_a-PAN.db
+Database unchanged: 07_pangenome/clade_pangenomes/Clade_3-b/PAN/Polaribacter_3_b-PAN.db
+PASS : WP3.09G
+
+======================================================================
+WP3.09H - SCIENTIFIC FIGURES
+======================================================================
+PASS : RAR01_global_rarefaction
+PASS : RAR02_global_new_clusters
+PASS : RAR03_quality_sensitivity
+PASS : RAR04_clade_rarefaction
+PASS : RAR05_clade_new_clusters
+PASS : RAR06_heaps_alpha
+PASS : RAR07_equal_sampling_depth
+PASS : RAR08_final_genome_contribution
+
+======================================================================
+FINAL WP3.09 AUDIT
+======================================================================
+PDF: 8/8 | PASS
+SVG: 8/8 | PASS
+PNG: 8/8 | PASS
+
+========== SCIENTIFIC SUMMARY ==========
+           dataset  genomes  first_genome_mean_clusters  final_pangenome  final_core  last_genome_expected_new_clusters  mean_last_three_increments  last_increment_pct_of_pangenome  core_retention_pct
+         Global_48       48                   2120.0833           9312.0       270.0                            85.6250                     86.4137                           0.9195             12.7353
+       Filtered_43       43                   2159.7209           9127.0       415.0                            93.8837                     94.8043                           1.0286             19.2154
+         Strict_27       27                   2294.8889           8375.0       916.0                           134.6667                    137.5900                           1.6080             39.9148
+       MAG_only_41       41                   1984.4146           5872.0       285.0                            35.4390                     35.9285                           0.6035             14.3619
+   MAG_filtered_36       36                   2012.9167           5668.0       431.0                            37.9167                     38.4563                           0.6690             21.4117
+     MAG_strict_20       20                   2077.9500           4879.0       950.0                            49.2500                     52.2725                           1.0094             45.7181
+Assigned_clades_44       44                   2026.8182           6151.0       285.0                            37.8864                     38.3266                           0.6159             14.0614
+         Clade_1-a        9                   1927.5556           3134.0       762.0                            86.7778                     92.1627                           2.7689             39.5319
+         Clade_1-b        5                   1839.0000           2213.0      1411.0                            36.6000                     59.0333                           1.6539             76.7265
+         Clade_2-a       11                   1886.0000           2390.0      1258.0                            31.8182                     32.8990                           1.3313             66.7020
+         Clade_2-b        4                   1868.7500           2020.0      1688.0                            27.2500                     50.4167                           1.3490             90.3278
+         Clade_3-a        9                   2517.7778           2945.0      2301.0                            41.2222                     42.3016                           1.3997             91.3901
+         Clade_3-b        6                   1978.0000           2612.0      1382.0                            70.6667                     82.5833                           2.7055             69.8686
+
+========== HEAPS PRIMARY FITS ==========
+           dataset  alpha  r2_log  points          interpretation
+         Global_48 0.5850  0.9891      47   Open_model_compatible
+       Filtered_43 0.5879  0.9894      42   Open_model_compatible
+         Strict_27 0.5880  0.9963      26   Open_model_compatible
+       MAG_only_41 0.9175  0.9968      40   Open_model_compatible
+   MAG_filtered_36 0.9490  0.9960      35   Open_model_compatible
+     MAG_strict_20 1.0400  0.9943      19 Closed_model_compatible
+Assigned_clades_44 0.8616  0.9936      43   Open_model_compatible
+         Clade_1-a 0.9222  0.9252       8   Open_model_compatible
+         Clade_1-b 1.8485  0.9980       4 Closed_model_compatible
+         Clade_2-a 0.7518  0.8399      10   Open_model_compatible
+         Clade_2-b 1.7159  0.9662       3 Closed_model_compatible
+         Clade_3-a 0.5006  0.9202       8   Open_model_compatible
+         Clade_3-b 1.1598  0.9692       5 Closed_model_compatible
+
+========== FINAL TOTALS ==========
+Datasets: 13
+Permutations per dataset: 1000
+Total permutations: 13000
+Random seed: 42
+TSV tables: 8
+Scientific figures: 8
+Graphic files: 24
+Databases modified: none
+Execution time: 33.4 seconds
+WP3.09A: PASS
+WP3.09B: PASS
+WP3.09C: PASS
+WP3.09D: PASS
+WP3.09E: PASS
+WP3.09F: PASS
+WP3.09G: PASS
+WP3.09H: PASS
+
+PASS : WP3.09 COMPLETE

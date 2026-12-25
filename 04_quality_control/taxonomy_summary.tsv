@@ -1,0 +1,9 @@
+genome_type	clade	n_genomes	genus_confirmed	species_resolved	mean_scgs	mean_support
+MAG	1-a	9	9	1	16.89	93.94
+MAG	1-b	5	4	0	15.4	95.31
+MAG	2-a	11	5	5	18.36	72.66
+MAG	2-b	4	4	4	21.75	85.06
+MAG	3-a	6	6	6	19.33	89.76
+MAG	3-b	6	6	6	18.5	81.99
+isolate	3-a	3	3	3	22.0	87.88
+isolate	unassigned	4	4	4	22.0	72.73

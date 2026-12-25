@@ -1,0 +1,78 @@
+20100330_Bin_63           | KEGG:  1133/ 2026 |  55.92% | Combined:  78.28% | PASS
+20100408_Bin_74           | KEGG:  1356/ 2571 |  52.74% | Combined:  78.45% | PASS
+20100408_Bin_85_1         | KEGG:  1134/ 2023 |  56.06% | Combined:  78.65% | PASS
+20100413_Bin_59           | KEGG:  1376/ 2568 |  53.58% | Combined:  78.78% | PASS
+20100413_Bin_64           | KEGG:  1118/ 2211 |  50.57% | Combined:  73.59% | PASS
+20100420_Bin_25           | KEGG:  1039/ 2002 |  51.90% | Combined:  80.02% | PASS
+20100420_Bin_62_1         | KEGG:  1361/ 2520 |  54.01% | Combined:  79.21% | PASS
+20100423_Bin_30           | KEGG:   972/ 1889 |  51.46% | Combined:  80.04% | PASS
+20100423_Bin_63           | KEGG:  1376/ 2559 |  53.77% | Combined:  78.86% | PASS
+20100430_Bin_64           | KEGG:  1121/ 1961 |  57.16% | Combined:  81.08% | PASS
+20100430_Bin_65_1         | KEGG:  1129/ 2025 |  55.75% | Combined:  79.31% | PASS
+20100430_Bin_66_1         | KEGG:  1331/ 2487 |  53.52% | Combined:  78.65% | PASS
+20100504_Bin_100          | KEGG:  1121/ 1939 |  57.81% | Combined:  80.92% | PASS
+20100504_Bin_70_1         | KEGG:  1110/ 1985 |  55.92% | Combined:  79.95% | PASS
+20100504_Bin_96           | KEGG:  1346/ 2542 |  52.95% | Combined:  78.40% | PASS
+20100511_Bin_60           | KEGG:  1126/ 2115 |  53.24% | Combined:  78.53% | PASS
+20100511_Bin_62           | KEGG:  1090/ 1951 |  55.87% | Combined:  80.98% | PASS
+20100518_Bin_111          | KEGG:  1089/ 1902 |  57.26% | Combined:  80.60% | PASS
+20100518_Bin_42_1         | KEGG:  1259/ 2318 |  54.31% | Combined:  80.80% | PASS
+20100518_Bin_59           | KEGG:  1112/ 2142 |  51.91% | Combined:  78.38% | PASS
+20110428_Bin_126_1        | KEGG:  1135/ 2055 |  55.23% | Combined:  77.57% | PASS
+20110506_Bin_86_1         | KEGG:  1101/ 1943 |  56.66% | Combined:  79.52% | PASS
+20110509_Bin_30_1         | KEGG:  1143/ 2145 |  53.29% | Combined:  80.79% | PASS
+20110509_Bin_92           | KEGG:  1095/ 1972 |  55.53% | Combined:  78.60% | PASS
+20110512_Bin_48           | KEGG:   921/ 1839 |  50.08% | Combined:  79.45% | PASS
+20110512_Bin_60           | KEGG:  1301/ 2475 |  52.57% | Combined:  81.17% | PASS
+20110512_Bin_84_1         | KEGG:  1039/ 1998 |  52.00% | Combined:  78.78% | PASS
+20110516_Bin_15_1         | KEGG:  1110/ 2142 |  51.82% | Combined:  77.40% | PASS
+20110516_Bin_82           | KEGG:  1081/ 1939 |  55.75% | Combined:  80.35% | PASS
+20110519_Bin_30_1         | KEGG:   891/ 1586 |  56.18% | Combined:  82.85% | PASS
+20110519_Bin_54           | KEGG:  1117/ 2204 |  50.68% | Combined:  78.45% | PASS
+20110519_Bin_97           | KEGG:  1096/ 1942 |  56.44% | Combined:  79.40% | PASS
+20110523_Bin_132          | KEGG:  1098/ 1923 |  57.10% | Combined:  79.88% | PASS
+20110523_Bin_54_1         | KEGG:   895/ 1618 |  55.32% | Combined:  81.58% | PASS
+20110530_Bin_44_1         | KEGG:  1090/ 1993 |  54.69% | Combined:  81.38% | PASS
+20120426_Bin_74_1         | KEGG:  1287/ 2345 |  54.88% | Combined:  78.76% | PASS
+20120503_Bin_22_2         | KEGG:  1075/ 1963 |  54.76% | Combined:  80.18% | PASS
+20120503_Bin_35_1         | KEGG:  1001/ 1971 |  50.79% | Combined:  80.37% | PASS
+20120510_Bin_20_2         | KEGG:   942/ 1821 |  51.73% | Combined:  81.77% | PASS
+20120524_Bin_96_2         | KEGG:  1083/ 1931 |  56.08% | Combined:  80.06% | PASS
+20120607_Bin_88_1         | KEGG:  1051/ 1862 |  56.44% | Combined:  81.15% | PASS
+Hel1_33_49                | KEGG:  1391/ 2608 |  53.34% | Combined:  78.64% | PASS
+Hel1_33_78                | KEGG:  1440/ 2804 |  51.36% | Combined:  76.78% | PASS
+Hel1_33_96                | KEGG:  1411/ 2672 |  52.81% | Combined:  77.73% | PASS
+Hel1_85                   | KEGG:  1613/ 3428 |  47.05% | Combined:  72.84% | PASS
+Hel1_88                   | KEGG:  1628/ 3428 |  47.49% | Combined:  72.70% | PASS
+KT15                      | KEGG:  1440/ 2797 |  51.48% | Combined:  76.26% | PASS
+KT25b                     | KEGG:  1646/ 3401 |  48.40% | Combined:  74.57% | PASS
+
+========== GLOBAL FUNCTIONAL AUDIT ==========
+Genomes validated     : 48/48
+Total proteins        : 106541
+COG annotated genes   : 82131
+KEGG annotated genes  : 56820
+COG only              : 27014
+KEGG only             : 1703
+Both databases        : 55117
+Combined annotation   : 83834
+Neither database      : 22707
+Coverage COG_genes   : 77.09%
+Coverage KEGG_genes  : 53.33%
+Coverage combined    : 78.69%
+
+========== ANNOTATION COUNTS ==========
+KOfam                 : 57754
+KEGG_Module           : 16701
+KEGG_Class            : 16701
+KEGG_BRITE            : 57631
+Total COG annotations : 193385
+Total KEGG annotations: 148787
+Combined annotations  : 342172
+
+Protein sequences: IDENTICAL
+Pre-existing non-KEGG annotations: IDENTICAL
+SQLite integrity: 48/48 PASS
+Output: /root/polaribacter-pangenome/08_functional_annotation/KEGG/KEGG_global_audit.tsv
+
+PASS : KEGG GLOBAL AUDIT

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="366.508806pt" height="313.918125pt" viewBox="0 0 366.508806 313.918125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T14:47:21.429905</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 313.918125 
+L 366.508806 313.918125 
+L 366.508806 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_2">
+    <path d="M 188.209094 53.638125 
+C 171.800961 53.638125 155.595568 57.280263 140.765343 64.301036 
+C 125.935119 71.321809 112.846548 81.547721 102.446565 94.238945 
+C 92.046583 106.93017 84.592192 121.773081 80.622705 137.693822 
+C 76.653218 153.614563 76.266728 170.2197 79.491198 186.307882 
+L 120.803999 178.027774 
+C 118.804827 168.053101 119.044451 157.757916 121.505533 147.887057 
+C 123.966615 138.016198 128.588337 128.813593 135.036326 120.945034 
+C 141.484316 113.076475 149.599229 106.736409 158.793969 102.38353 
+C 167.988708 98.03065 178.036052 95.772525 188.209094 95.772525 
+L 188.209094 53.638125 
+z
+" style="fill: #228833; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.491198 186.307882 
+C 83.617016 206.893254 93.505863 225.889554 108.001939 241.076512 
+C 122.498015 256.26347 141.013661 267.02542 161.384786 272.104513 
+C 181.75591 277.183607 203.156685 276.373942 223.085806 269.770153 
+C 243.014928 263.166363 260.664486 251.036161 273.971616 234.797313 
+C 287.278746 218.558464 295.703989 198.869279 298.26261 178.031012 
+C 300.82123 157.192746 297.409503 136.050162 288.42619 117.074388 
+C 279.442876 98.098615 265.252151 82.058913 247.512614 70.829988 
+C 229.773077 59.601064 209.203874 53.638129 188.209115 53.638125 
+L 188.209107 95.772525 
+C 201.225857 95.772527 213.978764 99.469547 224.977276 106.43148 
+C 235.975789 113.393413 244.774039 123.338029 250.343693 135.103008 
+C 255.913348 146.867988 258.028618 159.97639 256.442274 172.896115 
+C 254.855929 185.815841 249.632279 198.023135 241.381858 208.091221 
+C 233.131437 218.159307 222.188711 225.680033 209.832656 229.774382 
+C 197.476601 233.868732 184.20812 234.370724 171.578023 231.221686 
+C 158.947926 228.072648 147.468225 221.400239 138.480658 211.984325 
+C 129.493091 202.568411 123.362006 190.790705 120.803999 178.027774 
+L 79.491198 186.307882 
+z
+" style="fill: #4477aa; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="93.870312" y="89.970403" transform="rotate(-0, 93.870312, 89.970403)">Single-copy core</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 10px 'DejaVu Sans'; text-anchor: middle" x="136.751577" y="125.109992" transform="rotate(-0, 136.751577, 125.109992)">28.1%</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 10px 'DejaVu Sans'; text-anchor: start" x="282.547868" y="244.584606" transform="rotate(-0, 282.547868, 244.584606)">Multicopy core</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 10px 'DejaVu Sans'; text-anchor: middle" x="239.666607" y="209.445013" transform="rotate(-0, 239.666607, 209.445013)">71.9%</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 700 25px 'DejaVu Sans'; text-anchor: middle" x="188.209094" y="165.872563" transform="rotate(-0, 188.209094, 165.872563)">270</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 10px 'DejaVu Sans'; text-anchor: middle" x="188.209094" y="178.932525" transform="rotate(-0, 188.209094, 178.932525)">Strict core clusters</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 12px 'DejaVu Sans'; text-anchor: middle" x="188.209094" y="19.918125" transform="rotate(-0, 188.209094, 19.918125)">Copy number structure of the strict core</text>
+   </g>
+  </g>
+ </g>
+</svg>

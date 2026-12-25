@@ -1,0 +1,41 @@
+========== GENE MEMBERSHIP AUDIT ==========
+Storage rows: 106541
+Storage unique genes: 106541
+PAN rows: 106539
+PAN unique genes: 106539
+Shared genes: 106539
+Missing genes: 2
+Unexpected genes: 0
+Storage duplicates: 0
+PAN duplicates: 0
+
+========== MISSING GENE DETAILS ==========
+
+Genome: G20100504_Bin_96
+Gene caller ID: 1742
+Partial gene: 1
+Stored length: 37
+Protein length: 37
+DNA length: 111
+Protein sequence: MCVKPNVAVLVVVVAVVVVVVVVVVVVVVVVVVVVAV
+DNA sequence: ATGTGTGTAAAACCTAATGTAGCAGTACTAGTAGTAGTAGTAGCAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGCAGTA
+Functional annotations: 0
+
+Genome: G20100504_Bin_96
+Gene caller ID: 1746
+Partial gene: 1
+Stored length: 44
+Protein length: 44
+DNA length: 135
+Protein sequence: VLVVVVAVVVVVVVVVVVVVVVVAVVVAVVVVVVVVVSSSSTSS
+DNA sequence: GTACTAGTAGTAGTAGTAGCAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGTAGCAGTAGTAGTAGCAGTAGTAGTAGTAGTAGTAGTAGTAGTTAGTAGTAGTAGTACTAGTAGTTAG
+Functional annotations: 0
+
+========== UNEXPECTED GENES ==========
+
+========== DUPLICATE MEMBERSHIPS ==========
+Storage: {}
+PAN: {}
+
+PASS : GENE MEMBERSHIP STRUCTURE
+Missing genes require biological investigation.

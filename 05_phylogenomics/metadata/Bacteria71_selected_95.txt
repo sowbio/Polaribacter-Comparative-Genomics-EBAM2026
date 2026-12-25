@@ -1,0 +1,7 @@
+ADK
+RBFA
+RecO_C
+Ribosomal_L17
+Ribosomal_L28
+Ribosomal_L32p
+SecG

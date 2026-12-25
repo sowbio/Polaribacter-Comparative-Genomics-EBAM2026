@@ -1,0 +1,1261 @@
+
+======================================================================
+WP3.08A - INPUT VALIDATION
+======================================================================
+anvi-gen-genomes-storage PASS
+anvi-pan-genome PASS
+diamond PASS
+mcl PASS
+muscle PASS
+Clade 1-a: 9 genomes
+Clade 1-b: 5 genomes
+Clade 2-a: 11 genomes
+Clade 2-b: 4 genomes
+Clade 3-a: 9 genomes
+Clade 3-b: 6 genomes
+PASS : WP3.08A
+
+======================================================================
+CLADE 1-a - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_1-a/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_1-a/Polaribacter_1_a-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'COG24_PATHWAY, COG24_CATEGORY, KEGG_Class, COG24_FUNCTION, KEGG_BRITE, KOfam,
+KEGG_Module'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 9 found.
+
+                                                                               
+JUST FYI
+===============================================
+Some of your genomes had gene calls identified by gene callers other than the
+anvi'o default, 'pyrodigal-gv', and will not be processed. Use the `--debug`
+flag if this sounds important and you would like to see more of this message.
+
+
+                                                                               
+* 'G20100518_Bin_42_1' is stored with 2,318 genes (partial genes: 200)
+
+                                                                               
+* 'G20110509_Bin_30_1' is stored with 2,145 genes (partial genes: 316)
+
+                                                                               
+* 'G20110512_Bin_60' is stored with 2,475 genes (partial genes: 272)
+
+                                                                               
+* 'G20110512_Bin_84_1' is stored with 1,998 genes (partial genes: 132)
+
+                                                                               
+* 'G20110519_Bin_30_1' is stored with 1,586 genes (partial genes: 224)
+
+                                                                               
+* 'G20110523_Bin_54_1' is stored with 1,618 genes (partial genes: 251)
+
+                                                                               
+* 'G20110530_Bin_44_1' is stored with 1,993 genes (partial genes: 245)
+
+                                                                               
+* 'G20120426_Bin_74_1' is stored with 2,345 genes (partial genes: 15)
+
+                                                                               
+* 'G20120503_Bin_35_1' is stored with 1,971 genes (partial genes: 511)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_1-a/Polaribacter_1_a-GENOMES.db (v7, signature: hash4896f2c9)
+
+                                                                               
+Number of genomes ............................: 9 (internal: 0, external: 9)
+
+                                                                               
+Number of gene calls .........................: 18,449
+
+                                                                               
+Number of partial gene calls .................: 2,166
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 10.13 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_1-a/Polaribacter_1_a-GENOMES.db -n Polaribacter_1_a -o 07_pangenome/clade_pangenomes/Clade_1-a/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KEGG_BRITE, KOfam, COG24_PATHWAY, KEGG_Class, KEGG_Module
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hash4896f2c9)
+
+                                                                               
+Num genomes in storage .......................: 9
+
+                                                                               
+Num genomes will be used .....................: 9
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/Polaribacter_1_a-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 18,449
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 145,393 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-a/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 3,134
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 3,134 gene clusters across 9 genomes 🎉
+
+Execution time: 130.18 seconds
+
+========== CLADE SUMMARY ==========
+clade: 1-a
+genomes: 9
+storage_genes: 18449
+pangenome_genes: 18449
+missing_genes: 0
+independent_pangenome: 3134
+independent_core: 762
+independent_core_pct: 24.31397574984046
+single_copy_core: 515
+multicopy_core: 247
+soft_core_threshold: 9
+soft_core_inclusive: 762
+accessory_clusters: 2372
+genome_specific: 781
+true_singletons: 769
+global_extracted_pangenome: 3128
+global_extracted_core: 761
+pangenome_difference: 6
+core_difference: 1
+shared_gene_memberships: 18449
+exact_cluster_matches: 3062
+exact_match_pct_local: 97.70261646458201
+local_clusters_mapping_multiple_global: 20
+global_clusters_mapping_multiple_local: 26
+PASS : CLADE 1-a
+
+======================================================================
+CLADE 1-b - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_1-b/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_1-b/Polaribacter_1_b-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Class, COG24_CATEGORY, KEGG_Module, COG24_FUNCTION, KOfam, KEGG_BRITE,
+COG24_PATHWAY'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 5 found.
+
+                                                                               
+* 'G20110516_Bin_82' is stored with 1,939 genes (partial genes: 85)
+
+                                                                               
+* 'G20110519_Bin_97' is stored with 1,942 genes (partial genes: 51)
+
+                                                                               
+* 'G20110523_Bin_132' is stored with 1,923 genes (partial genes: 41)
+
+                                                                               
+* 'G20120503_Bin_22_2' is stored with 1,963 genes (partial genes: 243)
+
+                                                                               
+* 'G20120510_Bin_20_2' is stored with 1,821 genes (partial genes: 446)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_1-b/Polaribacter_1_b-GENOMES.db (v7, signature: hashac5187ac)
+
+                                                                               
+Number of genomes ............................: 5 (internal: 0, external: 5)
+
+                                                                               
+Number of gene calls .........................: 9,588
+
+                                                                               
+Number of partial gene calls .................: 866
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 6.85 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_1-b/Polaribacter_1_b-GENOMES.db -n Polaribacter_1_b -o 07_pangenome/clade_pangenomes/Clade_1-b/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KOfam, KEGG_BRITE, KEGG_Class, KEGG_Module, COG24_PATHWAY
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hashac5187ac)
+
+                                                                               
+Num genomes in storage .......................: 5
+
+                                                                               
+Num genomes will be used .....................: 5
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/Polaribacter_1_b-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 9,588
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 45,904 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_1-b/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,213
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,213 gene clusters across 5 genomes 🎉
+
+Execution time: 80.85 seconds
+
+========== CLADE SUMMARY ==========
+clade: 1-b
+genomes: 5
+storage_genes: 9588
+pangenome_genes: 9588
+missing_genes: 0
+independent_pangenome: 2213
+independent_core: 1411
+independent_core_pct: 63.75960234975147
+single_copy_core: 1181
+multicopy_core: 230
+soft_core_threshold: 5
+soft_core_inclusive: 1411
+accessory_clusters: 802
+genome_specific: 183
+true_singletons: 179
+global_extracted_pangenome: 2209
+global_extracted_core: 1409
+pangenome_difference: 4
+core_difference: 2
+shared_gene_memberships: 9588
+exact_cluster_matches: 2193
+exact_match_pct_local: 99.0962494351559
+local_clusters_mapping_multiple_global: 4
+global_clusters_mapping_multiple_local: 8
+PASS : CLADE 1-b
+
+======================================================================
+CLADE 2-a - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_2-a/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_2-a/Polaribacter_2_a-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Module, COG24_CATEGORY, COG24_PATHWAY, COG24_FUNCTION, KOfam, KEGG_BRITE,
+KEGG_Class'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 11 found.
+
+                                                                               
+* 'G20100330_Bin_63' is stored with 2,026 genes (partial genes: 11)
+
+                                                                               
+* 'G20100408_Bin_85_1' is stored with 2,023 genes (partial genes: 16)
+
+                                                                               
+* 'G20100413_Bin_64' is stored with 2,211 genes (partial genes: 163)
+
+                                                                               
+* 'G20100420_Bin_25' is stored with 2,002 genes (partial genes: 381)
+
+                                                                               
+* 'G20100423_Bin_30' is stored with 1,889 genes (partial genes: 417)
+
+                                                                               
+* 'G20110428_Bin_126_1' is stored with 2,055 genes (partial genes: 44)
+
+                                                                               
+* 'G20110506_Bin_86_1' is stored with 1,943 genes (partial genes: 86)
+
+                                                                               
+* 'G20110509_Bin_92' is stored with 1,972 genes (partial genes: 84)
+
+                                                                               
+* 'G20110512_Bin_48' is stored with 1,839 genes (partial genes: 423)
+
+                                                                               
+* 'G20120524_Bin_96_2' is stored with 1,931 genes (partial genes: 150)
+
+                                                                               
+* 'G20120607_Bin_88_1' is stored with 1,862 genes (partial genes: 247)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_2-a/Polaribacter_2_a-GENOMES.db (v7, signature: hash05d2d516)
+
+                                                                               
+Number of genomes ............................: 11 (internal: 0, external: 11)
+
+                                                                               
+Number of gene calls .........................: 21,753
+
+                                                                               
+Number of partial gene calls .................: 2,022
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 8.48 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_2-a/Polaribacter_2_a-GENOMES.db -n Polaribacter_2_a -o 07_pangenome/clade_pangenomes/Clade_2-a/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KOfam, KEGG_BRITE, COG24_PATHWAY, KEGG_Module, KEGG_Class
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hash05d2d516)
+
+                                                                               
+Num genomes in storage .......................: 11
+
+                                                                               
+Num genomes will be used .....................: 11
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/Polaribacter_2_a-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 21,753
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 233,615 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,390
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,390 gene clusters across 11 genomes 🎉
+
+Execution time: 126.50 seconds
+
+========== CLADE SUMMARY ==========
+clade: 2-a
+genomes: 11
+storage_genes: 21753
+pangenome_genes: 21753
+missing_genes: 0
+independent_pangenome: 2390
+independent_core: 1258
+independent_core_pct: 52.63598326359833
+single_copy_core: 816
+multicopy_core: 442
+soft_core_threshold: 11
+soft_core_inclusive: 1258
+accessory_clusters: 1132
+genome_specific: 350
+true_singletons: 350
+global_extracted_pangenome: 2381
+global_extracted_core: 1254
+pangenome_difference: 9
+core_difference: 4
+shared_gene_memberships: 21753
+exact_cluster_matches: 2360
+exact_match_pct_local: 98.74476987447699
+local_clusters_mapping_multiple_global: 5
+global_clusters_mapping_multiple_local: 13
+PASS : CLADE 2-a
+
+======================================================================
+CLADE 2-b - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_2-b/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_2-b/Polaribacter_2_b-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Class, KEGG_BRITE, COG24_CATEGORY, COG24_PATHWAY, KEGG_Module, KOfam,
+COG24_FUNCTION'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 4 found.
+
+                                                                               
+* 'G20100430_Bin_64' is stored with 1,961 genes (partial genes: 207)
+
+                                                                               
+* 'G20100504_Bin_100' is stored with 1,939 genes (partial genes: 125)
+
+                                                                               
+* 'G20100511_Bin_62' is stored with 1,951 genes (partial genes: 266)
+
+                                                                               
+* 'G20100518_Bin_111' is stored with 1,902 genes (partial genes: 123)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_2-b/Polaribacter_2_b-GENOMES.db (v7, signature: hash82341a5c)
+
+                                                                               
+Number of genomes ............................: 4 (internal: 0, external: 4)
+
+                                                                               
+Number of gene calls .........................: 7,753
+
+                                                                               
+Number of partial gene calls .................: 721
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 6.76 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_2-b/Polaribacter_2_b-GENOMES.db -n Polaribacter_2_b -o 07_pangenome/clade_pangenomes/Clade_2-b/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KEGG_Class, KEGG_BRITE, COG24_PATHWAY, KEGG_Module, KOfam
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hash82341a5c)
+
+                                                                               
+Num genomes in storage .......................: 4
+
+                                                                               
+Num genomes will be used .....................: 4
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/Polaribacter_2_b-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 7,753
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 31,039 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-b/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,020
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,020 gene clusters across 4 genomes 🎉
+
+Execution time: 79.43 seconds
+
+========== CLADE SUMMARY ==========
+clade: 2-b
+genomes: 4
+storage_genes: 7753
+pangenome_genes: 7753
+missing_genes: 0
+independent_pangenome: 2020
+independent_core: 1688
+independent_core_pct: 83.56435643564356
+single_copy_core: 1493
+multicopy_core: 195
+soft_core_threshold: 4
+soft_core_inclusive: 1688
+accessory_clusters: 332
+genome_specific: 109
+true_singletons: 109
+global_extracted_pangenome: 2010
+global_extracted_core: 1684
+pangenome_difference: 10
+core_difference: 4
+shared_gene_memberships: 7753
+exact_cluster_matches: 1992
+exact_match_pct_local: 98.61386138613861
+local_clusters_mapping_multiple_global: 2
+global_clusters_mapping_multiple_local: 13
+PASS : CLADE 2-b
+
+======================================================================
+CLADE 3-a - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_3-a/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_3-a/Polaribacter_3_a-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'KEGG_Class, COG24_CATEGORY, COG24_FUNCTION, KEGG_Module, KEGG_BRITE,
+COG24_PATHWAY, KOfam'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 9 found.
+
+                                                                               
+JUST FYI
+===============================================
+Some of your genomes had gene calls identified by gene callers other than the
+anvi'o default, 'pyrodigal-gv', and will not be processed. Use the `--debug`
+flag if this sounds important and you would like to see more of this message.
+
+
+                                                                               
+* 'G20100408_Bin_74' is stored with 2,571 genes (partial genes: 146)
+
+                                                                               
+* 'G20100413_Bin_59' is stored with 2,568 genes (partial genes: 57)
+
+                                                                               
+* 'G20100420_Bin_62_1' is stored with 2,520 genes (partial genes: 36)
+
+                                                                               
+* 'G20100423_Bin_63' is stored with 2,559 genes (partial genes: 39)
+
+                                                                               
+* 'G20100430_Bin_66_1' is stored with 2,487 genes (partial genes: 58)
+
+                                                                               
+* 'G20100504_Bin_96' is stored with 2,542 genes (partial genes: 108)
+
+                                                                               
+* 'GHel1_33_49' is stored with 2,608 genes (partial genes: 2)
+
+                                                                               
+* 'GHel1_33_78' is stored with 2,804 genes (partial genes: 1)
+
+                                                                               
+* 'GHel1_33_96' is stored with 2,672 genes (partial genes: 0)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_3-a/Polaribacter_3_a-GENOMES.db (v7, signature: hashfeada227)
+
+                                                                               
+Number of genomes ............................: 9 (internal: 0, external: 9)
+
+                                                                               
+Number of gene calls .........................: 23,331
+
+                                                                               
+Number of partial gene calls .................: 447
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 9.14 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_3-a/Polaribacter_3_a-GENOMES.db -n Polaribacter_3_a -o 07_pangenome/clade_pangenomes/Clade_3-a/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_CATEGORY, COG24_FUNCTION, KEGG_BRITE, KOfam, KEGG_Class, KEGG_Module, COG24_PATHWAY
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hashfeada227)
+
+                                                                               
+Num genomes in storage .......................: 9
+
+                                                                               
+Num genomes will be used .....................: 9
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/Polaribacter_3_a-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 23,331
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 212,332 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-a/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,945
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,945 gene clusters across 9 genomes 🎉
+
+Execution time: 164.22 seconds
+
+========== CLADE SUMMARY ==========
+clade: 3-a
+genomes: 9
+storage_genes: 23331
+pangenome_genes: 23329
+missing_genes: 2
+independent_pangenome: 2945
+independent_core: 2301
+independent_core_pct: 78.13242784380306
+single_copy_core: 2108
+multicopy_core: 193
+soft_core_threshold: 9
+soft_core_inclusive: 2301
+accessory_clusters: 644
+genome_specific: 371
+true_singletons: 355
+global_extracted_pangenome: 2937
+global_extracted_core: 2302
+pangenome_difference: 8
+core_difference: -1
+shared_gene_memberships: 23329
+exact_cluster_matches: 2921
+exact_match_pct_local: 99.18505942275043
+local_clusters_mapping_multiple_global: 4
+global_clusters_mapping_multiple_local: 10
+PASS : CLADE 3-a
+
+======================================================================
+CLADE 3-b - STORAGE AND PANGENOME
+======================================================================
+
+COMMAND: anvi-gen-genomes-storage -e 07_pangenome/clade_pangenomes/Clade_3-b/external-genomes.tsv -o 07_pangenome/clade_pangenomes/Clade_3-b/Polaribacter_3_b-GENOMES.db
+
+                                                                               
+WARNING
+===============================================
+Good news! Anvi'o found all these functions that are common to all of your
+genomes and will use them for downstream analyses and is very proud of you:
+'COG24_FUNCTION, KEGG_Module, KOfam, COG24_PATHWAY, KEGG_Class, COG24_CATEGORY,
+KEGG_BRITE'.
+
+
+                                                                               
+Internal genomes .............................: 0 have been initialized.
+
+                                                                               
+External genomes .............................: 6 found.
+
+                                                                               
+* 'G20100430_Bin_65_1' is stored with 2,025 genes (partial genes: 151)
+
+                                                                               
+* 'G20100504_Bin_70_1' is stored with 1,985 genes (partial genes: 215)
+
+                                                                               
+* 'G20100511_Bin_60' is stored with 2,115 genes (partial genes: 296)
+
+                                                                               
+* 'G20100518_Bin_59' is stored with 2,142 genes (partial genes: 439)
+
+                                                                               
+* 'G20110516_Bin_15_1' is stored with 2,142 genes (partial genes: 305)
+
+                                                                               
+* 'G20110519_Bin_54' is stored with 2,204 genes (partial genes: 383)
+
+
+                                                                               
+The new genomes storage ......................: 07_pangenome/clade_pangenomes/Clade_3-b/Polaribacter_3_b-GENOMES.db (v7, signature: hashc857a6b4)
+
+                                                                               
+Number of genomes ............................: 6 (internal: 0, external: 6)
+
+                                                                               
+Number of gene calls .........................: 12,613
+
+                                                                               
+Number of partial gene calls .................: 1,789
+
+                                                                               
+Number of non-coding gene calls ..............: 0
+Execution time: 7.65 seconds
+Storage gene membership: PASS
+
+COMMAND: anvi-pan-genome -g 07_pangenome/clade_pangenomes/Clade_3-b/Polaribacter_3_b-GENOMES.db -n Polaribacter_3_b -o 07_pangenome/clade_pangenomes/Clade_3-b/PAN --minbit 0.5 --mcl-inflation 2 --min-percent-identity 0 --min-occurrence 1 --align-with muscle -T 4
+
+                                                                               
+WARNING
+===============================================
+If you publish results from this workflow, please do not forget to cite DIAMOND
+(doi:10.1038/nmeth.3176), unless you use it with --use-ncbi-blast flag, and MCL
+(http://micans.org/mcl/ and doi:10.1007/978-1-61779-361-5_15)
+
+
+                                                                               
+Functions found ..............................: COG24_FUNCTION, KOfam, COG24_CATEGORY, KEGG_BRITE, COG24_PATHWAY, KEGG_Module, KEGG_Class
+
+                                                                               
+Genomes storage ..............................: Initialized (storage hash: hashc857a6b4)
+
+                                                                               
+Num genomes in storage .......................: 6
+
+                                                                               
+Num genomes will be used .....................: 6
+
+                                                                               
+Pan database .................................: A new database, /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/Polaribacter_3_b-PAN.db, has been created.
+
+                                                                               
+Exclude partial gene calls ...................: False
+
+
+                                                                               
+AA sequences FASTA ...........................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/combined-aas.fa
+
+                                                                               
+Num AA sequences reported ....................: 12,613
+
+                                                                               
+Num partial gene calls excluded ..............: 0
+
+                                                                               
+Unique AA sequences FASTA ....................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/combined-aas.fa.unique
+
+                                                                               
+DIAMOND MAKEDB
+===============================================
+
+                                                                               
+Diamond search DB ............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/combined-aas.fa.unique.dmnd
+
+                                                                               
+DIAMOND BLASTP
+===============================================
+
+                                                                               
+Additional params for blastp .................: --masking 0
+
+                                                                               
+Search results ...............................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/diamond-search-results.txt
+
+                                                                               
+DIAMOND VIEW
+===============================================
+
+                                                                               
+Diamond un-uniqued tabular output file .......: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/diamond-search-results.txt
+
+                                                                               
+MCL INPUT
+===============================================
+
+                                                                               
+Min percent identity .........................: 0.0
+
+                                                                               
+Minbit .......................................: 0.5
+
+                                                                               
+Filtered search results ......................: 72,024 edges stored
+
+                                                                               
+MCL input ....................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/mcl-input.txt
+
+                                                                               
+MCL
+===============================================
+
+                                                                               
+MCL inflation ................................: 2.0
+
+                                                                               
+MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_3-b/PAN/mcl-clusters.txt
+
+                                                                               
+Number of MCL clusters .......................: 2,612
+
+                                                                               
+CITATION
+===============================================
+The workflow you are using will likely use 'muscle' by Edgar,
+doi:10.1093/nar/gkh340 (http://www.drive5.com/muscle) to align your sequences.
+If you publish your findings, please do not forget to properly credit this tool.
+
+
+                                                                               
+* Your pangenome is ready with a total of 2,612 gene clusters across 6 genomes 🎉
+
+Execution time: 110.50 seconds
+
+========== CLADE SUMMARY ==========
+clade: 3-b
+genomes: 6
+storage_genes: 12613
+pangenome_genes: 12613
+missing_genes: 0
+independent_pangenome: 2612
+independent_core: 1382
+independent_core_pct: 52.90964777947933
+single_copy_core: 1042
+multicopy_core: 340
+soft_core_threshold: 6
+soft_core_inclusive: 1382
+accessory_clusters: 1230
+genome_specific: 424
+true_singletons: 419
+global_extracted_pangenome: 2602
+global_extracted_core: 1382
+pangenome_difference: 10
+core_difference: 0
+shared_gene_memberships: 12613
+exact_cluster_matches: 2569
+exact_match_pct_local: 98.35375191424195
+local_clusters_mapping_multiple_global: 10
+global_clusters_mapping_multiple_local: 17
+PASS : CLADE 3-b
+
+======================================================================
+WP3.08F - FINAL VALIDATION
+======================================================================
+Original database unchanged: 07_pangenome/global/Polaribacter_48/Polaribacter_48-PAN.db
+Original database unchanged: 07_pangenome/genomes_storage/Polaribacter_48-GENOMES.db
+EXPORT: PAN_independent_clade_summary.tsv | 6 rows
+EXPORT: PAN_independent_clade_prevalence.tsv | 44 rows
+EXPORT: PAN_independent_clade_cluster_details.tsv | 15314 rows
+EXPORT: PAN_local_global_cluster_membership.tsv | 15364 rows
+EXPORT: PAN_independent_missing_genes.tsv | 2 rows
+EXPORT: PAN_independent_execution_times.tsv | 6 rows
+PASS : WP3.08F
+
+======================================================================
+WP3.08G - FIGURES
+======================================================================
+PASS : CLP01_pangenome_comparison
+PASS : CLP02_core_comparison
+PASS : CLP03_pangenome_composition
+PASS : CLP04_cluster_prevalence
+PASS : CLP05_cluster_membership_concordance
+PASS : CLP06_gene_integration
+
+======================================================================
+FINAL WP3.08 AUDIT
+======================================================================
+PDF: 6/6 | PASS
+SVG: 6/6 | PASS
+PNG: 6/6 | PASS
+
+========== SCIENTIFIC SUMMARY ==========
+clade  genomes  global_extracted_pangenome  independent_pangenome  global_extracted_core  independent_core  single_copy_core  exact_match_pct_local
+  1-a        9                        3128                   3134                    761               762               515                 97.703
+  1-b        5                        2209                   2213                   1409              1411              1181                 99.096
+  2-a       11                        2381                   2390                   1254              1258               816                 98.745
+  2-b        4                        2010                   2020                   1684              1688              1493                 98.614
+  3-a        9                        2937                   2945                   2302              2301              2108                 99.185
+  3-b        6                        2602                   2612                   1382              1382              1042                 98.354
+
+========== FINAL TOTALS ==========
+Clades: 6
+Genomes: 44
+Independent GENOMES.db: 6
+Independent PAN.db: 6
+TSV tables: 6
+Scientific figures: 6
+Graphic files: 18
+Original global databases: unchanged
+Total execution time: 13.06 minutes
+WP3.08A: PASS
+WP3.08B: PASS
+WP3.08C: PASS
+WP3.08D: PASS
+WP3.08E: PASS
+WP3.08F: PASS
+WP3.08G: PASS
+
+PASS : WP3.08 COMPLETE

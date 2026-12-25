@@ -1,0 +1,49 @@
+# DATE: 23 Dec 26 15:12:33
+# CMD LINE: mcl /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-input.txt --abc -I 2.0 -o /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-clusters.txt -te 4
+...........[mcl] new tab created
+[mcl] pid 52042
+ ite   chaos  time hom(avg,lo,hi) m-ie m-ex i-ex fmv
+  1     1.64  0.04 1.00/0.48/2.13 1.02 1.02 1.02   0
+  2     2.34  0.04 0.99/0.55/1.36 1.00 1.00 1.03   0
+  3     4.30  0.03 0.98/0.33/1.43 1.00 1.00 1.03   0
+  4     7.84  0.04 0.97/0.14/3.38 1.00 1.00 1.02   0
+  5     6.63  0.03 0.97/0.21/1.48 1.00 1.00 1.02   0
+  6     2.00  0.04 0.98/0.35/1.00 1.00 0.97 0.99   0
+  7     2.50  0.04 0.98/0.37/1.00 1.00 0.97 0.96   0
+  8     4.38  0.04 0.97/0.29/1.00 1.00 0.96 0.92   0
+  9     2.20  0.03 0.95/0.30/1.00 1.00 0.99 0.91   0
+ 10     2.43  0.03 0.94/0.33/1.00 1.00 0.99 0.91   0
+ 11     2.50  0.03 0.95/0.29/1.00 1.00 0.98 0.89   0
+ 12     2.65  0.03 0.96/0.29/1.00 1.00 0.96 0.85   0
+ 13     3.75  0.03 0.97/0.30/1.00 1.00 0.94 0.81   0
+ 14     2.69  0.03 0.98/0.30/1.00 1.00 0.94 0.76   0
+ 15     2.04  0.03 0.99/0.33/1.00 1.00 0.96 0.73   0
+ 16     2.46  0.03 1.00/0.42/1.00 1.00 0.98 0.71   0
+ 17     1.20  0.03 1.00/0.46/1.00 1.00 0.99 0.71   0
+ 18     1.15  0.03 1.00/0.55/1.00 1.00 0.99 0.70   0
+ 19     0.72  0.03 1.00/0.63/1.00 1.00 1.00 0.70   0
+ 20     1.21  0.03 1.00/0.43/1.00 1.00 1.00 0.70   0
+ 21     0.78  0.03 1.00/0.72/1.00 1.00 1.00 0.70   0
+ 22     0.07  0.03 1.00/0.99/1.00 1.00 1.00 0.70   0
+ 23     0.13  0.03 1.00/0.97/1.00 1.00 1.00 0.70   0
+ 24     0.27  0.03 1.00/0.92/1.00 1.00 1.00 0.70   0
+ 25     0.55  0.03 1.00/0.76/1.00 1.00 1.00 0.70   0
+ 26     1.04  0.03 1.00/0.46/1.00 1.00 1.00 0.70   0
+ 27     1.14  0.03 1.00/0.55/1.00 1.00 1.00 0.70   0
+ 28     0.19  0.03 1.00/0.94/1.00 1.00 1.00 0.70   0
+ 29     0.00  0.03 1.00/1.00/1.00 1.00 1.00 0.70   0
+ 30     0.00  0.03 1.00/1.00/1.00 1.00 1.00 0.70   0
+[mcl] jury pruning marks: <100,100,100>, out of 100
+[mcl] jury pruning synopsis: <100.0 or really really really good> (cf -scheme, -do log)
+[mcl] output is in /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-clusters.txt
+[mcl] 2390 clusters found
+[mcl] output is in /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-clusters.txt
+
+Please cite:
+    Stijn van Dongen, Graph Clustering Via a Discrete Uncoupling Process,
+    SIAM Journal on Matrix Analysis and Applications, 30(1):121-141, 2008.
+    ( http://link.aip.org/link/?SJMAEL/30/121/1 )
+[23 Dec 26 15:12:35] MCL output ...................................: /root/polaribacter-pangenome/07_pangenome/clade_pangenomes/Clade_2-a/PAN/mcl-clusters.txt
+[23 Dec 26 15:12:35] Number of MCL clusters .......................: 2,390
+[23 Dec 26 15:14:29] * Your pangenome is ready with a total of 2,390 gene clusters across 11 genomes 
+[23 Dec 26 15:14:29] Bye.

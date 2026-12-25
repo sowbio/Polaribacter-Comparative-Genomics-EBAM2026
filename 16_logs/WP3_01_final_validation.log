@@ -1,0 +1,54 @@
+PASS : 20100330_Bin_63 | 26 tables identical
+PASS : 20100408_Bin_74 | 26 tables identical
+PASS : 20100408_Bin_85_1 | 26 tables identical
+PASS : 20100413_Bin_59 | 26 tables identical
+PASS : 20100413_Bin_64 | 26 tables identical
+PASS : 20100420_Bin_25 | 26 tables identical
+PASS : 20100420_Bin_62_1 | 26 tables identical
+PASS : 20100423_Bin_30 | 26 tables identical
+PASS : 20100423_Bin_63 | 26 tables identical
+PASS : 20100430_Bin_64 | 26 tables identical
+PASS : 20100430_Bin_65_1 | 26 tables identical
+PASS : 20100430_Bin_66_1 | 26 tables identical
+PASS : 20100504_Bin_100 | 26 tables identical
+PASS : 20100504_Bin_70_1 | 26 tables identical
+PASS : 20100504_Bin_96 | 26 tables identical
+PASS : 20100511_Bin_60 | 26 tables identical
+PASS : 20100511_Bin_62 | 26 tables identical
+PASS : 20100518_Bin_111 | 26 tables identical
+PASS : 20100518_Bin_42_1 | 26 tables identical
+PASS : 20100518_Bin_59 | 26 tables identical
+PASS : 20110428_Bin_126_1 | 26 tables identical
+PASS : 20110506_Bin_86_1 | 26 tables identical
+PASS : 20110509_Bin_30_1 | 26 tables identical
+PASS : 20110509_Bin_92 | 26 tables identical
+PASS : 20110512_Bin_48 | 26 tables identical
+PASS : 20110512_Bin_60 | 26 tables identical
+PASS : 20110512_Bin_84_1 | 26 tables identical
+PASS : 20110516_Bin_15_1 | 26 tables identical
+PASS : 20110516_Bin_82 | 26 tables identical
+PASS : 20110519_Bin_30_1 | 26 tables identical
+PASS : 20110519_Bin_54 | 26 tables identical
+PASS : 20110519_Bin_97 | 26 tables identical
+PASS : 20110523_Bin_132 | 26 tables identical
+PASS : 20110523_Bin_54_1 | 26 tables identical
+PASS : 20110530_Bin_44_1 | 26 tables identical
+PASS : 20120426_Bin_74_1 | 26 tables identical
+PASS : 20120503_Bin_22_2 | 26 tables identical
+PASS : 20120503_Bin_35_1 | 26 tables identical
+PASS : 20120510_Bin_20_2 | 26 tables identical
+PASS : 20120524_Bin_96_2 | 26 tables identical
+PASS : 20120607_Bin_88_1 | 26 tables identical
+PASS : Hel1_33_49 | 26 tables identical
+PASS : Hel1_33_78 | 26 tables identical
+PASS : Hel1_33_96 | 26 tables identical
+PASS : Hel1_85 | 26 tables identical
+PASS : Hel1_88 | 26 tables identical
+PASS : KT15 | 26 tables identical
+PASS : KT25b | 26 tables identical
+
+========== FINAL VALIDATION ==========
+Genomes validated: 48/48
+Non-annotation tables: IDENTICAL
+SQLite integrity: PASS
+PASS : WP3.01 FINAL VALIDATION

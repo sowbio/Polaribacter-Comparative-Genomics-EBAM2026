@@ -1,0 +1,212 @@
+=== PILOT INPUT ===
+Proteins: 1000
+PASS: PILOT INPUT
+=== METHOD: diamond ===
+Wed Dec 23 20:56:55 CET 2026
+2026-12-23 20:56:58,563 - dbcan.IO.fasta - INFO - Processing protein sequences
+2026-12-23 20:56:58,563 - dbcan.IO.fasta - INFO - Reading protein sequences from /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa
+2026-12-23 20:56:58,578 - dbcan.IO.fasta - INFO - Processed 1000 protein sequences to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/uniInput.faa
+2026-12-23 20:56:58,582 - root - INFO - DIAMOND CAZy...
+2026-12-23 20:57:01,898 - dbcan.annotation.diamond - INFO - Running DIAMOND BLASTp: diamond blastp --db /root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913/CAZy.dmnd --query /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/uniInput.faa --out /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/diamond.out --outfmt 6 --evalue 1e-102 --max-target-seqs 1 --threads 2 --verbose
+2026-12-23 21:11:06,317 - dbcan.annotation.diamond - INFO - DIAMOND BLASTp completed in 844.40s
+2026-12-23 21:11:07,456 - dbcan.annotation.diamond - INFO - Results formatted and saved to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/diamond.out
+2026-12-23 21:11:07,473 - root - INFO - DIAMOND CAZy done
+2026-12-23 21:11:07,573 - root - INFO - Created empty dbCAN HMM results file (not in methods) -> dbCAN_hmm_results.tsv
+2026-12-23 21:11:07,598 - root - INFO - Created empty dbCAN-sub results file (not in methods) -> dbCANsub_hmm_results.tsv
+2026-12-23 21:11:07,602 - root - INFO - Created empty dbCAN-sub raw file (not in methods) -> dbCANsub_hmm_raw.tsv
+2026-12-23 21:11:07,602 - root - INFO - generate overview of CAZymes...
+2026-12-23 21:11:08,069 - dbcan.IO.OverviewGenerator - INFO - Loaded 76 rows from diamond results
+2026-12-23 21:11:08,158 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from dbcan_sub results
+2026-12-23 21:11:08,311 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from dbcan_hmm results
+2026-12-23 21:11:08,785 - dbcan.IO.OverviewGenerator - INFO - Aggregated overview saved to: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/overview.tsv
+2026-12-23 21:11:08,826 - root - INFO - CAZyme overview generated
+	Command being timed: "conda run --no-capture-output -n dbcan_env run_dbcan CAZyme_annotation --input_raw_data /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa --mode protein --output_dir /root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond --db_dir /root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913 --methods diamond --threads 2 --large --large_dbsub --memory_safety_factor 0.3 --memory_safety_factor_dbsub 0.3 --log-level INFO --verbose_option"
+	User time (seconds): 1576.17
+	System time (seconds): 59.42
+	Percent of CPU this job got: 189%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:21.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3155892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 658
+	Minor (reclaiming a frame) page faults: 930463
+	Voluntary context switches: 57229
+	Involuntary context switches: 1728
+	Swaps: 0
+	File system inputs: 4428384
+	File system outputs: 14592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+PASS: diamond
+Wed Dec 23 21:11:16 CET 2026
+total 388K
+-rw-r--r-- 1 root root  116 Dec 23 21:11 dbCAN_hmm_results.tsv
+-rw-r--r-- 1 root root  116 Dec 23 21:11 dbCANsub_hmm_raw.tsv
+-rw-r--r-- 1 root root  158 Dec 23 21:11 dbCANsub_hmm_results.tsv
+-rw-r--r-- 1 root root 6.6K Dec 23 21:11 diamond.out
+-rw-r--r-- 1 root root 3.1K Dec 23 21:11 overview.tsv
+-rw-r--r-- 1 root root 362K Dec 23 20:56 uniInput.faa
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.5Gi       3.2Gi       1.1Mi       1.2Gi       4.2Gi
+Swap:          4.0Gi        64Mi       3.9Gi
+=== METHOD: hmm ===
+Wed Dec 23 21:11:16 CET 2026
+2026-12-23 21:11:27,963 - dbcan.IO.fasta - INFO - Processing protein sequences
+2026-12-23 21:11:27,964 - dbcan.IO.fasta - INFO - Reading protein sequences from /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa
+2026-12-23 21:11:27,998 - dbcan.IO.fasta - INFO - Processed 1000 protein sequences to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/uniInput.faa
+2026-12-23 21:11:30,163 - root - INFO - Created empty diamond results file (not in methods) -> diamond.out
+2026-12-23 21:11:30,176 - root - INFO - pyhmmer vs dbCAN-HMM...
+2026-12-23 21:11:30,443 - dbcan.utils.memory_monitor - INFO - Memory status [Before HMM search]: RSS=116.7MB, Available=4183.8MB, Usage=29.4%
+2026-12-23 21:11:30,443 - dbcan.annotation.pyhmmer_search - INFO - Running HMM search: hmm=dbCAN.hmm input=uniInput.faa out=dbCAN_hmm_results.tsv evalue=1e-15 cov=0.35 cpus=2
+2026-12-23 21:11:41,514 - dbcan.annotation.pyhmmer_search - INFO - Using fixed HMMER Z=875 for dbCAN.hmm
+2026-12-23 21:11:41,618 - dbcan.annotation.pyhmmer_search - INFO - Input size: 0.4MB, HMM size: 123.8MB, Available: 4183.8MB, large_mode=True, preload_targets=False, preload_hmms=False, force_batching=True, csv_buffer_size=5000, retry=0/3
+2026-12-23 21:11:41,679 - dbcan.annotation.pyhmmer_search - INFO - Auto-calculated batch size: 31133 sequences (file_size: 0.4MB, estimated_seqs: 35, avg_seq_size: 0.010MB, retry: 0)
+2026-12-23 21:12:00,458 - dbcan.utils.memory_monitor - INFO - Memory report [HMM search]: Initial=116.7MB, Current=185.3MB, Peak=185.3MB (After HMM search), Increase=68.6MB, Usage=30.5%, Checkpoints=1, Elapsed=30.0s
+2026-12-23 21:12:00,476 - dbcan.annotation.pyhmmer_search - INFO - dbCAN.hmm search completed. Hits: 217, Sequences: 1000, Batches: 1, Time: 30.02s, Retries: 0, Memory warnings: 0
+2026-12-23 21:12:00,618 - dbcan.process.process_utils - INFO - process_results loaded 217 hits from temp file /root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/dbCAN_hmm_results.tsv.raw.tsv in 0.07s
+2026-12-23 21:12:00,793 - dbcan.process.process_utils - INFO - filter_overlaps: processing 217 rows across 41 targets (avg 5.3 hits/target)
+2026-12-23 21:12:00,907 - dbcan.process.process_utils - INFO - filter_overlaps: reduced 217 rows to 47 rows across 41 targets in 0.11s
+2026-12-23 21:12:00,916 - dbcan.process.process_utils - INFO - process_results: filtered overlaps from 217 to 47 rows in 0.13s
+2026-12-23 21:12:00,941 - dbcan.process.process_utils - INFO - process_results: wrote filtered results to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/dbCAN_hmm_results.tsv
+2026-12-23 21:12:00,950 - root - INFO - HMMER dbCAN done
+2026-12-23 21:12:00,955 - root - INFO - Created empty dbCAN-sub results file (not in methods) -> dbCANsub_hmm_results.tsv
+2026-12-23 21:12:00,958 - root - INFO - Created empty dbCAN-sub raw file (not in methods) -> dbCANsub_hmm_raw.tsv
+2026-12-23 21:12:00,958 - root - INFO - generate overview of CAZymes...
+2026-12-23 21:12:01,001 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from diamond results
+2026-12-23 21:12:01,007 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from dbcan_sub results
+2026-12-23 21:12:01,013 - dbcan.IO.OverviewGenerator - INFO - Loaded 47 rows from dbcan_hmm results
+2026-12-23 21:12:01,045 - dbcan.IO.OverviewGenerator - INFO - Aggregated overview saved to: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/overview.tsv
+2026-12-23 21:12:01,045 - root - INFO - CAZyme overview generated
+	Command being timed: "conda run --no-capture-output -n dbcan_env run_dbcan CAZyme_annotation --input_raw_data /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa --mode protein --output_dir /root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm --db_dir /root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913 --methods hmm --threads 2 --large --large_dbsub --memory_safety_factor 0.3 --memory_safety_factor_dbsub 0.3 --log-level INFO --verbose_option"
+	User time (seconds): 56.97
+	System time (seconds): 25.23
+	Percent of CPU this job got: 151%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 191904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 277
+	Minor (reclaiming a frame) page faults: 98648
+	Voluntary context switches: 2532
+	Involuntary context switches: 162
+	Swaps: 0
+	File system inputs: 355032
+	File system outputs: 1568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+PASS: hmm
+Wed Dec 23 21:12:10 CET 2026
+total 388K
+-rw-r--r-- 1 root root 4.7K Dec 23 21:12 dbCAN_hmm_results.tsv
+-rw-r--r-- 1 root root  116 Dec 23 21:12 dbCANsub_hmm_raw.tsv
+-rw-r--r-- 1 root root  158 Dec 23 21:12 dbCANsub_hmm_results.tsv
+-rw-r--r-- 1 root root  113 Dec 23 21:11 diamond.out
+-rw-r--r-- 1 root root 2.1K Dec 23 21:12 overview.tsv
+-rw-r--r-- 1 root root 362K Dec 23 21:11 uniInput.faa
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.5Gi       3.1Gi       1.1Mi       1.4Gi       4.2Gi
+Swap:          4.0Gi        64Mi       3.9Gi
+=== METHOD: dbCANsub ===
+Wed Dec 23 21:12:11 CET 2026
+2026-12-23 21:12:22,860 - dbcan.IO.fasta - INFO - Processing protein sequences
+2026-12-23 21:12:22,865 - dbcan.IO.fasta - INFO - Reading protein sequences from /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa
+2026-12-23 21:12:22,922 - dbcan.IO.fasta - INFO - Processed 1000 protein sequences to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/uniInput.faa
+2026-12-23 21:12:25,535 - root - INFO - Created empty diamond results file (not in methods) -> diamond.out
+2026-12-23 21:12:25,547 - root - INFO - Created empty dbCAN HMM results file (not in methods) -> dbCAN_hmm_results.tsv
+2026-12-23 21:12:25,548 - root - INFO - pyhmmer vs dbCAN-sub-HMM...
+2026-12-23 21:12:25,785 - dbcan.annotation.pyhmmer_search - INFO - Starting PyHMMERDBCANSUBProcessor.run()
+2026-12-23 21:12:25,796 - dbcan.utils.memory_monitor - INFO - Memory status [Before HMM search]: RSS=116.5MB, Available=4183.8MB, Usage=29.4%
+2026-12-23 21:12:25,797 - dbcan.annotation.pyhmmer_search - INFO - Running HMM search: hmm=dbCAN-sub.hmm input=uniInput.faa out=dbCANsub_hmm_raw.tsv evalue=1e-15 cov=0.35 cpus=2
+2026-12-23 21:15:04,178 - dbcan.annotation.pyhmmer_search - INFO - Using fixed HMMER Z=53411 for dbCAN-sub.hmm
+2026-12-23 21:15:04,190 - dbcan.annotation.pyhmmer_search - INFO - Large mode + large HMM file (4894.7MB): disabling HMM preload for safety (will use streaming mode)
+2026-12-23 21:15:04,206 - dbcan.annotation.pyhmmer_search - INFO - Input size: 0.4MB, HMM size: 4894.7MB, Available: 4183.8MB, large_mode=True, preload_targets=False, preload_hmms=False, force_batching=True, csv_buffer_size=5000, retry=0/3
+2026-12-23 21:15:04,223 - dbcan.annotation.pyhmmer_search - INFO - Auto-calculated batch size: 31174 sequences (file_size: 0.4MB, estimated_seqs: 35, avg_seq_size: 0.010MB, retry: 0)
+2026-12-23 21:18:21,289 - dbcan.utils.memory_monitor - INFO - Memory report [HMM search]: Initial=116.5MB, Current=186.1MB, Peak=186.0MB (After HMM search), Increase=69.6MB, Usage=30.8%, Checkpoints=1, Elapsed=355.5s
+2026-12-23 21:18:21,299 - dbcan.annotation.pyhmmer_search - INFO - dbCAN-sub.hmm search completed. Hits: 6059, Sequences: 1000, Batches: 1, Time: 355.50s, Retries: 0, Memory warnings: 0
+2026-12-23 21:18:21,416 - dbcan.process.process_utils - INFO - process_results loaded 6059 hits from temp file /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_raw.tsv.raw.tsv in 0.04s
+2026-12-23 21:18:21,491 - dbcan.process.process_utils - INFO - filter_overlaps: processing 6059 rows across 47 targets (avg 128.9 hits/target)
+2026-12-23 21:18:21,897 - dbcan.process.process_utils - INFO - filter_overlaps: reduced 6059 rows to 56 rows across 47 targets in 0.41s
+2026-12-23 21:18:21,915 - dbcan.process.process_utils - INFO - process_results: filtered overlaps from 6059 to 56 rows in 0.43s
+2026-12-23 21:18:21,991 - dbcan.process.process_utils - INFO - process_results: wrote filtered results to /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_raw.tsv
+2026-12-23 21:18:22,009 - dbcan.annotation.pyhmmer_search - INFO - HMM search completed successfully
+2026-12-23 21:18:22,009 - dbcan.annotation.pyhmmer_search - INFO - Calling process_dbcan_sub() to process results
+2026-12-23 21:18:22,011 - dbcan.process.process_dbcan_sub - INFO - Starting dbCAN-sub processing. Input: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_raw.tsv, Output: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_results.tsv
+2026-12-23 21:18:22,011 - dbcan.process.process_dbcan_sub - INFO - DBCAN_SUB_COLUMN_NAMES found: 14 columns: ['Subfam Name', 'Subfam Composition', 'Subfam EC', 'Substrate', 'HMM Length']...
+2026-12-23 21:18:22,129 - dbcan.process.process_dbcan_sub - INFO - Successfully processed dbCAN-sub results (56 entries) -> dbCANsub_hmm_results.tsv
+2026-12-23 21:18:22,130 - dbcan.process.process_dbcan_sub - INFO - Output file exists: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_results.tsv (size: 7166 bytes)
+2026-12-23 21:18:22,130 - dbcan.annotation.pyhmmer_search - INFO - PyHMMERDBCANSUBProcessor.run() completed
+2026-12-23 21:18:22,132 - root - INFO - dbCAN-sub HMM done
+2026-12-23 21:18:22,132 - root - INFO - generate overview of CAZymes...
+2026-12-23 21:18:22,176 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from diamond results
+2026-12-23 21:18:22,180 - dbcan.IO.OverviewGenerator - INFO - Loaded 56 rows from dbcan_sub results
+2026-12-23 21:18:22,184 - dbcan.IO.OverviewGenerator - INFO - Loaded 0 rows from dbcan_hmm results
+2026-12-23 21:18:22,215 - dbcan.IO.OverviewGenerator - INFO - Aggregated overview saved to: /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/overview.tsv
+2026-12-23 21:18:22,217 - root - INFO - CAZyme overview generated
+	Command being timed: "conda run --no-capture-output -n dbcan_env run_dbcan CAZyme_annotation --input_raw_data /root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa --mode protein --output_dir /root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub --db_dir /root/polaribacter-pangenome/09_cazymes/databases/dbcan_v5_2_20250913 --methods dbCANsub --threads 2 --large --large_dbsub --memory_safety_factor 0.3 --memory_safety_factor_dbsub 0.3 --log-level INFO --verbose_option"
+	User time (seconds): 540.67
+	System time (seconds): 141.69
+	Percent of CPU this job got: 182%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:14.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 215312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 356
+	Minor (reclaiming a frame) page faults: 107198
+	Voluntary context switches: 65284
+	Involuntary context switches: 1100
+	Swaps: 0
+	File system inputs: 20105144
+	File system outputs: 2960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+PASS: dbCANsub
+Wed Dec 23 21:18:25 CET 2026
+total 392K
+-rw-r--r-- 1 root root  116 Dec 23 21:12 dbCAN_hmm_results.tsv
+-rw-r--r-- 1 root root 6.9K Dec 23 21:18 dbCANsub_hmm_raw.tsv
+-rw-r--r-- 1 root root 7.0K Dec 23 21:18 dbCANsub_hmm_results.tsv
+-rw-r--r-- 1 root root  113 Dec 23 21:12 diamond.out
+-rw-r--r-- 1 root root 2.9K Dec 23 21:18 overview.tsv
+-rw-r--r-- 1 root root 362K Dec 23 21:12 uniInput.faa
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.5Gi       311Mi       1.1Mi       4.1Gi       4.3Gi
+Swap:          4.0Gi        65Mi       3.9Gi
+=== OUTPUT INVENTORY ===
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/uniInput.faa	369978 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/overview.tsv	3092 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/dbCAN_hmm_results.tsv	116 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/diamond.out	6717 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/dbCANsub_hmm_results.tsv	158 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/diamond/dbCANsub_hmm_raw.tsv	116 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/pilot_1000.faa	369978 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/uniInput.faa	369978 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/overview.tsv	2082 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/dbCAN_hmm_results.tsv	4788 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/diamond.out	113 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/dbCANsub_hmm_results.tsv	158 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/hmm/dbCANsub_hmm_raw.tsv	116 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/uniInput.faa	369978 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/overview.tsv	2891 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCAN_hmm_results.tsv	116 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/diamond.out	113 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_results.tsv	7166 bytes
+/root/polaribacter-pangenome/09_cazymes/WP5_pilot/dbCANsub/dbCANsub_hmm_raw.tsv	6964 bytes
+PASS: ALL PILOT METHODS COMPLETE

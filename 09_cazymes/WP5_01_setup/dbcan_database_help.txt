@@ -1,0 +1,65 @@
+                                                                                
+ Usage: run_dbcan database [OPTIONS]                                            
+                                                                                
+ download dbCAN databases.                                                      
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│    --verbose              -v                          Shortcut for           │
+│                                                       --log-level DEBUG      │
+│                                                       (overrides --log-level │
+│                                                       if both are passed).   │
+│    --log-file                 PATH                    Log file path          │
+│                                                       (truncates each run);  │
+│                                                       mirrors console when   │
+│                                                       set.                   │
+│    --log-level                [DEBUG|INFO|WARNING|ER  Python logging level   │
+│                               ROR|CRITICAL]           for run_dbcan and      │
+│                                                       nested subcommands     │
+│                                                       (including easy_CGC /  │
+│                                                       easy_substrate steps). │
+│                                                       DEBUG shows diagnostic │
+│                                                       messages where         │
+│                                                       implemented. [default: │
+│                                                       WARNING]               │
+│    --verify-ssl/--no-ver                              Verify TLS             │
+│    ify-ssl                                            certificates for HTTPS │
+│                                                       downloads              │
+│                                                       (--no-verify-ssl:      │
+│                                                       insecure, not          │
+│                                                       recommended).          │
+│                                                       [default: verify-ssl]  │
+│    --no-overwrite                                     If set, skip           │
+│                                                       downloading files that │
+│                                                       already exist in       │
+│                                                       db_dir.                │
+│    --resume/--no-resume                               Resume partial         │
+│                                                       downloads when         │
+│                                                       supported              │
+│                                                       (--no-resume: always   │
+│                                                       fetch from scratch).   │
+│                                                       [default: resume]      │
+│    --retries                  INTEGER                 Retries for transient  │
+│                                                       HTTP/S3 download       │
+│                                                       failures. [default: 3] │
+│    --timeout                  INTEGER                 HTTP(S) request        │
+│                                                       timeout in seconds per │
+│                                                       download attempt.      │
+│                                                       [default: 30]          │
+│    --aws_s3                                           Download from the      │
+│                                                       pinned AWS S3 release; │
+│                                                       omit for HTTP          │
+│                                                       db_current (moving     │
+│                                                       snapshot).             │
+│    --cgc/--no-cgc                                     With --cgc (default):  │
+│                                                       download CGC-related   │
+│                                                       DB assets. With        │
+│                                                       --no-cgc: skip them    │
+│                                                       (database subcommand   │
+│                                                       only). [default: cgc]  │
+│ *  --db_dir                   DIRECTORY               Directory containing   │
+│                                                       dbCAN database files   │
+│                                                       (HMM, DIAMOND, etc.).  │
+│                                                       [required]             │
+│    --help                                             Show this message and  │
+│                                                       exit.                  │
+╰──────────────────────────────────────────────────────────────────────────────╯

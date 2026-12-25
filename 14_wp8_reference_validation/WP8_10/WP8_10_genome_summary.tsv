@@ -1,0 +1,12 @@
+genome	completeness	motif_CBM4_GH17_GH30	n_SusCD_pairs	n_motif_pairs	n_truncated_windows_15
+20100330_Bin_63	98.59	True	2	1	0
+20100408_Bin_85_1	98.59	True	3	1	1
+20100413_Bin_64	95.77	False	2	0	2
+20100420_Bin_25	87.32	False	2	0	2
+20100423_Bin_30	67.61	False	1	0	1
+20110428_Bin_126_1	98.59	True	3	1	2
+20110506_Bin_86_1	98.59	False	1	0	1
+20110509_Bin_92	63.38	True	3	1	2
+20110512_Bin_48	54.93	False	1	0	1
+20120524_Bin_96_2	94.37	True	1	1	1
+20120607_Bin_88_1	85.92	False	2	0	2

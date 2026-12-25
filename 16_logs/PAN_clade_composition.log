@@ -1,0 +1,103 @@
+========== LOADING DATA ==========
+Input validation: PASS
+
+========== DATASET VALIDATION ==========
+Assigned_44 | genomes=44
+MAG_only_41 | genomes=41
+MAG_filtered_36 | genomes=36
+MAG_strict_20 | genomes=20
+Isolates_7 | genomes=7
+
+========== CLADE COMPOSITION ==========
+        dataset      clade  genomes  mean_completeness  mean_total_clusters  Core_strict_mean_cluster_pct  Soft_core_exclusive_mean_cluster_pct  Shell_mean_cluster_pct  Cloud_exclusive_mean_cluster_pct  Genome_specific_mean_cluster_pct
+    Assigned_44        1-a        9              80.44              1927.00                         14.30                                 28.85                   46.91                              7.27                              2.67
+    Assigned_44        1-b        5              80.56              1836.80                         14.74                                 31.63                   37.63                             14.65                              1.35
+    Assigned_44        2-a       11              85.79              1882.45                         14.41                                 31.01                   50.65                              2.51                              1.41
+    Assigned_44        2-b        4              94.72              1862.50                         14.50                                 31.56                   48.40                              4.86                              0.68
+    Assigned_44        3-a        9              93.11              2516.11                         10.74                                 23.79                   62.16                              2.20                              1.11
+    Assigned_44        3-b        6              86.62              1975.17                         13.67                                 29.28                   41.61                             12.70                              2.74
+    MAG_only_41        1-a        9              80.44              1927.00                         14.30                                 28.85                   46.91                              7.27                              2.67
+    MAG_only_41        1-b        5              80.56              1836.80                         14.74                                 31.63                   37.63                             14.65                              1.35
+    MAG_only_41        2-a       11              85.79              1882.45                         14.41                                 31.01                   50.65                              2.51                              1.41
+    MAG_only_41        2-b        4              94.72              1862.50                         14.50                                 31.56                   48.40                              4.86                              0.68
+    MAG_only_41        3-a        6              90.38              2471.00                         10.93                                 24.20                   63.00                              1.64                              0.22
+    MAG_only_41        3-b        6              86.62              1975.17                         13.67                                 29.28                   41.61                             12.70                              2.74
+MAG_filtered_36        1-a        8              84.15              1927.38                         14.33                                 29.22                   46.77                              7.45                              2.23
+MAG_filtered_36        1-b        4              88.38              1882.00                         14.35                                 31.62                   37.96                             14.84                              1.24
+MAG_filtered_36        2-a        8              94.72              1923.88                         14.08                                 30.72                   50.86                              2.67                              1.67
+MAG_filtered_36        2-b        4              94.72              1862.50                         14.50                                 31.56                   48.40                              4.86                              0.68
+MAG_filtered_36        3-a        6              90.38              2471.00                         10.93                                 24.20                   63.00                              1.64                              0.22
+MAG_filtered_36        3-b        6              86.62              1975.17                         13.67                                 29.28                   41.61                             12.70                              2.74
+  MAG_strict_20        1-a        2              97.18              2273.50                         11.88                                 25.95                   46.80                             10.43                              4.94
+  MAG_strict_20        1-b        2              97.88              1897.50                         14.23                                 31.49                   38.31                             15.55                              0.42
+  MAG_strict_20        2-a        6              97.42              1971.83                         13.72                                 30.34                   50.99                              2.95                              2.01
+  MAG_strict_20        2-b        3              96.71              1865.00                         14.48                                 31.53                   48.47                              4.77                              0.75
+  MAG_strict_20        3-a        4              97.54              2483.50                         10.87                                 24.08                   63.19                              1.71                              0.15
+  MAG_strict_20        3-b        3              98.12              1952.33                         13.83                                 29.53                   42.56                             13.52                              0.56
+     Isolates_7        3-a        3              98.59              2606.33                         10.37                                 22.96                   60.46                              3.32                              2.90
+     Isolates_7 unassigned        4              98.59              3146.00                          8.63                                 18.90                   37.74                             14.91                             19.81
+
+========== QUALITY SENSITIVITY ==========
+
+Core_strict
+dataset  MAG_filtered_36  MAG_only_41  MAG_strict_20
+clade                                               
+1-a               14.331       14.298         11.876
+1-b               14.348       14.740         14.230
+2-a               14.083       14.411         13.718
+2-b               14.498       14.498         14.479
+3-a               10.928       10.928         10.872
+3-b               13.674       13.674         13.833
+
+Soft_core_exclusive
+dataset  MAG_filtered_36  MAG_only_41  MAG_strict_20
+clade                                               
+1-a               29.223       28.852         25.950
+1-b               31.618       31.635         31.490
+2-a               30.721       31.014         30.341
+2-b               31.558       31.558         31.529
+3-a               24.203       24.203         24.080
+3-b               29.280       29.280         29.527
+
+Shell
+dataset  MAG_filtered_36  MAG_only_41  MAG_strict_20
+clade                                               
+1-a               46.769       46.914         46.800
+1-b               37.959       37.626         38.312
+2-a               50.859       50.655         50.987
+2-b               48.401       48.401         48.470
+3-a               63.003       63.003         63.188
+3-b               41.607       41.607         42.558
+
+Cloud_exclusive
+dataset  MAG_filtered_36  MAG_only_41  MAG_strict_20
+clade                                               
+1-a                7.446        7.271         10.432
+1-b               14.839       14.649         15.547
+2-a                2.672        2.514          2.949
+2-b                4.859        4.859          4.771
+3-a                1.643        1.643          1.709
+3-b               12.703       12.703         13.523
+
+Genome_specific
+dataset  MAG_filtered_36  MAG_only_41  MAG_strict_20
+clade                                               
+1-a                2.232        2.665          4.942
+1-b                1.236        1.351          0.421
+2-a                1.667        1.406          2.006
+2-b                0.684        0.684          0.751
+3-a                0.223        0.223          0.151
+3-b                2.736        2.736          0.559
+
+========== EXPORT ==========
+
+========== FINAL VALIDATION ==========
+Datasets analyzed: 5/5
+Dataset-genome memberships: 148
+Dataset-clade combinations: 26
+Descriptive statistics rows: 676
+Percentage consistency: PASS
+Global core consistency: PASS
+Exported TSV files: 3
+
+PASS : CLADE PAN COMPOSITION

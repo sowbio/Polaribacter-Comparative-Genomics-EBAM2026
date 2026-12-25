@@ -1,0 +1,60 @@
+========== LOADING INPUTS ==========
+Input files: PASS
+
+========== GENOME METADATA ==========
+clade       genome_type
+1-a         mag             9
+1-b         mag             5
+2-a         mag            11
+2-b         mag             4
+3-a         isolate         3
+            mag             6
+3-b         mag             6
+unassigned  isolate         4
+Metadata validation: PASS
+
+========== PRESENCE MATRIX ==========
+Matrix shape: (9312, 48)
+Presence matrix: PASS
+
+========== CLADE PREVALENCE ==========
+Clade 1-a: 9 genomes
+Clade 1-b: 5 genomes
+Clade 2-a: 11 genomes
+Clade 2-b: 4 genomes
+Clade 3-a: 9 genomes
+Clade 3-b: 6 genomes
+Interclade distribution: PASS
+
+========== INDEPENDENT CLADE AUDIT ==========
+       genomes  pangenome_clusters  core_strict  clade_specific_clusters  clade_specific_core
+clade                                                                                        
+1-a          9                3128          761                      873                   24
+1-b          5                2209         1409                      482                   93
+2-a         11                2381         1254                      491                   28
+2-b          4                2010         1684                      115                   39
+3-a          9                2937         2302                      882                  456
+3-b          6                2602         1382                      671                   90
+Previous clade results: PASS
+
+========== UNASSIGNED ISOLATES ==========
+Unassigned isolates: 4
+Exclusive clusters: 3161
+
+========== EXPORT ==========
+Prevalence matrix: (9312, 16)
+Clade summary: (6, 5)
+Genome metadata: (48, 9)
+
+========== FINAL VALIDATION ==========
+Genomes: 48
+Assigned genomes: 44
+MAGs: 41
+Isolates: 7
+Assigned clades: 6
+Global clusters: 9312
+Clade-specific clusters: 3514
+Interclade core: 1273
+Exported TSV files: 3
+
+PASS : WP3.07A CLADE INPUT VALIDATION

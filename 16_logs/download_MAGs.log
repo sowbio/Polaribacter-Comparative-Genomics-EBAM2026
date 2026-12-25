@@ -1,0 +1,5 @@
++ set -euo pipefail
++ mkdir -p polaribacter_mags
++ cd polaribacter_mags
++ curl -sSfO https://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ814/ERZ814574/20110509_Bin_30_1-contigs.fa.gz
+curl: (7) Failed to connect to ftp.sra.ebi.ac.uk:443 after 74 ms: Could not connect to server

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Windows and macOS metadata
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.dmnd
+
+# Downloaded reference databases
+/09_cazymes/databases/
+
+# Backups
+/07_pangenome/backups/
+/08_functional_annotation/backups/
+
+# Regenerable pangenome intermediates
+diamond-search-results.txt
+diamond-search-results.txt.unique
+mcl-input.txt
+combined-aas.fa
+combined-aas.fa.unique
+
+# Redundant annotation inputs
+/09_cazymes/WP5_02_annotation/uniInput.faa
+/09_cazymes/WP5_02_HMM_annotation/hmm/uniInput.faa
+/09_cazymes/WP5_02_HMM_annotation/dbCANsub/uniInput.faa
+
+# Confidential configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+hosts.yml

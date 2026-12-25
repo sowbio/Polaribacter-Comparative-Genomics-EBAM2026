@@ -1,0 +1,17 @@
+========================================
+Souche : Hel1_88
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:48:03 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi -d retmax=0&usehistory=y&db=assembly&term=Hel1_88%5BAll%20Fields%5D&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+========================================
+Souche : KT15
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:48:07 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi -d retmax=0&usehistory=y&db=assembly&term=KT15%5BAll%20Fields%5D&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+ ERROR:  curl command failed ( Mon Dec 21 11:48:07 CET 2026 ) with: 56
+-X POST https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi -d query_key=1&WebEnv=MCID_6b2903e7957e5a591e001c2e&retstart=0&retmax=1&db=assembly&version=2.0&retmode=xml&tool=edirect&edirect=22.4&edirect_os=Linux
+HTTP/1.0 200 OK
+GCA_056053135.1	Escherichia coli (E. coli)	PDT003145544.1	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/056/053/135/GCA_056053135.1_PDT003145544.1

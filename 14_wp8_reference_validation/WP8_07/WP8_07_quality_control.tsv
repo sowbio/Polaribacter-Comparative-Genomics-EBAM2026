@@ -1,0 +1,6 @@
+pair_id	genome	n_genes	n_expected	count_ok	families_ok	truncated
+PAIR_00001	G20100330_Bin_63	32	32	True	True	False
+PAIR_00007	G20100408_Bin_85_1	32	32	True	True	False
+PAIR_00099	G20110428_Bin_126_1	32	32	True	True	False
+PAIR_00115	G20110509_Bin_92	32	32	True	True	False
+PAIR_00198	G20120524_Bin_96_2	18	18	True	True	True

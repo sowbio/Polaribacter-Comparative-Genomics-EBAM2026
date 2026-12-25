@@ -1,0 +1,84 @@
+=== INTRA-CLADE ANI BELOW 95% ===
+         genome_A          genome_B clade_A clade_B  completeness_A  completeness_B  ANI_mean  AF_min
+20110509_Bin_30_1 20110512_Bin_84_1     1-a     1-a           81.69            50.7   94.6261 65.7420
+20100518_Bin_42_1 20110512_Bin_84_1     1-a     1-a           70.42            50.7   94.7788 67.0412
+
+=== INTER-CLADE ANI >= 95% ===
+Pairs: 0
+Empty DataFrame
+Columns: [genome_A, genome_B, clade_A, clade_B, completeness_A, completeness_B, ANI_mean, AF_min]
+Index: []
+
+=== HIGH IDENTITY PAIRS ===
+ANI >= 99%: 105
+ANI >= 99% and AF >= 80%: 61
+ANI >= 99% and AF >= 90%: 34
+
+=== HIGH IDENTITY BY CLADE ===
+clade_A  clade_B
+1-a      1-a         8
+1-b      1-b         4
+2-a      2-a        52
+2-b      2-b         6
+3-a      3-a        28
+3-b      3-b         7
+
+=== QUALITY SUBSET: All_48 ===
+Genomes: 48
+Pairs: 1128
+
+2-a vs 2-b:
+       ANI_mean   AF_min
+count   44.0000  44.0000
+mean    90.9684  74.8825
+std      0.1457   7.1457
+min     90.4518  61.0329
+25%     90.9470  71.1792
+50%     91.0077  77.2966
+75%     91.0565  80.4978
+max     91.1626  85.7590
+
+=== QUALITY SUBSET: Filtered_43 ===
+Genomes: 43
+Pairs: 903
+
+2-a vs 2-b:
+       ANI_mean   AF_min
+count   32.0000  32.0000
+mean    91.0263  77.0967
+std      0.0623   4.4329
+min     90.8872  70.4392
+25%     90.9722  72.6709
+50%     91.0298  78.1710
+75%     91.0686  80.4978
+max     91.1626  85.7590
+
+=== QUALITY SUBSET: Strict_27 ===
+Genomes: 27
+Pairs: 351
+
+2-a vs 2-b:
+       ANI_mean   AF_min
+count   18.0000  18.0000
+mean    91.0136  78.2539
+std      0.0648   3.6079
+min     90.8872  72.0695
+25%     90.9636  76.0855
+50%     91.0214  78.2653
+75%     91.0584  80.5961
+max     91.1318  85.4714
+
+=== TOP 10 ANI ASYMMETRIES ===
+          genome_A          genome_B clade_A clade_B  completeness_A  completeness_B  ANI_mean  AF_min  ANI_A_to_B  ANI_B_to_A  ANI_difference
+   20110512_Bin_48   20100408_Bin_74     2-a     3-a           54.93           94.37   77.9529 22.1610     78.2760     77.6298          0.6462
+  20110523_Bin_132 20120510_Bin_20_2     1-b     1-b           98.59           49.30   97.5283 59.6844     97.2151     97.8415          0.6264
+  20100504_Bin_100 20100504_Bin_70_1     2-b     3-b           97.18           98.59   78.4322 31.4417     78.1605     78.7039          0.5434
+ 20120510_Bin_20_2 20100504_Bin_70_1     1-b     3-b           49.30           98.59   78.8242 35.4294     78.5650     79.0833          0.5183
+   20110509_Bin_92   20110512_Bin_48     2-a     2-a           63.38           54.93   99.5360 64.0299     99.2819     99.7902          0.5083
+   20100330_Bin_63   20110512_Bin_48     2-a     2-a           98.59           54.93   99.6438 61.1111     99.3947     99.8929          0.4982
+   20110516_Bin_82 20120510_Bin_20_2     1-b     1-b           84.51           49.30   97.6491 60.3829     97.4028     97.8954          0.4926
+20110428_Bin_126_1   20110512_Bin_48     2-a     2-a           98.59           54.93   99.6245 61.4846     99.3783     99.8707          0.4924
+ 20110519_Bin_30_1 20110516_Bin_15_1     1-a     3-b           84.51           77.46   79.0127 36.6516     79.2519     78.7734          0.4785
+ 20120426_Bin_74_1 20120503_Bin_35_1     1-a     1-a           98.59           83.10   99.2650 52.7621     99.0262     99.5039          0.4777
+
+ANI audit completed.

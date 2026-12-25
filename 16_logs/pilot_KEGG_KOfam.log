@@ -1,0 +1,82 @@
+                                                                               
+CITATION
+===============================================
+Anvi'o will annotate your database with the KEGG KOfam database, as described in
+Aramaki et al (doi:10.1093/bioinformatics/btz859) When you publish your
+findings, please do not forget to properly credit this work.
+
+                                                                               nt-KOs will be annotated .....................: False
+                                                                               Modules database .............................: An existing database, /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/MODULES.db, has been loaded.
+                                                                               Modules ......................................: 557 found
+                                                                               BRITE KO hierarchies .........................: 57 found
+                                                                               Contigs DB ...................................: Initialized: 03_contigs_db/20110509_Bin_30_1.db (v. 24)
+                                                                               
+WARNING
+===============================================
+You did not provide any gene caller ids. As a result, anvi'o will give you back
+sequences for every 2145 gene call stored in the contigs database.
+
+                                                                               
+THE MORE YOU KNOW 🌈
+===============================================
+Someone asked the Contigs Superclass to initialize only a subset of contig
+sequences. Usually this is a good thing and means that some good code somewhere
+is looking after you. Just FYI, this class will only know about 194 contig
+sequences instead of all the things in the database.
+
+                                                                               Output FASTA .................................: /tmp/tmp42ug75xd/AA_gene_sequences.fa
+                                                                               
+HMM Profiling for KOfam
+===============================================
+                                                                               Reference ....................................: unknown
+                                                                               Kind .........................................: unknown
+                                                                               Alphabet .....................................: AA
+                                                                               Context ......................................: GENE
+                                                                               Domain .......................................: N/A
+                                                                               HMM model path ...............................: /root/miniconda3/envs/anvio-9/lib/python3.10/site-packages/anvio/data/misc/KEGG/HMMs/Kofam.hmm
+                                                                               Number of genes in HMM model .................: 25,976
+                                                                               Number of sequences in database ..............: 2,145
+                                                                               Noise cutoff term(s) .........................: None
+                                                                               Number of CPUs will be used for search .......: 4
+                                                                               HMMer program used for search ................: hmmsearch
+                                                                               Temporary work dir ...........................: /tmp/tmp38lc06ow
+                                                                               Log file for thread 0 ........................: /tmp/tmp38lc06ow/AA_gene_sequences.fa.0_log
+                                                                               Log file for thread 1 ........................: /tmp/tmp38lc06ow/AA_gene_sequences.fa.1_log
+                                                                               Log file for thread 2 ........................: /tmp/tmp38lc06ow/AA_gene_sequences.fa.2_log
+                                                                               Log file for thread 3 ........................: /tmp/tmp38lc06ow/AA_gene_sequences.fa.3_log
+                                                                               
+Done with KOfam 🎊
+
+                                                                               Number of raw hits in table file .............: 44,479
+                                                                               
+HMM hit parsing for KOfams
+===============================================
+                                                                               HMM output table .............................: /tmp/tmp38lc06ow/hmm.table
+                                                                               Number of weak hits removed by HMMER parser ..: 0
+                                                                               Number of hits in annotation dict  ...........: 44,479
+                                                                               Number of weak hits removed by KOfam parser ..: 43,473
+                                                                               Number of annotations added for KOfam ........: 1,006
+                                                                               Current number of annotations in functions dictionary : 1,006
+                                                                               
+WARNING
+===============================================
+Anvi'o will now re-visit genes without KOfam annotations to see if potentially
+valid functional annotations were missed. These genes will be annotated with a
+KO only if all KOfam hits to this gene with e-value <= 1e-05 and bitscore >
+(0.75 * KEGG threshold) are hits to the same KO. Just so you know what is going
+on here. If this sounds like A Very Bad Idea to you, then please feel free to
+turn off this behavior with the flag --skip-bitscore-heuristic or to change the
+e-value/bitscore parameters (see the help page for more info).
+
+                                                                               Number of decent hits added back after relaxing bitscore threshold : 157
+                                                                               Total number of hits in annotation dictionary after adding these back : 1,163
+                                                                               Gene functions ...............................: 1,163 function calls from 1 source (KOfam) for 1,143 unique gene calls have been added to the contigs database.
+                                                                               Gene functions ...............................: 349 function calls from 1 source (KEGG_Module) for 343 unique gene calls have been added to the contigs database.
+                                                                               Gene functions ...............................: 349 function calls from 1 source (KEGG_Class) for 343 unique gene calls have been added to the contigs database.
+                                                                               Gene functions ...............................: 1,162 function calls from 1 source (KEGG_BRITE) for 1,142 unique gene calls have been added to the contigs database.
+                                                                               
+* Cleaning up the temp directory (you can use `--debug` if you would like to keep
+  it for testing purposes)
+
+                                                                               
+✓ run_kegg_kofams.py took 0:05:29.908091

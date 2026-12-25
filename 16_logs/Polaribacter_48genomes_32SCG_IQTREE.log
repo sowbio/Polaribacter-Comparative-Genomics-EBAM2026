@@ -1,0 +1,362 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    LAPTOP-4QMQAE2N (AVX2, FMA3, 5 GB RAM)
+Command: iqtree -s 05_phylogenomics/concatenated/Bacteria71_32SCG_clean.faa -p 05_phylogenomics/concatenated/Bacteria71_32SCG_clean_partitions.nex -m MFP+MERGE -B 1000 --alrt 1000 -T 4 --seed 42 --prefix 05_phylogenomics/trees/Polaribacter_48genomes_32SCG
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec 21 15:34:10 2026
+Kernel:  AVX+FMA - 4 threads (16 CPU cores detected)
+
+Reading partition model file 05_phylogenomics/concatenated/Bacteria71_32SCG_clean_partitions.nex ...
+Partition file is in NEXUS format...
+Reading alignment file 05_phylogenomics/concatenated/Bacteria71_32SCG_clean.faa ... Fasta format detected
+Reading fasta file: done in 0.01036 secs using 85.73% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0193682 secs using 266.5% CPU
+Alignment has 48 sequences with 4807 columns, 2197 distinct patterns
+1176 parsimony-informative, 198 singleton sites, 3433 constant sites
+                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000113964 secs using 97.4% CPU
+   1  G20100413_Bin_59       4.95%    passed    100.00%
+   2  G20100504_Bin_96      12.46%    passed    100.00%
+   3  GHel1_33_96            4.95%    passed    100.00%
+   4  GKT15                  4.60%    passed     99.97%
+   5  G20100413_Bin_64       3.74%    passed    100.00%
+   6  G20100518_Bin_59      28.17%    passed     98.77%
+   7  G20120607_Bin_88_1    19.51%    passed     98.80%
+   8  G20100430_Bin_64       5.82%    passed    100.00%
+   9  G20100430_Bin_66_1    21.09%    passed     99.45%
+  10  G20110428_Bin_126_1    3.74%    passed    100.00%
+  11  G20100420_Bin_25       6.82%    passed    100.00%
+  12  GHel1_33_78            5.12%    passed    100.00%
+  13  G20110519_Bin_54      21.03%    passed     94.97%
+  14  G20110509_Bin_30_1    25.38%    passed    100.00%
+  15  G20110516_Bin_15_1     5.82%    passed     99.96%
+  16  G20110512_Bin_48      42.02%    passed     37.07%
+  17  G20100423_Bin_63       4.95%    passed    100.00%
+  18  G20100504_Bin_70_1     3.95%    passed    100.00%
+  19  G20110523_Bin_132      3.52%    passed    100.00%
+  20  G20110530_Bin_44_1    29.79%    passed     99.53%
+  21  G20100330_Bin_63       3.74%    passed    100.00%
+  22  G20120503_Bin_22_2    13.88%    passed     99.62%
+  23  GHel1_85               4.51%    passed    100.00%
+  24  G20100518_Bin_111     10.32%    passed     99.96%
+  25  G20110506_Bin_86_1     3.74%    passed    100.00%
+  26  G20100408_Bin_85_1     3.74%    passed    100.00%
+  27  G20110509_Bin_92      30.85%    passed     54.62%
+  28  G20100423_Bin_30      33.10%    passed     92.57%
+  29  G20110523_Bin_54_1    44.75%    passed     10.70%
+  30  GHel1_88               4.64%    passed     99.98%
+  31  G20100518_Bin_42_1    17.81%    passed     99.97%
+  32  GHel1_33_49            4.95%    passed    100.00%
+  33  GKT25b                 4.08%    passed    100.00%
+  34  G20120510_Bin_20_2    40.34%    passed     62.82%
+  35  G20110512_Bin_60       3.06%    passed    100.00%
+  36  G20120524_Bin_96_2     3.74%    passed    100.00%
+  37  G20100430_Bin_65_1     3.52%    passed    100.00%
+  38  G20100420_Bin_62_1     4.56%    passed    100.00%
+  39  G20110512_Bin_84_1    47.49%    passed     27.13%
+  40  G20100408_Bin_74       8.28%    passed     99.99%
+  41  G20100511_Bin_60       3.60%    passed    100.00%
+  42  G20110516_Bin_82       9.86%    passed    100.00%
+  43  G20110519_Bin_30_1    24.88%    passed     97.25%
+  44  G20120426_Bin_74_1     4.10%    passed    100.00%
+  45  G20100504_Bin_100      5.37%    passed    100.00%
+  46  G20110519_Bin_97       3.52%    passed    100.00%
+  47  G20120503_Bin_35_1    10.09%    passed    100.00%
+  48  G20100511_Bin_62       3.89%    passed    100.00%
+****  TOTAL                 12.79%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: No CharPartition defined, use all CharSets
+Loading 32 partitions...
+Identifying sites to remove: done in 0.0002141 secs using 352.2% CPU
+Identifying sites to remove: done in 0.000139952 secs using 285.8% CPU
+Identifying sites to remove: done in 0.000437021 secs using 363.8% CPU
+Identifying sites to remove: done in 0.000792027 secs using 283.5% CPU
+Identifying sites to remove: done in 0.00012207 secs using 387.5% CPU
+Identifying sites to remove: done in 0.000527859 secs using 404.8% CPU
+Identifying sites to remove: done in 0.000332117 secs using 396.2% CPU
+Identifying sites to remove: done in 0.00019908 secs using 402.4% CPU
+Identifying sites to remove: done in 0.000307083 secs using 400.5% CPU
+Identifying sites to remove: done in 0.000531912 secs using 353.3% CPU
+Identifying sites to remove: done in 0.00103378 secs using 278.1% CPU
+Identifying sites to remove: done in 0.000421047 secs using 273.8% CPU
+Identifying sites to remove: done in 0.000360966 secs using 394.8% CPU
+Identifying sites to remove: done in 0.000516176 secs using 382.8% CPU
+Identifying sites to remove: done in 0.00063014 secs using 406.6% CPU
+Identifying sites to remove: done in 0.000646114 secs using 392.7% CPU
+Identifying sites to remove: done in 0.0012691 secs using 385.3% CPU
+Identifying sites to remove: done in 9.58443e-05 secs using 255.6% CPU
+Identifying sites to remove: done in 0.000459909 secs using 398.1% CPU
+Identifying sites to remove: done in 0.000308037 secs using 318.5% CPU
+Identifying sites to remove: done in 0.000741959 secs using 390.3% CPU
+Identifying sites to remove: done in 0.000609875 secs using 409.1% CPU
+Identifying sites to remove: done in 0.00102901 secs using 352.1% CPU
+Identifying sites to remove: done in 4.50611e-05 secs using 324% CPU
+Identifying sites to remove: done in 6.00815e-05 secs using 274.6% CPU
+Identifying sites to remove: done in 6.19888e-05 secs using 133.9% CPU
+Identifying sites to remove: done in 0.00016284 secs using 514.6% CPU
+Identifying sites to remove: done in 0.000660896 secs using 292.6% CPU
+Identifying sites to remove: done in 0.000666857 secs using 296.6% CPU
+Identifying sites to remove: done in 3.60012e-05 secs using 258.3% CPU
+Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
+1		46	372	120	237	MFP+MERGE	ADK
+2		43	205	68	125	MFP+MERGE	GrpE
+3		48	132	33	95	MFP+MERGE	RBFA
+4		44	184	66	109	MFP+MERGE	RRF
+5		46	241	130	104	MFP+MERGE	RecO_C
+6		43	145	63	76	MFP+MERGE	Ribonuclease_P
+7		43	151	21	127	MFP+MERGE	Ribosomal_L13
+8		46	161	30	122	MFP+MERGE	Ribosomal_L17
+9		44	116	29	82	MFP+MERGE	Ribosomal_L18p
+10		41	119	7	108	MFP+MERGE	Ribosomal_L20
+11		40	96	20	75	MFP+MERGE	Ribosomal_L23
+12		45	149	37	104	MFP+MERGE	Ribosomal_L27A
+13		46	103	14	86	MFP+MERGE	Ribosomal_L28
+14		46	66	8	57	MFP+MERGE	Ribosomal_L32p
+15		42	65	10	50	MFP+MERGE	Ribosomal_L35p
+16		40	209	57	142	MFP+MERGE	Ribosomal_L4
+17		42	181	32	140	MFP+MERGE	Ribosomal_L6
+18		45	148	30	105	MFP+MERGE	Ribosomal_L9_C
+19		40	101	3	98	MFP+MERGE	Ribosomal_S10
+20		42	127	12	113	MFP+MERGE	Ribosomal_S11
+21		41	121	8	108	MFP+MERGE	Ribosomal_S13
+22		45	102	13	86	MFP+MERGE	Ribosomal_S15
+23		45	197	45	135	MFP+MERGE	Ribosomal_S16
+24		45	349	114	220	MFP+MERGE	Ribosomal_S2
+25		41	83	22	57	MFP+MERGE	Ribosomal_S20p
+26		43	113	19	93	MFP+MERGE	Ribosomal_S6
+27		40	132	14	112	MFP+MERGE	Ribosomal_S8
+28		44	128	17	108	MFP+MERGE	Ribosomal_S9
+29		43	172	52	108	MFP+MERGE	RuvX
+30		48	113	45	66	MFP+MERGE	SecG
+31		44	155	35	116	MFP+MERGE	SmpB
+32		42	71	2	69	MFP+MERGE	eIF-1a
+Degree of missing data: 0.088
+Info: multi-threading strategy over partitions
+NOTE: G20100423_Bin_63 is identical to GHel1_33_96 but kept for subsequent analysis
+NOTE: G20110428_Bin_126_1 is identical to G20100413_Bin_64 but kept for subsequent analysis
+NOTE: G20110519_Bin_97 is identical to G20110523_Bin_132 but kept for subsequent analysis
+Identifying sites to remove: done in 0.000196934 secs using 295.5% CPU
+Identifying sites to remove: done in 9.39369e-05 secs using 450.3% CPU
+Identifying sites to remove: done in 6.8903e-05 secs using 383.1% CPU
+Identifying sites to remove: done in 0.000119209 secs using 369.9% CPU
+Identifying sites to remove: done in 0.000113964 secs using 369.4% CPU
+Identifying sites to remove: done in 7.60555e-05 secs using 449.7% CPU
+Identifying sites to remove: done in 7.89165e-05 secs using 408% CPU
+Identifying sites to remove: done in 7.89165e-05 secs using 390.3% CPU
+Identifying sites to remove: done in 5.98431e-05 secs using 406.1% CPU
+Identifying sites to remove: done in 5.29289e-05 secs using 406.2% CPU
+Identifying sites to remove: done in 4.19617e-05 secs using 443.3% CPU
+Identifying sites to remove: done in 6.98566e-05 secs using 379.3% CPU
+Identifying sites to remove: done in 5.19753e-05 secs using 275.1% CPU
+Identifying sites to remove: done in 3.38554e-05 secs using 206.8% CPU
+Identifying sites to remove: done in 3.09944e-05 secs using 154.9% CPU
+Identifying sites to remove: done in 8.91685e-05 secs using 506.9% CPU
+Identifying sites to remove: done in 9.29832e-05 secs using 390.4% CPU
+Identifying sites to remove: done in 6.8903e-05 secs using 377.3% CPU
+Identifying sites to remove: done in 4.29153e-05 secs using 508% CPU
+Identifying sites to remove: done in 5.6982e-05 secs using 447.5% CPU
+Identifying sites to remove: done in 5.4121e-05 secs using 495.2% CPU
+Identifying sites to remove: done in 0.000159025 secs using 462.2% CPU
+Identifying sites to remove: done in 0.000359774 secs using 416.1% CPU
+Identifying sites to remove: done in 0.000267982 secs using 392.6% CPU
+Identifying sites to remove: done in 6.98566e-05 secs using 367.9% CPU
+Identifying sites to remove: done in 0.000103951 secs using 497.4% CPU
+Identifying sites to remove: done in 0.000108957 secs using 464.4% CPU
+Identifying sites to remove: done in 0.000520945 secs using 423.3% CPU
+Identifying sites to remove: done in 0.00166297 secs using 97% CPU
+Identifying sites to remove: done in 0.000319004 secs using 317.9% CPU
+Identifying sites to remove: done in 0.000321865 secs using 348.6% CPU
+Identifying sites to remove: done in 0.00037694 secs using 239.3% CPU
+NOTE: 2 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: G20100330_Bin_63 (identical to G20100413_Bin_64) is ignored but added at the end
+NOTE: G20100408_Bin_85_1 (identical to G20100413_Bin_64) is ignored but added at the end
+Alignment was printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.041 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Initial log-likelihood: -31712.075
+Current log-likelihood at step 1: -31252.268
+Current log-likelihood at step 2: -31223.346
+Current log-likelihood at step 3: -31221.929
+Parameters optimization took 2 rounds (3.060 sec)
+
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+Initial log-likelihood: -31218.907
+Current log-likelihood at step 1: -31217.383
+Current log-likelihood at step 2: -31216.440
+Partition-specific rates:  1.313 1.547 0.960 1.285 2.050 2.592 0.359 0.797 0.870 0.183 0.562 0.652 0.362 0.510 0.515 0.843 0.677 0.754 0.099 0.206 0.288 0.411 0.858 2.183 0.771 0.433 0.300 0.522 1.499 1.450 0.681 0.099
+Parameters optimization took 1 rounds (1.819 sec)
+
+Time for fast ML tree search: 6.764 seconds
+
+NOTE: ModelFinder requires 46 MB RAM!
+
+PartitionFinder's parameters:
+Fast Relaxed Algorithm
+Percentage: 10.000
+Maximum pairs: 320
+
+Selecting individual models for 32 charsets using BIC...
+ModelFinder will allocate partition-specific threads based on partition sizes
+ Finished subset 1/134     0.75  percent done     0h:0m:0s (0h:0m:38s left)      Finished subset 2/134     1.49  percent done     0h:0m:0s (0h:0m:21s left)      Finished subset 3/134     2.24  percent done     0h:0m:0s (0h:0m:23s left)      Finished subset 4/134     2.99  percent done     0h:0m:0s (0h:0m:20s left)      Finished subset 5/134     3.73  percent done     0h:0m:0s (0h:0m:16s left)      Finished subset 6/134     4.48  percent done     0h:0m:0s (0h:0m:14s left)      Finished subset 7/134     5.22  percent done     0h:0m:0s (0h:0m:16s left)      Finished subset 8/134     5.97  percent done     0h:0m:0s (0h:0m:14s left)      Finished subset 9/134     6.72  percent done     0h:0m:0s (0h:0m:13s left)      Finished subset 10/134     7.46  percent done     0h:0m:1s (0h:0m:14s left)      Finished subset 11/134     8.21  percent done     0h:0m:1s (0h:0m:13s left)      Finished subset 12/134     8.96  percent done     0h:0m:1s (0h:0m:12s left)      Finished subset 13/134     9.70  percent done     0h:0m:1s (0h:0m:11s left)      Finished subset 14/134     10.45  percent done     0h:0m:1s (0h:0m:11s left)      Finished subset 15/134     11.19  percent done     0h:0m:1s (0h:0m:11s left)      Finished subset 16/134     11.94  percent done     0h:0m:1s (0h:0m:10s left)      Finished subset 17/134     12.69  percent done     0h:0m:1s (0h:0m:10s left)      Finished subset 18/134     13.43  percent done     0h:0m:1s (0h:0m:10s left)      Finished subset 19/134     14.18  percent done     0h:0m:1s (0h:0m:9s left)      Finished subset 20/134     14.93  percent done     0h:0m:1s (0h:0m:9s left)      Finished subset 21/134     15.67  percent done     0h:0m:1s (0h:0m:9s left)      Finished subset 22/134     16.42  percent done     0h:0m:1s (0h:0m:9s left)      Finished subset 23/134     17.16  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 24/134     17.91  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 25/134     18.66  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 26/134     19.40  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 27/134     20.15  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 28/134     20.90  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 29/134     21.64  percent done     0h:0m:2s (0h:0m:8s left)      Finished subset 30/134     22.39  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 31/134     23.13  percent done     0h:0m:2s (0h:0m:9s left)      Finished subset 32/134     23.88  percent done     0h:0m:2s (0h:0m:9s left)                                                                                                         Full partition model BIC score: 63947.315 (LnL: -31032.619  df:222)
+Merging models to increase model fit (about 134 total partition schemes)...
+ Finished subset 33/134     24.63  percent done     0h:0m:3s (0h:0m:11s left)      Finished subset 34/134     25.37  percent done     0h:0m:3s (0h:0m:11s left)      Finished subset 35/134     26.12  percent done     0h:0m:4s (0h:0m:12s left)      Finished subset 36/134     26.87  percent done     0h:0m:4s (0h:0m:13s left)      Finished subset 37/134     27.61  percent done     0h:0m:5s (0h:0m:13s left)      Finished subset 38/134     28.36  percent done     0h:0m:5s (0h:0m:14s left)      Finished subset 39/134     29.10  percent done     0h:0m:6s (0h:0m:14s left)      Finished subset 40/134     29.85  percent done     0h:0m:6s (0h:0m:15s left)      Finished subset 41/134     30.60  percent done     0h:0m:6s (0h:0m:14s left)      Finished subset 42/134     31.34  percent done     0h:0m:7s (0h:0m:15s left)      Finished subset 43/134     32.09  percent done     0h:0m:7s (0h:0m:15s left)      Finished subset 44/134     32.84  percent done     0h:0m:7s (0h:0m:15s left)      Finished subset 45/134     33.58  percent done     0h:0m:7s (0h:0m:15s left)      Finished subset 46/134     34.33  percent done     0h:0m:8s (0h:0m:16s left)      Finished subset 47/134     35.07  percent done     0h:0m:8s (0h:0m:15s left)      Finished subset 48/134     35.82  percent done     0h:0m:8s (0h:0m:15s left)      Finished subset 49/134     36.57  percent done     0h:0m:9s (0h:0m:15s left)      Finished subset 50/134     37.31  percent done     0h:0m:9s (0h:0m:15s left)      Finished subset 51/134     38.06  percent done     0h:0m:9s (0h:0m:15s left)      Finished subset 52/134     38.81  percent done     0h:0m:9s (0h:0m:15s left)      Finished subset 53/134     39.55  percent done     0h:0m:10s (0h:0m:15s left)      Finished subset 54/134     40.30  percent done     0h:0m:10s (0h:0m:15s left)      Finished subset 55/134     41.04  percent done     0h:0m:10s (0h:0m:15s left)      Finished subset 56/134     41.79  percent done     0h:0m:10s (0h:0m:14s left)      Finished subset 57/134     42.54  percent done     0h:0m:10s (0h:0m:14s left)      Finished subset 58/134     43.28  percent done     0h:0m:11s (0h:0m:14s left)      Finished subset 59/134     44.03  percent done     0h:0m:11s (0h:0m:14s left)      Finished subset 60/134     44.78  percent done     0h:0m:11s (0h:0m:13s left)      Finished subset 61/134     45.52  percent done     0h:0m:11s (0h:0m:14s left)      Finished subset 62/134     46.27  percent done     0h:0m:11s (0h:0m:13s left)      Finished subset 63/134     47.01  percent done     0h:0m:11s (0h:0m:13s left)      Finished subset 64/134     47.76  percent done     0h:0m:12s (0h:0m:13s left)      Finished subset 65/134     48.51  percent done     0h:0m:12s (0h:0m:13s left)      Finished subset 66/134     49.25  percent done     0h:0m:12s (0h:0m:13s left)      Finished subset 67/134     50.00  percent done     0h:0m:12s (0h:0m:12s left)      Finished subset 68/134     50.75  percent done     0h:0m:12s (0h:0m:12s left)      Finished subset 69/134     51.49  percent done     0h:0m:13s (0h:0m:12s left)      Finished subset 70/134     52.24  percent done     0h:0m:13s (0h:0m:12s left)      Finished subset 71/134     52.99  percent done     0h:0m:13s (0h:0m:12s left)      Finished subset 72/134     53.73  percent done     0h:0m:13s (0h:0m:11s left)      Finished subset 73/134     54.48  percent done     0h:0m:13s (0h:0m:11s left)      Finished subset 74/134     55.22  percent done     0h:0m:14s (0h:0m:11s left)      Finished subset 75/134     55.97  percent done     0h:0m:14s (0h:0m:11s left)      Finished subset 76/134     56.72  percent done     0h:0m:14s (0h:0m:11s left)      Finished subset 77/134     57.46  percent done     0h:0m:14s (0h:0m:10s left)      Finished subset 78/134     58.21  percent done     0h:0m:14s (0h:0m:10s left)      Finished subset 79/134     58.96  percent done     0h:0m:15s (0h:0m:10s left)      Finished subset 80/134     59.70  percent done     0h:0m:15s (0h:0m:10s left)      Finished subset 81/134     60.45  percent done     0h:0m:15s (0h:0m:10s left)      Finished subset 82/134     61.19  percent done     0h:0m:15s (0h:0m:10s left)      Finished subset 83/134     61.94  percent done     0h:0m:16s (0h:0m:9s left)      Finished subset 84/134     62.69  percent done     0h:0m:16s (0h:0m:9s left)      Finished subset 85/134     63.43  percent done     0h:0m:16s (0h:0m:9s left)      Finished subset 86/134     64.18  percent done     0h:0m:16s (0h:0m:9s left)      Finished subset 87/134     64.93  percent done     0h:0m:16s (0h:0m:9s left)      Finished subset 88/134     65.67  percent done     0h:0m:16s (0h:0m:8s left)      Finished subset 89/134     66.42  percent done     0h:0m:17s (0h:0m:8s left)      Finished subset 90/134     67.16  percent done     0h:0m:17s (0h:0m:8s left)      Finished subset 91/134     67.91  percent done     0h:0m:17s (0h:0m:8s left)      Finished subset 92/134     68.66  percent done     0h:0m:17s (0h:0m:7s left)     14 compatible better partition pairs found
+                                                                                                    PartitionFinder	RClusterF	Step 1	18 Partitions	BIC 63582.454	deltaBIC -364.861
+ Finished subset 93/134     69.40  percent done     0h:0m:19s (0h:0m:8s left)      Finished subset 94/134     70.15  percent done     0h:0m:19s (0h:0m:8s left)      Finished subset 95/134     70.90  percent done     0h:0m:19s (0h:0m:7s left)      Finished subset 96/134     71.64  percent done     0h:0m:19s (0h:0m:7s left)      Finished subset 97/134     72.39  percent done     0h:0m:19s (0h:0m:7s left)      Finished subset 98/134     73.13  percent done     0h:0m:20s (0h:0m:7s left)      Finished subset 99/134     73.88  percent done     0h:0m:20s (0h:0m:7s left)      Finished subset 100/134     74.63  percent done     0h:0m:20s (0h:0m:7s left)      Finished subset 101/134     75.37  percent done     0h:0m:20s (0h:0m:6s left)      Finished subset 102/134     76.12  percent done     0h:0m:21s (0h:0m:6s left)      Finished subset 103/134     76.87  percent done     0h:0m:22s (0h:0m:6s left)      Finished subset 104/134     77.61  percent done     0h:0m:22s (0h:0m:6s left)      Finished subset 105/134     78.36  percent done     0h:0m:22s (0h:0m:6s left)      Finished subset 106/134     79.10  percent done     0h:0m:23s (0h:0m:6s left)      Finished subset 107/134     79.85  percent done     0h:0m:23s (0h:0m:5s left)      Finished subset 108/134     80.60  percent done     0h:0m:23s (0h:0m:5s left)      Finished subset 109/134     81.34  percent done     0h:0m:24s (0h:0m:5s left)      Finished subset 110/134     82.09  percent done     0h:0m:24s (0h:0m:5s left)     7 compatible better partition pairs found
+                                                                                                    PartitionFinder	RClusterF	Step 2	11 Partitions	BIC 63429.358	deltaBIC -153.097
+ Finished subset 111/134     82.84  percent done     0h:0m:26s (0h:0m:5s left)      Finished subset 112/134     83.58  percent done     0h:0m:26s (0h:0m:5s left)      Finished subset 113/134     84.33  percent done     0h:0m:27s (0h:0m:5s left)      Finished subset 114/134     85.07  percent done     0h:0m:29s (0h:0m:5s left)      Finished subset 115/134     85.82  percent done     0h:0m:30s (0h:0m:5s left)      Finished subset 116/134     86.57  percent done     0h:0m:31s (0h:0m:4s left)      Finished subset 117/134     87.31  percent done     0h:0m:31s (0h:0m:4s left)      Finished subset 118/134     88.06  percent done     0h:0m:33s (0h:0m:4s left)     4 compatible better partition pairs found
+                                                                                                    PartitionFinder	RClusterF	Step 3	7 Partitions	BIC 63298.913	deltaBIC -130.445
+ Finished subset 120/134     89.55  percent done     0h:0m:36s (0h:0m:4s left)      Finished subset 121/134     90.30  percent done     0h:0m:37s (0h:0m:4s left)                                                                                                         PartitionFinder	RClusterF	Step 4	6 Partitions	BIC 63243.255	deltaBIC -55.657
+ Finished subset 123/134     91.79  percent done     0h:0m:40s (0h:0m:3s left)      Finished subset 124/134     92.54  percent done     0h:0m:41s (0h:0m:3s left)      Finished subset 125/134     93.28  percent done     0h:0m:42s (0h:0m:3s left)     2 compatible better partition pairs found
+                                                                                                    PartitionFinder	RClusterF	Step 5	4 Partitions	BIC 63132.028	deltaBIC -111.227
+ Finished subset 126/134     94.03  percent done     0h:0m:44s (0h:0m:2s left)      Finished subset 127/134     94.78  percent done     0h:0m:47s (0h:0m:2s left)                                                                                                         PartitionFinder	RClusterF	Step 6	3 Partitions	BIC 63121.076	deltaBIC -10.952
+ Finished subset 129/134     96.27  percent done     0h:0m:58s (0h:0m:2s left)     Merging into 3 partitions...
+ModelFinder will allocate partition-specific threads based on partition sizes
+ Finished subset 130/134     97.01  percent done     0h:3m:35s (0h:0m:6s left)      Finished subset 131/134     97.76  percent done     0h:7m:11s (0h:0m:9s left)      Finished subset 132/134     98.51  percent done     0h:8m:18s (0h:0m:7s left)                                                                                                         Best partition model BIC score: 63028.810 (LnL: -30942.152  df:135)
+Partition information was printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_scheme.nex
+Partition information in Raxml format was printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_scheme
+
+All model information printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.model.gz
+CPU time for ModelFinder: 1795.648 seconds (0h:29m:55s)
+Wall-clock time for ModelFinder: 505.793 seconds (0h:8m:25s)
+Generating 1000 samples for ultrafast bootstrap (seed: 42)...
+
+NOTE: 72 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30940.614
+Current log-likelihood at step 1: -30939.192
+Current log-likelihood at step 2: -30939.179
+Partition-specific rates:  1.701 0.701 0.188
+Parameters optimization took 1 rounds (1.738 sec)
+
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00483799 secs using 369.5% CPU
+Computing ML distances took 0.007900 sec (of wall-clock time) 0.031457 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00101995 secs using 465% CPU
+Constructing RapidNJ tree: done in 0.00362992 secs using 456.9% CPU
+Computing RapidNJ tree took 0.008209 sec (of wall-clock time) 0.041066 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -70533.446
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2.128 second
+Computing log-likelihood of 98 initial trees ... 12.988 seconds
+Current best score: -30939.179
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30938.848
+Current log-likelihood at step 1: -30938.832
+Parameters optimization took 0 rounds (0.715 sec)
+
+BETTER TREE FOUND at iteration 1: -30938.832
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30936.038
+Current log-likelihood at step 1: -30936.024
+Parameters optimization took 0 rounds (0.809 sec)
+
+BETTER TREE FOUND at iteration 2: -30936.024
+BETTER TREE FOUND at iteration 3: -30936.019
+UPDATE BEST LOG-LIKELIHOOD: -30936.018
+Iteration 10 / LogL: -30938.786 / Time: 0h:9m:18s
+Iteration 20 / LogL: -30938.786 / Time: 0h:9m:48s
+Finish initializing candidate tree set (14)
+Current best tree score: -30936.018 / CPU time: 78.332
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -30936.015
+Iteration 30 / LogL: -30938.636 / Time: 0h:10m:35s (0h:5m:25s left)
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30935.870
+Current log-likelihood at step 1: -30935.859
+Parameters optimization took 0 rounds (2.087 sec)
+
+BETTER TREE FOUND at iteration 32: -30935.859
+BETTER TREE FOUND at iteration 37: -30935.857
+Iteration 40 / LogL: -30962.978 / Time: 0h:13m:30s (0h:12m:37s left)
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30935.073
+Current log-likelihood at step 1: -30935.056
+Parameters optimization took 0 rounds (0.566 sec)
+
+BETTER TREE FOUND at iteration 43: -30935.056
+Iteration 50 / LogL: -30935.080 / Time: 0h:14m:6s (0h:10m:46s left)
+Log-likelihood cutoff on original alignment: -30987.161
+Iteration 60 / LogL: -30935.439 / Time: 0h:14m:39s (0h:8m:46s left)
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30934.903
+Current log-likelihood at step 1: -30934.888
+Parameters optimization took 0 rounds (0.635 sec)
+
+BETTER TREE FOUND at iteration 67: -30934.888
+Iteration 70 / LogL: -30935.081 / Time: 0h:15m:11s (0h:9m:30s left)
+Iteration 80 / LogL: -30935.339 / Time: 0h:15m:45s (0h:8m:4s left)
+Iteration 90 / LogL: -30934.901 / Time: 0h:16m:17s (0h:6m:48s left)
+Iteration 100 / LogL: -30934.904 / Time: 0h:17m:2s (0h:5m:49s left)
+Log-likelihood cutoff on original alignment: -30987.161
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.996
+Iteration 110 / LogL: -30935.161 / Time: 0h:18m:0s (0h:7m:54s left)
+Iteration 120 / LogL: -30935.056 / Time: 0h:19m:0s (0h:7m:6s left)
+Iteration 130 / LogL: -30944.271 / Time: 0h:19m:52s (0h:6m:12s left)
+Iteration 140 / LogL: -30943.681 / Time: 0h:20m:19s (0h:5m:8s left)
+Iteration 150 / LogL: -30935.022 / Time: 0h:20m:50s (0h:4m:9s left)
+Log-likelihood cutoff on original alignment: -30983.766
+Iteration 160 / LogL: -30935.163 / Time: 0h:21m:23s (0h:3m:15s left)
+TREE SEARCH COMPLETED AFTER 168 ITERATIONS / Time: 0h:21m:48s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+Initial log-likelihood: -30934.888
+Current log-likelihood at step 1: -30934.882
+Partition-specific rates:  1.702 0.701 0.186
+Parameters optimization took 0 rounds (0.509 sec)
+
+Partition information was printed to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_model.nex
+BEST SCORE FOUND : -30934.882
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+1.876 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.splits.nex
+Total tree length: 0.905
+
+Total number of iterations: 168
+CPU time used for tree search: 2735.151 sec (0h:45m:35s)
+Wall-clock time used for tree search: 798.185 sec (0h:13m:18s)
+Total CPU time used: 4559.695 sec (1h:15m:59s)
+Total wall-clock time used: 1311.346 sec (0h:21m:51s)
+
+Computing bootstrap consensus tree...
+Reading input file 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.splits.nex...
+46 taxa and 299 splits.
+Consensus tree written to 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.contree
+Reading input trees file 05_phylogenomics/trees/Polaribacter_48genomes_32SCG.contree
+Log-likelihood of consensus tree: -30936.202
+
+Analysis results written to: 
+  IQ-TREE report:                05_phylogenomics/trees/Polaribacter_48genomes_32SCG.iqtree
+  Maximum-likelihood tree:       05_phylogenomics/trees/Polaribacter_48genomes_32SCG.treefile
+  Likelihood distances:          05_phylogenomics/trees/Polaribacter_48genomes_32SCG.mldist
+  Best partitioning scheme:      05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_scheme.nex
+           in RAxML format:      05_phylogenomics/trees/Polaribacter_48genomes_32SCG.best_scheme
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          05_phylogenomics/trees/Polaribacter_48genomes_32SCG.splits.nex
+  Consensus tree:                05_phylogenomics/trees/Polaribacter_48genomes_32SCG.contree
+  Screen log file:               05_phylogenomics/trees/Polaribacter_48genomes_32SCG.log
+
+Date and Time: Mon Dec 21 15:56:03 2026
